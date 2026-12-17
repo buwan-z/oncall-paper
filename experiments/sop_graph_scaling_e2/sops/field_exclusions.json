@@ -1,0 +1,68 @@
+{
+  "id": "field_exclusions",
+  "title": "字段包含与排除策略专项",
+  "order": 16,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "content",
+  "condition": {
+    "path": "rule.has_exclusions",
+    "equals": true
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule",
+      "ws",
+      "source"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "rule"
+      ]
+    },
+    {
+      "id": "ws",
+      "tool": "ws",
+      "requires": [
+        "rule",
+        "session"
+      ]
+    },
+    {
+      "id": "source",
+      "tool": "source",
+      "requires": [
+        "rule"
+      ]
+    },
+    {
+      "id": "policy",
+      "tool": "field_policy",
+      "requires": [
+        "rule"
+      ],
+      "when": {
+        "path": "rule.has_exclusions",
+        "equals": true
+      }
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

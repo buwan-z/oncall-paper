@@ -1,0 +1,10 @@
+{
+  "deterministic_replay_identical_excluding_timing": true,
+  "rows_compared": 1695,
+  "graph_sql_disagreements": 0,
+  "frozen_original_manifest_unchanged": true,
+  "python_syntax_json_and_local_links": "passed",
+  "external_model_requests": 0,
+  "production_operations": 0,
+  "independent_agent_review": false
+}

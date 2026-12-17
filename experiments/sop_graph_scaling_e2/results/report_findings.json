@@ -1,0 +1,152 @@
+{
+  "headline": "16份SOP、64次查询预算下，规则与协同的任务正确数分别为144、144；协同减规则的查询总变化为+33。本设置质量计数相同。",
+  "same_quality_count_at_16_64": true,
+  "adaptive_minus_rule_queries_at_16_64": 33.0,
+  "main_16_64": [
+    {
+      "settings": {
+        "split": "evaluation",
+        "library": 16,
+        "budget": 64,
+        "method": "full_sop",
+        "dimension": "all",
+        "dimension_value": "all"
+      },
+      "totals": {
+        "runs": 144.0,
+        "tasks_correct": 144.0,
+        "targets": 336.0,
+        "targets_correct": 336.0,
+        "labels_correct": 336.0,
+        "binding_correct": 336.0,
+        "wrong_certainty": 0.0,
+        "proof_invalid": 0.0,
+        "unknown_expected": 9.0,
+        "unknown_correct": 9.0,
+        "determinate_expected": 327.0,
+        "determinate_correct": 327.0,
+        "queries": 1593.0,
+        "relative_cost": 2082.0,
+        "response_bytes": 1259329.0,
+        "repeated_queries": 0.0,
+        "request_reuse_count": 7875.0,
+        "outside_target_queries": 0.0,
+        "budget_exhausted": 0.0,
+        "binding_prepare_seconds": 0.022570956498384476,
+        "offline_execution_seconds": 2.4566765204072,
+        "first_sufficient_count": 327.0,
+        "first_sufficient_query_sum": 3636.0,
+        "successful_task_queries": 1593.0
+      }
+    },
+    {
+      "settings": {
+        "split": "evaluation",
+        "library": 16,
+        "budget": 64,
+        "method": "rule_graph",
+        "dimension": "all",
+        "dimension_value": "all"
+      },
+      "totals": {
+        "runs": 144.0,
+        "tasks_correct": 144.0,
+        "targets": 336.0,
+        "targets_correct": 336.0,
+        "labels_correct": 336.0,
+        "binding_correct": 336.0,
+        "wrong_certainty": 0.0,
+        "proof_invalid": 0.0,
+        "unknown_expected": 9.0,
+        "unknown_correct": 9.0,
+        "determinate_expected": 327.0,
+        "determinate_correct": 327.0,
+        "queries": 1383.0,
+        "relative_cost": 1791.0,
+        "response_bytes": 1079238.0,
+        "repeated_queries": 0.0,
+        "request_reuse_count": 6749.0,
+        "outside_target_queries": 0.0,
+        "budget_exhausted": 0.0,
+        "binding_prepare_seconds": 0.022688763216137886,
+        "offline_execution_seconds": 1.8567491173744202,
+        "first_sufficient_count": 327.0,
+        "first_sufficient_query_sum": 3606.0,
+        "successful_task_queries": 1383.0
+      }
+    },
+    {
+      "settings": {
+        "split": "evaluation",
+        "library": 16,
+        "budget": 64,
+        "method": "rule_sql",
+        "dimension": "all",
+        "dimension_value": "all"
+      },
+      "totals": {
+        "runs": 144.0,
+        "tasks_correct": 144.0,
+        "targets": 336.0,
+        "targets_correct": 336.0,
+        "labels_correct": 336.0,
+        "binding_correct": 336.0,
+        "wrong_certainty": 0.0,
+        "proof_invalid": 0.0,
+        "unknown_expected": 9.0,
+        "unknown_correct": 9.0,
+        "determinate_expected": 327.0,
+        "determinate_correct": 327.0,
+        "queries": 1383.0,
+        "relative_cost": 1791.0,
+        "response_bytes": 1079238.0,
+        "repeated_queries": 0.0,
+        "request_reuse_count": 6749.0,
+        "outside_target_queries": 0.0,
+        "budget_exhausted": 0.0,
+        "binding_prepare_seconds": 0.15600265562534332,
+        "offline_execution_seconds": 2.014817936345935,
+        "first_sufficient_count": 327.0,
+        "first_sufficient_query_sum": 3606.0,
+        "successful_task_queries": 1383.0
+      }
+    },
+    {
+      "settings": {
+        "split": "evaluation",
+        "library": 16,
+        "budget": 64,
+        "method": "adaptive",
+        "dimension": "all",
+        "dimension_value": "all"
+      },
+      "totals": {
+        "runs": 144.0,
+        "tasks_correct": 144.0,
+        "targets": 336.0,
+        "targets_correct": 336.0,
+        "labels_correct": 336.0,
+        "binding_correct": 336.0,
+        "wrong_certainty": 0.0,
+        "proof_invalid": 0.0,
+        "unknown_expected": 9.0,
+        "unknown_correct": 9.0,
+        "determinate_expected": 327.0,
+        "determinate_correct": 327.0,
+        "queries": 1416.0,
+        "relative_cost": 1803.0,
+        "response_bytes": 1088406.0,
+        "repeated_queries": 0.0,
+        "request_reuse_count": 7225.0,
+        "outside_target_queries": 0.0,
+        "budget_exhausted": 0.0,
+        "binding_prepare_seconds": 0.02261142060160637,
+        "offline_execution_seconds": 1.785820808261633,
+        "first_sufficient_count": 327.0,
+        "first_sufficient_query_sum": 3558.0,
+        "successful_task_queries": 1416.0
+      }
+    }
+  ],
+  "scope": "synthetic mechanism benchmark; no model, production, root-cause or generalization claim"
+}

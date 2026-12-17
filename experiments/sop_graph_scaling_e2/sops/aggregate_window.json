@@ -1,0 +1,42 @@
+{
+  "id": "aggregate_window",
+  "title": "统计窗口不匹配核查",
+  "order": 23,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "activity",
+  "condition": {
+    "path": "source_summary.exact_window",
+    "equals": false
+  },
+  "evidence_routes": [
+    [
+      "source_summary"
+    ],
+    [
+      "source"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "source_summary",
+      "tool": "source_summary",
+      "requires": []
+    },
+    {
+      "id": "source",
+      "tool": "source",
+      "requires": [
+        "source_summary"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

@@ -1,0 +1,2610 @@
+{
+  "A_summary": {
+    "typed_only_ablation": {
+      "cases": 20,
+      "matched": 13,
+      "expected_unknown": 13,
+      "unknown_correct": 6,
+      "unsupported_certainty": 7,
+      "expected_determinate": 7,
+      "determinate_correct": 7,
+      "unnecessary_unknown": 0
+    },
+    "handwritten_full_rules": {
+      "cases": 20,
+      "matched": 20,
+      "expected_unknown": 13,
+      "unknown_correct": 13,
+      "unsupported_certainty": 0,
+      "expected_determinate": 7,
+      "determinate_correct": 7,
+      "unnecessary_unknown": 0
+    },
+    "declarative_contract": {
+      "cases": 20,
+      "matched": 20,
+      "expected_unknown": 13,
+      "unknown_correct": 13,
+      "unsupported_certainty": 0,
+      "expected_determinate": 7,
+      "determinate_correct": 7,
+      "unnecessary_unknown": 0
+    }
+  },
+  "B_summary": {
+    "full_raw": {
+      "tasks": 12.0,
+      "all_claims_preserved": 12.0,
+      "claims": 21.0,
+      "claims_matched": 21.0,
+      "tasks_with_determinate_claims": 8.0,
+      "determinate_tasks_preserved": 8.0,
+      "serialized_bytes": 23562.0,
+      "selection_seconds": 0.0015212930738925934,
+      "candidate_checks": 0.0
+    },
+    "generic_projection": {
+      "tasks": 12.0,
+      "all_claims_preserved": 7.0,
+      "claims": 21.0,
+      "claims_matched": 15.0,
+      "tasks_with_determinate_claims": 8.0,
+      "determinate_tasks_preserved": 3.0,
+      "serialized_bytes": 11758.0,
+      "selection_seconds": 0.0013617593795061111,
+      "candidate_checks": 0.0
+    },
+    "per_claim_rule": {
+      "tasks": 12.0,
+      "all_claims_preserved": 12.0,
+      "claims": 21.0,
+      "claims_matched": 21.0,
+      "tasks_with_determinate_claims": 8.0,
+      "determinate_tasks_preserved": 8.0,
+      "serialized_bytes": 14912.0,
+      "selection_seconds": 0.011694863438606262,
+      "candidate_checks": 51.0
+    },
+    "rule_union_prune": {
+      "tasks": 12.0,
+      "all_claims_preserved": 12.0,
+      "claims": 21.0,
+      "claims_matched": 21.0,
+      "tasks_with_determinate_claims": 8.0,
+      "determinate_tasks_preserved": 8.0,
+      "serialized_bytes": 13220.0,
+      "selection_seconds": 0.013037256896495819,
+      "candidate_checks": 68.0
+    },
+    "joint_contract_selection": {
+      "tasks": 12.0,
+      "all_claims_preserved": 12.0,
+      "claims": 21.0,
+      "claims_matched": 21.0,
+      "tasks_with_determinate_claims": 8.0,
+      "determinate_tasks_preserved": 8.0,
+      "serialized_bytes": 13220.0,
+      "selection_seconds": 0.006961926817893982,
+      "candidate_checks": 39.0
+    }
+  },
+  "A_strong_rule_disagreements": [],
+  "B_rule_vs_joint_byte_differences": [
+    {
+      "task": "B01",
+      "rule_bytes": 1433,
+      "joint_bytes": 979
+    },
+    {
+      "task": "B02",
+      "rule_bytes": 2011,
+      "joint_bytes": 1557
+    },
+    {
+      "task": "B11",
+      "rule_bytes": 1190,
+      "joint_bytes": 801
+    },
+    {
+      "task": "B12",
+      "rule_bytes": 1326,
+      "joint_bytes": 931
+    }
+  ],
+  "B_pruned_rule_vs_joint_byte_differences": [],
+  "details": [
+    {
+      "experiment": "A",
+      "case_id": "A01",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A01",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A01",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A02",
+      "method": "typed_only_ablation",
+      "matched": false,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "complete_adjacent_gap",
+        "evidence_ids": [
+          "e-projected"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A02",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A02",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-projected"
+        ],
+        "missing_requirement": "complete source timeline or traceable complete aggregate"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A03",
+      "method": "typed_only_ablation",
+      "matched": false,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-projected"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A03",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A03",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-projected"
+        ],
+        "missing_requirement": "attested complete observation of this window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A04",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A04",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A04",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A05",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-zero"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A05",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A05",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-zero"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A06",
+      "method": "typed_only_ablation",
+      "matched": false,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-zero"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A06",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A06",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-zero"
+        ],
+        "missing_requirement": "attested complete observation of this window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A07",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A07",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A07",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A08",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A08",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A08",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A09",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A09",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A09",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A10",
+      "method": "typed_only_ablation",
+      "matched": false,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A10",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A10",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": "complete source timeline or traceable complete aggregate"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A11",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness",
+        "evidence_ids": [
+          "e-ws"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A11",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A11",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness",
+        "evidence_ids": [
+          "e-ws"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A12",
+      "method": "typed_only_ablation",
+      "matched": false,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-no-ws"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A12",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A12",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-no-ws"
+        ],
+        "missing_requirement": "attested complete observation of this window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A13",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-no-ws"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A13",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A13",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-no-ws"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A14",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A14",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A14",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A15",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A15",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A15",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A16",
+      "method": "typed_only_ablation",
+      "matched": false,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      },
+      "actual": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A16",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A16",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable",
+        "evidence_ids": [
+          "e-field-message"
+        ],
+        "missing_requirement": "effective contract for this session/window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A17",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A17",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A17",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A18",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable",
+        "evidence_ids": [
+          "e-field-message"
+        ],
+        "missing_requirement": "effective contract for this session/window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A18",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A18",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable",
+        "evidence_ids": [
+          "e-field-message"
+        ],
+        "missing_requirement": "effective contract for this session/window"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A19",
+      "method": "typed_only_ablation",
+      "matched": false,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "partial_field_projection"
+      },
+      "actual": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A19",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "partial_field_projection"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "partial_field_projection"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A19",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "partial_field_projection"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "partial_field_projection",
+        "evidence_ids": [
+          "e-field-message"
+        ],
+        "missing_requirement": "complete keys of the requested message"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A20",
+      "method": "typed_only_ablation",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts",
+        "evidence_ids": [
+          "e-conflicting-contract",
+          "e-contract"
+        ],
+        "missing_requirement": "resolve effective-version conflict"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A20",
+      "method": "handwritten_full_rules",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts"
+      }
+    },
+    {
+      "experiment": "A",
+      "case_id": "A20",
+      "method": "declarative_contract",
+      "matched": true,
+      "expected": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts"
+      },
+      "actual": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts",
+        "evidence_ids": [
+          "e-conflicting-contract",
+          "e-contract"
+        ],
+        "missing_requirement": "resolve effective-version conflict"
+      }
+    },
+    {
+      "experiment": "B",
+      "case_id": "B01",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 2292
+    },
+    {
+      "experiment": "B",
+      "case_id": "B01",
+      "method": "generic_projection",
+      "matched": false,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 843
+    },
+    {
+      "experiment": "B",
+      "case_id": "B01",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 1433
+    },
+    {
+      "experiment": "B",
+      "case_id": "B01",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 979
+    },
+    {
+      "experiment": "B",
+      "case_id": "B01",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 979
+    },
+    {
+      "experiment": "B",
+      "case_id": "B02",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 2870
+    },
+    {
+      "experiment": "B",
+      "case_id": "B02",
+      "method": "generic_projection",
+      "matched": false,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 1421
+    },
+    {
+      "experiment": "B",
+      "case_id": "B02",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 2011
+    },
+    {
+      "experiment": "B",
+      "case_id": "B02",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 1557
+    },
+    {
+      "experiment": "B",
+      "case_id": "B02",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ],
+        [
+          "SUPPORTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 1557
+    },
+    {
+      "experiment": "B",
+      "case_id": "B03",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "serialized_bytes": 1144
+    },
+    {
+      "experiment": "B",
+      "case_id": "B03",
+      "method": "generic_projection",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "serialized_bytes": 1144
+    },
+    {
+      "experiment": "B",
+      "case_id": "B03",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "serialized_bytes": 1144
+    },
+    {
+      "experiment": "B",
+      "case_id": "B03",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "serialized_bytes": 1144
+    },
+    {
+      "experiment": "B",
+      "case_id": "B03",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "extra_field_witness"
+        ]
+      ],
+      "serialized_bytes": 1144
+    },
+    {
+      "experiment": "B",
+      "case_id": "B04",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "serialized_bytes": 1145
+    },
+    {
+      "experiment": "B",
+      "case_id": "B04",
+      "method": "generic_projection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "serialized_bytes": 1145
+    },
+    {
+      "experiment": "B",
+      "case_id": "B04",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "serialized_bytes": 648
+    },
+    {
+      "experiment": "B",
+      "case_id": "B04",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "serialized_bytes": 648
+    },
+    {
+      "experiment": "B",
+      "case_id": "B04",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "effective_contract_unavailable"
+        ]
+      ],
+      "serialized_bytes": 648
+    },
+    {
+      "experiment": "B",
+      "case_id": "B05",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "serialized_bytes": 1652
+    },
+    {
+      "experiment": "B",
+      "case_id": "B05",
+      "method": "generic_projection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "serialized_bytes": 1652
+    },
+    {
+      "experiment": "B",
+      "case_id": "B05",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "serialized_bytes": 1652
+    },
+    {
+      "experiment": "B",
+      "case_id": "B05",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "serialized_bytes": 1652
+    },
+    {
+      "experiment": "B",
+      "case_id": "B05",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "conflicting_effective_contracts"
+        ]
+      ],
+      "serialized_bytes": 1652
+    },
+    {
+      "experiment": "B",
+      "case_id": "B06",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "serialized_bytes": 751
+    },
+    {
+      "experiment": "B",
+      "case_id": "B06",
+      "method": "generic_projection",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "serialized_bytes": 751
+    },
+    {
+      "experiment": "B",
+      "case_id": "B06",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "serialized_bytes": 751
+    },
+    {
+      "experiment": "B",
+      "case_id": "B06",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "serialized_bytes": 751
+    },
+    {
+      "experiment": "B",
+      "case_id": "B06",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "actual": [
+        [
+          "SUPPORTED",
+          "complete_zero_observation"
+        ],
+        [
+          "UNKNOWN",
+          "fewer_than_two_events"
+        ]
+      ],
+      "serialized_bytes": 751
+    },
+    {
+      "experiment": "B",
+      "case_id": "B07",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 803
+    },
+    {
+      "experiment": "B",
+      "case_id": "B07",
+      "method": "generic_projection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 803
+    },
+    {
+      "experiment": "B",
+      "case_id": "B07",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 803
+    },
+    {
+      "experiment": "B",
+      "case_id": "B07",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 803
+    },
+    {
+      "experiment": "B",
+      "case_id": "B07",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 803
+    },
+    {
+      "experiment": "B",
+      "case_id": "B08",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 2256
+    },
+    {
+      "experiment": "B",
+      "case_id": "B08",
+      "method": "generic_projection",
+      "matched": false,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 807
+    },
+    {
+      "experiment": "B",
+      "case_id": "B08",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 2256
+    },
+    {
+      "experiment": "B",
+      "case_id": "B08",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 2256
+    },
+    {
+      "experiment": "B",
+      "case_id": "B08",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 2256
+    },
+    {
+      "experiment": "B",
+      "case_id": "B09",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "serialized_bytes": 575
+    },
+    {
+      "experiment": "B",
+      "case_id": "B09",
+      "method": "generic_projection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "serialized_bytes": 575
+    },
+    {
+      "experiment": "B",
+      "case_id": "B09",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "serialized_bytes": 575
+    },
+    {
+      "experiment": "B",
+      "case_id": "B09",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "serialized_bytes": 575
+    },
+    {
+      "experiment": "B",
+      "case_id": "B09",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "no_matching_observation"
+        ]
+      ],
+      "serialized_bytes": 575
+    },
+    {
+      "experiment": "B",
+      "case_id": "B10",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 2572
+    },
+    {
+      "experiment": "B",
+      "case_id": "B10",
+      "method": "generic_projection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 1123
+    },
+    {
+      "experiment": "B",
+      "case_id": "B10",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 1123
+    },
+    {
+      "experiment": "B",
+      "case_id": "B10",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 1123
+    },
+    {
+      "experiment": "B",
+      "case_id": "B10",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "actual": [
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ],
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ]
+      ],
+      "serialized_bytes": 1123
+    },
+    {
+      "experiment": "B",
+      "case_id": "B11",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 801
+    },
+    {
+      "experiment": "B",
+      "case_id": "B11",
+      "method": "generic_projection",
+      "matched": false,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 744
+    },
+    {
+      "experiment": "B",
+      "case_id": "B11",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 1190
+    },
+    {
+      "experiment": "B",
+      "case_id": "B11",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 801
+    },
+    {
+      "experiment": "B",
+      "case_id": "B11",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 801
+    },
+    {
+      "experiment": "B",
+      "case_id": "B12",
+      "method": "full_raw",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 6701
+    },
+    {
+      "experiment": "B",
+      "case_id": "B12",
+      "method": "generic_projection",
+      "matched": false,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "UNKNOWN",
+          "coverage_not_complete"
+        ]
+      ],
+      "serialized_bytes": 750
+    },
+    {
+      "experiment": "B",
+      "case_id": "B12",
+      "method": "per_claim_rule",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 1326
+    },
+    {
+      "experiment": "B",
+      "case_id": "B12",
+      "method": "rule_union_prune",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 931
+    },
+    {
+      "experiment": "B",
+      "case_id": "B12",
+      "method": "joint_contract_selection",
+      "matched": true,
+      "expected": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "actual": [
+        [
+          "REFUTED",
+          "positive_event_witness"
+        ],
+        [
+          "REFUTED",
+          "complete_adjacent_gap"
+        ]
+      ],
+      "serialized_bytes": 931
+    }
+  ],
+  "limitations": "Development fixtures with structured claims; no live incidents, no LLM effect, no token or money savings measured."
+}

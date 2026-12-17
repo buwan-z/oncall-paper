@@ -1,0 +1,11 @@
+{
+  "runs_audited": 5616,
+  "tool_responses_audited": 54143,
+  "original_files_unchanged": 192,
+  "frozen_files_valid": 47,
+  "complete_declared_matrix": true,
+  "graph_sql_results_equal": true,
+  "scope_window_version_accounting": "passed",
+  "network_imports": 0,
+  "limitations": "Structural audit; all worlds synthetic, no real fault generalization or LLM evaluation."
+}

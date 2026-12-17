@@ -1,0 +1,1038 @@
+[
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-04bb2cb0576c",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "application/s2"
+    ]
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-04bb2cb0576c",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "application/s2"
+    ]
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-04bb2cb0576c",
+    "disposition": "verified_or_repaired_references",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "application/s2",
+      "consumer/s2"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "UNKNOWN",
+    "case": "case-085b2241491d",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "UNKNOWN",
+    "case": "case-085b2241491d",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "UNKNOWN",
+    "case": "case-085b2241491d",
+    "disposition": "verified_or_repaired_references",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "SOURCE_IDLE",
+    "before": "SOURCE_IDLE",
+    "case": "case-0be4492e58b5",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "request",
+      "rules",
+      "ws/s1"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "SOURCE_IDLE",
+    "before": "SOURCE_IDLE",
+    "case": "case-0be4492e58b5",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "rules",
+      "ws/s1"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-0be4492e58b5",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "registry",
+      "request",
+      "rules",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "NORMAL_IDLE",
+    "before": "SOURCE_IDLE",
+    "case": "case-10b64a3e1fa2",
+    "disposition": "replaced_with_verified_result",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "NORMAL_IDLE",
+    "before": "SOURCE_IDLE",
+    "case": "case-10b64a3e1fa2",
+    "disposition": "replaced_with_verified_result",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-10b64a3e1fa2",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "RULE_MISSING",
+    "before": "RULE_MISSING",
+    "case": "case-27f5ae05a1e0",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "RULE_MISSING",
+    "before": "RULE_MISSING",
+    "case": "case-27f5ae05a1e0",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "RULE_MISSING",
+    "case": "case-27f5ae05a1e0",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "rules"
+    ]
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-3833bfb1ed42",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-3833bfb1ed42",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "DELIVERED",
+    "before": "UNKNOWN",
+    "case": "case-3833bfb1ed42",
+    "disposition": "replaced_with_verified_result",
+    "method": "runbook_qwen",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "BROKER_MISMATCH",
+    "before": "BROKER_MISMATCH",
+    "case": "case-38e40c99a9da",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "mapper",
+      "request",
+      "rules",
+      "source",
+      "ws/s2"
+    ],
+    "refs_removed": [
+      "id: mapper, status: ok, facts: endpoint: broker-b",
+      "id: source, status: ok, facts: endpoint: broker-a"
+    ]
+  },
+  {
+    "after": "BROKER_MISMATCH",
+    "before": "BROKER_MISMATCH",
+    "case": "case-38e40c99a9da",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "rules",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-38e40c99a9da",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "WS_ROUTE_ERROR",
+    "case": "case-3e784c8b6cc1",
+    "disposition": "replaced_with_verified_result",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "id:request",
+      "id:ws/s1"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "WS_ROUTE_ERROR",
+    "case": "case-3e784c8b6cc1",
+    "disposition": "replaced_with_verified_result",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-3e784c8b6cc1",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1",
+      "registry",
+      "request",
+      "rules",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "CONSUMER_DOWN",
+    "before": "CONSUMER_DOWN",
+    "case": "case-42d123c42d5b",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s1"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "CONSUMER_DOWN",
+    "before": "CONSUMER_DOWN",
+    "case": "case-42d123c42d5b",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s1"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "CONSUMER_DOWN",
+    "case": "case-42d123c42d5b",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1"
+    ]
+  },
+  {
+    "after": "DMI_REJECT",
+    "before": "DMI_REJECT",
+    "case": "case-4ad3c6663ff6",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "mapper",
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DMI_REJECT",
+    "before": "DMI_REJECT",
+    "case": "case-4ad3c6663ff6",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "PRODUCER_CONSUMER_LINK",
+    "case": "case-4ad3c6663ff6",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s2",
+      "mapper",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-58ba9d6541f8",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "contract/s2"
+    ]
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-58ba9d6541f8",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "contract/s2"
+    ]
+  },
+  {
+    "after": "DELIVERED",
+    "before": "UNKNOWN",
+    "case": "case-58ba9d6541f8",
+    "disposition": "replaced_with_verified_result",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-69f4c4893fff",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-69f4c4893fff",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "DELIVERED",
+    "before": "UNKNOWN",
+    "case": "case-69f4c4893fff",
+    "disposition": "replaced_with_verified_result",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1",
+      "registry",
+      "rules"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "RESOURCE_EVICTION",
+    "case": "case-6fff07f77333",
+    "disposition": "more_evidence_needed",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1: available: false, terminated: evicted"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "PRODUCER_CONSUMER_LINK",
+    "case": "case-6fff07f77333",
+    "disposition": "more_evidence_needed",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1",
+      "producer/s1",
+      "request",
+      "rules",
+      "source",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "RESOURCE_EVICTION",
+    "case": "case-6fff07f77333",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1",
+      "node/s1"
+    ]
+  },
+  {
+    "after": "BUILD_MISMATCH",
+    "before": "WS_ROUTE_ERROR",
+    "case": "case-73afcbd80d45",
+    "disposition": "replaced_with_verified_result",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "build/s1",
+      "release",
+      "request",
+      "ws/s1"
+    ],
+    "refs_removed": [
+      "id: ws/s1, status: ok, facts: {handshake: true, protocol_error: true, received: false}"
+    ]
+  },
+  {
+    "after": "BUILD_MISMATCH",
+    "before": "WS_ROUTE_ERROR",
+    "case": "case-73afcbd80d45",
+    "disposition": "replaced_with_verified_result",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "build/s1",
+      "release",
+      "request"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-73afcbd80d45",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1",
+      "registry",
+      "request",
+      "rules",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "WS_ROUTE_ERROR",
+    "before": "WS_ROUTE_ERROR",
+    "case": "case-77907f297a00",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "ingress/s2",
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": [
+      "id: ingress/s2, requested_route: /unconfigured-subscription-route",
+      "id: ws/s2, handshake_http: 404"
+    ]
+  },
+  {
+    "after": "WS_ROUTE_ERROR",
+    "before": "WS_ROUTE_ERROR",
+    "case": "case-77907f297a00",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "WS_ROUTE_ERROR",
+    "before": "WS_ROUTE_ERROR",
+    "case": "case-77907f297a00",
+    "disposition": "verified_or_repaired_references",
+    "method": "runbook_qwen",
+    "refs_added": [
+      "request"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "FIELD_MISMATCH",
+    "before": "FIELD_MISMATCH",
+    "case": "case-86620d27cb18",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "FIELD_MISMATCH",
+    "before": "FIELD_MISMATCH",
+    "case": "case-86620d27cb18",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "FIELD_MISMATCH",
+    "before": "FIELD_MISMATCH",
+    "case": "case-86620d27cb18",
+    "disposition": "verified_or_repaired_references",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "REGISTRY_FAILURE",
+    "case": "case-88ffb925b02a",
+    "disposition": "replaced_with_verified_result",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "request",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "REGISTRY_FAILURE",
+    "case": "case-88ffb925b02a",
+    "disposition": "replaced_with_verified_result",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "request",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "REGISTRY_FAILURE",
+    "case": "case-88ffb925b02a",
+    "disposition": "replaced_with_verified_result",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "rules",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "PRODUCER_CONSUMER_LINK",
+    "case": "case-8b3347c92506",
+    "disposition": "more_evidence_needed",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s2",
+      "producer/s2"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "PRODUCER_CONSUMER_LINK",
+    "case": "case-8b3347c92506",
+    "disposition": "more_evidence_needed",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s2",
+      "producer/s2",
+      "request",
+      "rules",
+      "source",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-8b3347c92506",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s2",
+      "registry",
+      "request",
+      "rules",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "WRONG_APP",
+    "before": "WRONG_APP",
+    "case": "case-a5e5cc78b378",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "WRONG_APP",
+    "before": "WRONG_APP",
+    "case": "case-a5e5cc78b378",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "WRONG_APP",
+    "before": "RULE_NOT_LOADED",
+    "case": "case-a5e5cc78b378",
+    "disposition": "replaced_with_verified_result",
+    "method": "runbook_qwen",
+    "refs_added": [
+      "ws/s2"
+    ],
+    "refs_removed": [
+      "rules"
+    ]
+  },
+  {
+    "after": "BROKER_MAPPER_REJECT",
+    "before": "BROKER_MAPPER_REJECT",
+    "case": "case-a85f4c61a664",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "broker",
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": [
+      "id: broker, status: ok, facts: {delivery_rejected: true, received_event: 71}"
+    ]
+  },
+  {
+    "after": "BROKER_MAPPER_REJECT",
+    "before": "BROKER_MAPPER_REJECT",
+    "case": "case-a85f4c61a664",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "SOURCE_IDLE",
+    "case": "case-a85f4c61a664",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s2",
+      "mapper",
+      "registry",
+      "request",
+      "rules",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "APPLICATION_DISPLAY",
+    "before": "APPLICATION_DISPLAY",
+    "case": "case-bf209ddb0a35",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "APPLICATION_DISPLAY",
+    "before": "APPLICATION_DISPLAY",
+    "case": "case-bf209ddb0a35",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-bf209ddb0a35",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1",
+      "registry",
+      "request",
+      "rules",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "APPLICATION_DISPLAY",
+    "case": "case-bfa788176797",
+    "disposition": "replaced_with_verified_result",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "request",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "DELIVERED",
+    "case": "case-bfa788176797",
+    "disposition": "replaced_with_verified_result",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "request",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-bfa788176797",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1",
+      "registry",
+      "request",
+      "rules",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "PRODUCER_CONSUMER_LINK",
+    "before": "DELIVERED",
+    "case": "case-cbcae3cabf8f",
+    "disposition": "replaced_with_verified_result",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "rules",
+      "source"
+    ]
+  },
+  {
+    "after": "PRODUCER_CONSUMER_LINK",
+    "before": "PRODUCER_CONSUMER_LINK",
+    "case": "case-cbcae3cabf8f",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s1"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "DMI_REJECT",
+    "case": "case-cbcae3cabf8f",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "consumer/s1",
+      "dmi"
+    ]
+  },
+  {
+    "after": "PRODUCER_DOWN",
+    "before": "PRODUCER_DOWN",
+    "case": "case-d1677a3bc85a",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "request",
+      "rules",
+      "source",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "PRODUCER_DOWN",
+    "before": "PRODUCER_DOWN",
+    "case": "case-d1677a3bc85a",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "rules",
+      "source",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-d1677a3bc85a",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "RULE_NOT_LOADED",
+    "before": "RULE_MISSING",
+    "case": "case-d9e08fccd1b6",
+    "disposition": "replaced_with_verified_result",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "deployed",
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "RULE_NOT_LOADED",
+    "before": "RULE_MISSING",
+    "case": "case-d9e08fccd1b6",
+    "disposition": "replaced_with_verified_result",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "deployed",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "DEFERRED",
+    "before": "RULE_MISSING",
+    "case": "case-d9e08fccd1b6",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "rules"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "SOURCE_IDLE",
+    "case": "case-dcc628d68afb",
+    "disposition": "more_evidence_needed",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "source"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "BROKER_MISMATCH",
+    "case": "case-dcc628d68afb",
+    "disposition": "more_evidence_needed",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "request",
+      "source"
+    ]
+  },
+  {
+    "after": "DEFERRED",
+    "before": "UNKNOWN",
+    "case": "case-dcc628d68afb",
+    "disposition": "more_evidence_needed",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "registry",
+      "request",
+      "rules",
+      "ws/s1"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "DELIVERED",
+    "case": "case-df516f2e9954",
+    "disposition": "replaced_with_verified_result",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "request",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "DELIVERED",
+    "case": "case-df516f2e9954",
+    "disposition": "replaced_with_verified_result",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": [
+      "request",
+      "ws/s2"
+    ]
+  },
+  {
+    "after": "UNKNOWN",
+    "before": "UNKNOWN",
+    "case": "case-df516f2e9954",
+    "disposition": "verified_or_repaired_references",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "REGISTRY_FAILURE",
+    "before": "REGISTRY_FAILURE",
+    "case": "case-e373098d6cee",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "REGISTRY_FAILURE",
+    "before": "REGISTRY_FAILURE",
+    "case": "case-e373098d6cee",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [
+      "request",
+      "ws/s2"
+    ],
+    "refs_removed": []
+  },
+  {
+    "after": "REGISTRY_FAILURE",
+    "before": "REGISTRY_FAILURE",
+    "case": "case-e373098d6cee",
+    "disposition": "verified_or_repaired_references",
+    "method": "runbook_qwen",
+    "refs_added": [
+      "request"
+    ],
+    "refs_removed": [
+      "rules"
+    ]
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-fd898e4dfc9f",
+    "disposition": "verified_or_repaired_references",
+    "method": "compact_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "DELIVERED",
+    "before": "DELIVERED",
+    "case": "case-fd898e4dfc9f",
+    "disposition": "verified_or_repaired_references",
+    "method": "raw_qwen_final",
+    "refs_added": [],
+    "refs_removed": []
+  },
+  {
+    "after": "DELIVERED",
+    "before": "UNKNOWN",
+    "case": "case-fd898e4dfc9f",
+    "disposition": "replaced_with_verified_result",
+    "method": "runbook_qwen",
+    "refs_added": [],
+    "refs_removed": [
+      "registry",
+      "rules"
+    ]
+  }
+]

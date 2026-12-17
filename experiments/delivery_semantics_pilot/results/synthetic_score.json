@@ -1,0 +1,25 @@
+{
+  "units": 18,
+  "provenance": "synthetic_handwritten_checker_boundary_cases",
+  "not_real_system_or_generalization_evidence": true,
+  "methods": {
+    "checker": {
+      "correct": 18,
+      "content_violations": 4,
+      "detected_content_violations": 4,
+      "normal_cases": 8,
+      "false_content_alarms_on_normal": 0,
+      "unknown_expected": 5,
+      "unknown_correct": 5
+    },
+    "strong_rule_baseline": {
+      "correct": 18,
+      "content_violations": 4,
+      "detected_content_violations": 4,
+      "normal_cases": 8,
+      "false_content_alarms_on_normal": 0,
+      "unknown_expected": 5,
+      "unknown_correct": 5
+    }
+  }
+}

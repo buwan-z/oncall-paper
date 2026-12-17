@@ -1,0 +1,10 @@
+{
+  "graph_nodes": 225,
+  "graph_edges": 302,
+  "cross_scope_edges": 0,
+  "requests_audited": 37,
+  "repeated_prompt_tool_payloads_audited": 139,
+  "scope_and_forbidden_source_checks": "passed",
+  "request_budget_and_usage_arithmetic": "passed",
+  "caveat": "Structural audit; independent targeted semantic review is in REVIEW.md, not a blind semantic benchmark."
+}

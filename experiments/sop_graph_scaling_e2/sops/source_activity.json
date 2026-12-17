@@ -1,0 +1,37 @@
+{
+  "id": "source_activity",
+  "title": "源端窗口内活动核对",
+  "order": 1,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "activity",
+  "condition": null,
+  "evidence_routes": [
+    [
+      "source_summary"
+    ],
+    [
+      "source"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "source_summary",
+      "tool": "source_summary",
+      "requires": []
+    },
+    {
+      "id": "source",
+      "tool": "source",
+      "requires": []
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

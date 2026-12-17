@@ -1,0 +1,11 @@
+{
+  "source_archive": "/home/buwan/JN-problem/mapper多通道问题/DataStub_v0.3.6辅助资料/source/datastub-0.3.6-source.tar.gz",
+  "source_archive_sha256": "68e77c1f212647391464e4fb6b06bd3ebb94d33d1ca9b4f09949bef621211b40",
+  "harness_sha256": "fb30ff4c23e6c263e91a0259e04f4c52013af0b5f500eede2e841265ddf29069",
+  "binary_sha256": "96e4ee9b3bc96a24d66797f525ef70c36bd418fc56726a216ddcae297c43b92d",
+  "runtime_source_boundary": "gRPC -> real producer -> ZeroMQ -> real consumer -> WS; HTTP registry simulator",
+  "network_during_build": "none; GOPROXY=off; GOSUMDB=off",
+  "toolchain_image_id_from_historical_build_record": "sha256:e0cffc405270b9114fac7706d07c373727d1b42b0e47c525b9cd1ab1097779ff",
+  "toolchain_note": "image identity supplied from independently checked local cached image; binary Go version printed during final verification",
+  "verified_binary_go_version": "go1.24.13"
+}

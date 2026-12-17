@@ -1,0 +1,11 @@
+{
+  "runs": 8352,
+  "exact_matrix": true,
+  "responses_match_frozen_backend": 64104,
+  "independent_scores_recomputed": true,
+  "unsupported_determinate_answers": 0,
+  "e2_frozen_files_unchanged": 47,
+  "original_files_unchanged": 192,
+  "prior_stress_exclusion_checked": true,
+  "scope": "post-hoc reuse of known synthetic E2; no new incident or novelty claim"
+}

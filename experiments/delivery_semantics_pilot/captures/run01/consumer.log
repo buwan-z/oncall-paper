@@ -1,0 +1,11 @@
+I1129 14:51:15.355658       1 consumer.go:807] datastub-consumer version: 0.3.6, build time: 2026-10-19T06:56:38Z
+I1129 14:51:15.355762       1 consumer.go:808] Configuration loaded successfully, cloud registry URL: http://172.30.0.1:45687, address: 0.0.0.0, port: 9511
+I1129 14:51:15.356527       1 consumer.go:814] Starting datastub-consumer server at 0.0.0.0:9511
+W1129 14:51:15.609880       1 consumer.go:263] Snapshot target error app_id=nf device_name=d1 topic=event_tick: registry HTTP 404: http://172.30.0.1:45687/get_producer_address?device_name=d1&device_topic=event_tick
+W1129 14:51:15.609932       1 consumer.go:263] Snapshot target error app_id=nf device_name=d0 topic=event_tick: registry HTTP 404: http://172.30.0.1:45687/get_producer_address?device_name=d0&device_topic=event_tick
+W1129 14:51:15.609933       1 consumer.go:263] Snapshot target error app_id=nr device_name=d0 topic=event_tick: registry HTTP 404: http://172.30.0.1:45687/get_producer_address?device_name=d0&device_topic=event_tick
+W1129 14:51:15.610243       1 consumer.go:263] Snapshot target error app_id=nc device_name=d0 topic=event_tick: registry HTTP 404: http://172.30.0.1:45687/get_producer_address?device_name=d0&device_topic=event_tick
+W1129 14:51:15.610576       1 consumer.go:263] Snapshot target error app_id=a device_name=d0 topic=event_tick: registry HTTP 404: http://172.30.0.1:45687/get_producer_address?device_name=d0&device_topic=event_tick
+W1129 14:51:15.611032       1 consumer.go:263] Snapshot target error app_id=ab device_name=d0 topic=event_tick: registry HTTP 404: http://172.30.0.1:45687/get_producer_address?device_name=d0&device_topic=event_tick
+W1129 14:51:15.611462       1 consumer.go:263] Snapshot target error app_id=cf device_name=d0 topic=event_tick: registry HTTP 404: http://172.30.0.1:45687/get_producer_address?device_name=d0&device_topic=event_tick
+W1129 14:51:27.064138       1 consumer.go:263] Snapshot target error app_id=cf device_name=d0 topic=event_tick: registry HTTP 404: http://172.30.0.1:45687/get_producer_address?device_name=d0&device_topic=event_tick

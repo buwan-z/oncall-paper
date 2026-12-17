@@ -1,0 +1,1762 @@
+{
+  "dry_run": true,
+  "task": {
+    "scope": "scope-930ab10e5d34",
+    "symptoms": [
+      "fields_mode"
+    ],
+    "anchors": {
+      "app": "a",
+      "device": "d0",
+      "topic": "event_tick",
+      "session": "a-epoch0"
+    },
+    "window": {
+      "start": 1.2919259269999999,
+      "end": 3.339257308
+    },
+    "tool_budget": 10,
+    "available_tools": [
+      "ground",
+      "rule",
+      "session",
+      "ws",
+      "source",
+      "registry",
+      "related_rules"
+    ]
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "scope-930ab10e5d34/Component/producer",
+        "kind": "Component",
+        "name": "producer",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "declaration",
+        "attrs": {
+          "role": "producer"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Instance/producer",
+        "kind": "Instance",
+        "name": "producer",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "role": "producer",
+          "identity_source": "dedicated_harness_container"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Component/consumer",
+        "kind": "Component",
+        "name": "consumer",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "declaration",
+        "attrs": {
+          "role": "consumer"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Instance/consumer",
+        "kind": "Instance",
+        "name": "consumer",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "role": "consumer",
+          "identity_source": "dedicated_harness_container"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Device/d0",
+        "kind": "Device",
+        "name": "d0",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "identity_origin": "source_simulator"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Device/d1",
+        "kind": "Device",
+        "name": "d1",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "identity_origin": "source_simulator"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "kind": "DataChannel",
+        "name": "d0/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration",
+        "attrs": {
+          "device_name": "d0",
+          "device_topic": "event_tick"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/DataChannel/d1/event_tick",
+        "kind": "DataChannel",
+        "name": "d1/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration",
+        "attrs": {
+          "device_name": "d1",
+          "device_topic": "event_tick"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Application/nf",
+        "kind": "Application",
+        "name": "nf",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred",
+        "attrs": {
+          "app_id": "nf"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/SubscriptionRule/nf/d0/event_tick",
+        "kind": "SubscriptionRule",
+        "name": "nf/d0/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "nf",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "white"
+          ],
+          "device_name": "d0",
+          "device_topic": "event_tick",
+          "declared_config_basis": "first captured registry record; static-window assumption",
+          "observed_at": 0.570361066
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Application/nr",
+        "kind": "Application",
+        "name": "nr",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred",
+        "attrs": {
+          "app_id": "nr"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/SubscriptionRule/nr/d0/event_tick",
+        "kind": "SubscriptionRule",
+        "name": "nr/d0/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "nr",
+          "data_mode": "raw",
+          "device_name": "d0",
+          "device_topic": "event_tick",
+          "declared_config_basis": "first captured registry record; static-window assumption",
+          "observed_at": 0.570361066
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Application/nc",
+        "kind": "Application",
+        "name": "nc",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred",
+        "attrs": {
+          "app_id": "nc"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/SubscriptionRule/nc/d0/event_tick",
+        "kind": "SubscriptionRule",
+        "name": "nc/d0/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "nc",
+          "data_mode": "filtered+raw",
+          "device_fields": [
+            "sequence",
+            "white"
+          ],
+          "device_name": "d0",
+          "device_topic": "event_tick",
+          "declared_config_basis": "first captured registry record; static-window assumption",
+          "observed_at": 0.570361066
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Application/a",
+        "kind": "Application",
+        "name": "a",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred",
+        "attrs": {
+          "app_id": "a"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "kind": "SubscriptionRule",
+        "name": "a/d0/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "a",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "white"
+          ],
+          "device_name": "d0",
+          "device_topic": "event_tick",
+          "declared_config_basis": "first captured registry record; static-window assumption",
+          "observed_at": 0.570361066
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Application/ab",
+        "kind": "Application",
+        "name": "ab",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred",
+        "attrs": {
+          "app_id": "ab"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/SubscriptionRule/ab/d0/event_tick",
+        "kind": "SubscriptionRule",
+        "name": "ab/d0/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "ab",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "black"
+          ],
+          "device_name": "d0",
+          "device_topic": "event_tick",
+          "declared_config_basis": "first captured registry record; static-window assumption",
+          "observed_at": 0.570361066
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/Application/cf",
+        "kind": "Application",
+        "name": "cf",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred",
+        "attrs": {
+          "app_id": "cf"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/SubscriptionRule/cf/d0/event_tick",
+        "kind": "SubscriptionRule",
+        "name": "cf/d0/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "cf",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "white"
+          ],
+          "device_name": "d0",
+          "device_topic": "event_tick",
+          "declared_config_basis": "first captured registry record; static-window assumption",
+          "observed_at": 0.570361066
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/SubscriptionRule/nf/d1/event_tick",
+        "kind": "SubscriptionRule",
+        "name": "nf/d1/event_tick",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "nf",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "white"
+          ],
+          "device_name": "d1",
+          "device_topic": "event_tick",
+          "declared_config_basis": "first captured registry record; static-window assumption",
+          "observed_at": 0.571858133
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/ConsumerSession/nf-epoch0",
+        "kind": "ConsumerSession",
+        "name": "nf-epoch0",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "nf",
+          "opened_elapsed": 0.888765126,
+          "mode": "filtered",
+          "closed_elapsed": 20.542935139,
+          "static_contract_assumed": true,
+          "effective_rule_basis": "controlled_static_contract_assumption_not_runtime_version"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/ConsumerSession/nr-epoch0",
+        "kind": "ConsumerSession",
+        "name": "nr-epoch0",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "nr",
+          "opened_elapsed": 0.889293193,
+          "mode": "raw",
+          "closed_elapsed": 20.542997321,
+          "static_contract_assumed": true,
+          "effective_rule_basis": "controlled_static_contract_assumption_not_runtime_version"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/ConsumerSession/nc-epoch0",
+        "kind": "ConsumerSession",
+        "name": "nc-epoch0",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "nc",
+          "opened_elapsed": 0.889889138,
+          "mode": "filtered+raw",
+          "closed_elapsed": 20.54311003,
+          "static_contract_assumed": true,
+          "effective_rule_basis": "controlled_static_contract_assumption_not_runtime_version"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "kind": "ConsumerSession",
+        "name": "a-epoch0",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "a",
+          "opened_elapsed": 0.890416759,
+          "mode": "filtered",
+          "closed_elapsed": 20.543168296,
+          "static_contract_assumed": true,
+          "effective_rule_basis": "controlled_static_contract_assumption_not_runtime_version"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/ConsumerSession/ab-epoch0",
+        "kind": "ConsumerSession",
+        "name": "ab-epoch0",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "ab",
+          "opened_elapsed": 0.89082036,
+          "mode": "filtered",
+          "closed_elapsed": 20.543209622,
+          "static_contract_assumed": true,
+          "effective_rule_basis": "controlled_static_contract_assumption_not_runtime_version"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/ConsumerSession/cf-epoch0",
+        "kind": "ConsumerSession",
+        "name": "cf-epoch0",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "cf",
+          "opened_elapsed": 0.891225057,
+          "mode": "filtered",
+          "closed_elapsed": 20.543251163,
+          "static_contract_assumed": true,
+          "effective_rule_basis": "controlled_static_contract_assumption_not_runtime_version"
+        }
+      },
+      {
+        "id": "scope-930ab10e5d34/ConsumerSession/cf-epoch1",
+        "kind": "ConsumerSession",
+        "name": "cf-epoch1",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed",
+        "attrs": {
+          "app_id": "cf",
+          "opened_elapsed": 12.448928171,
+          "mode": "filtered+raw",
+          "closed_elapsed": 20.543292978,
+          "static_contract_assumed": false,
+          "effective_rule_basis": "unknown_actual_cached_version"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "start": "scope-930ab10e5d34/Instance/producer",
+        "end": "scope-930ab10e5d34/Component/producer",
+        "type": "INSTANCE_OF",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/Instance/consumer",
+        "end": "scope-930ab10e5d34/Component/consumer",
+        "type": "INSTANCE_OF",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "end": "scope-930ab10e5d34/Device/d0",
+        "type": "FOR_DEVICE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "end": "scope-930ab10e5d34/Instance/producer",
+        "type": "PRODUCER_CANDIDATE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred"
+      },
+      {
+        "start": "scope-930ab10e5d34/DataChannel/d1/event_tick",
+        "end": "scope-930ab10e5d34/Device/d1",
+        "type": "FOR_DEVICE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/DataChannel/d1/event_tick",
+        "end": "scope-930ab10e5d34/Instance/producer",
+        "type": "PRODUCER_CANDIDATE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/nf",
+        "end": "scope-930ab10e5d34/SubscriptionRule/nf/d0/event_tick",
+        "type": "HAS_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/SubscriptionRule/nf/d0/event_tick",
+        "end": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "type": "SELECTS",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/nr",
+        "end": "scope-930ab10e5d34/SubscriptionRule/nr/d0/event_tick",
+        "type": "HAS_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/SubscriptionRule/nr/d0/event_tick",
+        "end": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "type": "SELECTS",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/nc",
+        "end": "scope-930ab10e5d34/SubscriptionRule/nc/d0/event_tick",
+        "type": "HAS_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/SubscriptionRule/nc/d0/event_tick",
+        "end": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "type": "SELECTS",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/a",
+        "end": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "type": "HAS_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "end": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "type": "SELECTS",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/ab",
+        "end": "scope-930ab10e5d34/SubscriptionRule/ab/d0/event_tick",
+        "type": "HAS_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/SubscriptionRule/ab/d0/event_tick",
+        "end": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "type": "SELECTS",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/cf",
+        "end": "scope-930ab10e5d34/SubscriptionRule/cf/d0/event_tick",
+        "type": "HAS_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/SubscriptionRule/cf/d0/event_tick",
+        "end": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "type": "SELECTS",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/nf",
+        "end": "scope-930ab10e5d34/SubscriptionRule/nf/d1/event_tick",
+        "type": "HAS_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/SubscriptionRule/nf/d1/event_tick",
+        "end": "scope-930ab10e5d34/DataChannel/d1/event_tick",
+        "type": "SELECTS",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/nf",
+        "end": "scope-930ab10e5d34/ConsumerSession/nf-epoch0",
+        "type": "HAS_SESSION",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/nf-epoch0",
+        "end": "scope-930ab10e5d34/Instance/consumer",
+        "type": "HANDLED_BY",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/nf-epoch0",
+        "end": "scope-930ab10e5d34/SubscriptionRule/nf/d0/event_tick",
+        "type": "CAPTURES_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/nf-epoch0",
+        "end": "scope-930ab10e5d34/SubscriptionRule/nf/d1/event_tick",
+        "type": "CAPTURES_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/nr",
+        "end": "scope-930ab10e5d34/ConsumerSession/nr-epoch0",
+        "type": "HAS_SESSION",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/nr-epoch0",
+        "end": "scope-930ab10e5d34/Instance/consumer",
+        "type": "HANDLED_BY",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/nr-epoch0",
+        "end": "scope-930ab10e5d34/SubscriptionRule/nr/d0/event_tick",
+        "type": "CAPTURES_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/nc",
+        "end": "scope-930ab10e5d34/ConsumerSession/nc-epoch0",
+        "type": "HAS_SESSION",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/nc-epoch0",
+        "end": "scope-930ab10e5d34/Instance/consumer",
+        "type": "HANDLED_BY",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/nc-epoch0",
+        "end": "scope-930ab10e5d34/SubscriptionRule/nc/d0/event_tick",
+        "type": "CAPTURES_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/a",
+        "end": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "type": "HAS_SESSION",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "end": "scope-930ab10e5d34/Instance/consumer",
+        "type": "HANDLED_BY",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "end": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "type": "CAPTURES_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/ab",
+        "end": "scope-930ab10e5d34/ConsumerSession/ab-epoch0",
+        "type": "HAS_SESSION",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/ab-epoch0",
+        "end": "scope-930ab10e5d34/Instance/consumer",
+        "type": "HANDLED_BY",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/ab-epoch0",
+        "end": "scope-930ab10e5d34/SubscriptionRule/ab/d0/event_tick",
+        "type": "CAPTURES_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/cf",
+        "end": "scope-930ab10e5d34/ConsumerSession/cf-epoch0",
+        "type": "HAS_SESSION",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/cf-epoch0",
+        "end": "scope-930ab10e5d34/Instance/consumer",
+        "type": "HANDLED_BY",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/cf-epoch0",
+        "end": "scope-930ab10e5d34/SubscriptionRule/cf/d0/event_tick",
+        "type": "CAPTURES_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "configuration"
+      },
+      {
+        "start": "scope-930ab10e5d34/Application/cf",
+        "end": "scope-930ab10e5d34/ConsumerSession/cf-epoch1",
+        "type": "HAS_SESSION",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/cf-epoch1",
+        "end": "scope-930ab10e5d34/Instance/consumer",
+        "type": "HANDLED_BY",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "observed"
+      },
+      {
+        "start": "scope-930ab10e5d34/ConsumerSession/cf-epoch1",
+        "end": "scope-930ab10e5d34/SubscriptionRule/cf/d0/event_tick",
+        "type": "CAPTURES_RULE",
+        "scope": "scope-930ab10e5d34",
+        "fact_class": "inferred"
+      }
+    ],
+    "notice": "target scope only; static contract assumptions are not observed effective version IDs"
+  },
+  "sops": [
+    {
+      "id": "fields_mode",
+      "title": "字段或模式不符合",
+      "variables": {
+        "scope": "required",
+        "app": "Application",
+        "device": "Device",
+        "topic": "DataChannel",
+        "session": "ConsumerSession optional; missing remains unknown"
+      },
+      "applicability": {
+        "symptoms_any": [
+          "fields_mode"
+        ]
+      },
+      "goals": [
+        {
+          "id": "delivery",
+          "required_provides": [
+            "rule_read",
+            "session_read",
+            "ws_read",
+            "source_read"
+          ]
+        }
+      ],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "steps": [
+        {
+          "id": "ground",
+          "order": 0,
+          "applicability": {},
+          "prerequisites": [],
+          "tool": "ground",
+          "variables": [
+            "scope",
+            "anchors"
+          ],
+          "provides": [
+            "grounded"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 0
+        },
+        {
+          "id": "rule",
+          "order": 1,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "rule",
+          "variables": [
+            "rule"
+          ],
+          "provides": [
+            "rule_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 10
+        },
+        {
+          "id": "session",
+          "order": 2,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "session",
+          "variables": [
+            "session"
+          ],
+          "provides": [
+            "session_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 20
+        },
+        {
+          "id": "ws",
+          "order": 3,
+          "applicability": {},
+          "prerequisites": [
+            "session_read"
+          ],
+          "tool": "ws",
+          "variables": [
+            "session",
+            "channel"
+          ],
+          "provides": [
+            "ws_read"
+          ],
+          "branches": [
+            {
+              "when": {
+                "sample_count": 0
+              },
+              "note": "finite silence does not prove fault; obtain source and preserve unknown"
+            }
+          ],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 2,
+          "priority": 30
+        },
+        {
+          "id": "source",
+          "order": 4,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "source",
+          "variables": [
+            "channel"
+          ],
+          "provides": [
+            "source_read"
+          ],
+          "branches": [
+            {
+              "when": {
+                "derived_status": "CONTENT_VIOLATION"
+              },
+              "activate_steps": [
+                "related_rules"
+              ],
+              "add_requirements": [
+                "related_rules_read"
+              ],
+              "note": "content counterexample warrants checking configured sibling rules; does not prove internal root cause"
+            }
+          ],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 2,
+          "priority": 40
+        },
+        {
+          "id": "related_rules",
+          "order": 5,
+          "applicability": {
+            "activated": true
+          },
+          "prerequisites": [
+            "rule_read"
+          ],
+          "tool": "related_rules",
+          "variables": [
+            "channel"
+          ],
+          "provides": [
+            "related_rules_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 60
+        }
+      ]
+    },
+    {
+      "id": "intermittent",
+      "title": "间歇接收与重连",
+      "variables": {
+        "scope": "required",
+        "app": "Application",
+        "device": "Device",
+        "topic": "DataChannel",
+        "session": "ConsumerSession optional; missing remains unknown"
+      },
+      "applicability": {
+        "symptoms_any": [
+          "intermittent"
+        ]
+      },
+      "goals": [
+        {
+          "id": "continuity",
+          "required_provides": [
+            "session_read",
+            "source_read",
+            "client_read"
+          ]
+        }
+      ],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "steps": [
+        {
+          "id": "ground",
+          "order": 0,
+          "applicability": {},
+          "prerequisites": [],
+          "tool": "ground",
+          "variables": [
+            "scope",
+            "anchors"
+          ],
+          "provides": [
+            "grounded"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 0
+        },
+        {
+          "id": "session",
+          "order": 1,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "session",
+          "variables": [
+            "session"
+          ],
+          "provides": [
+            "session_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 20
+        },
+        {
+          "id": "ws",
+          "order": 2,
+          "applicability": {},
+          "prerequisites": [
+            "session_read"
+          ],
+          "tool": "ws",
+          "variables": [
+            "session",
+            "channel"
+          ],
+          "provides": [
+            "ws_read"
+          ],
+          "branches": [
+            {
+              "when": {
+                "sample_count": 0
+              },
+              "note": "finite silence does not prove fault; obtain source and preserve unknown"
+            }
+          ],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 2,
+          "priority": 30
+        },
+        {
+          "id": "source",
+          "order": 3,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "source",
+          "variables": [
+            "channel"
+          ],
+          "provides": [
+            "source_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 2,
+          "priority": 40
+        },
+        {
+          "id": "client",
+          "order": 4,
+          "applicability": {},
+          "prerequisites": [
+            "session_read"
+          ],
+          "tool": "client",
+          "variables": [
+            "session"
+          ],
+          "provides": [
+            "client_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 35
+        },
+        {
+          "id": "registry",
+          "order": 5,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "registry",
+          "variables": [
+            "channel"
+          ],
+          "provides": [
+            "registry_read"
+          ],
+          "branches": [
+            {
+              "when": {
+                "has_503": true
+              },
+              "note": "control error is separate from actual delivery"
+            }
+          ],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 50
+        }
+      ]
+    },
+    {
+      "id": "no_update",
+      "title": "目标数据不更新",
+      "variables": {
+        "scope": "required",
+        "app": "Application",
+        "device": "Device",
+        "topic": "DataChannel",
+        "session": "ConsumerSession optional; missing remains unknown"
+      },
+      "applicability": {
+        "symptoms_any": [
+          "no_update"
+        ]
+      },
+      "goals": [
+        {
+          "id": "delivery",
+          "required_provides": [
+            "rule_read",
+            "session_read",
+            "ws_read",
+            "source_read"
+          ]
+        },
+        {
+          "id": "control_context",
+          "required_provides": [
+            "registry_read"
+          ]
+        }
+      ],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "steps": [
+        {
+          "id": "ground",
+          "order": 0,
+          "applicability": {},
+          "prerequisites": [],
+          "tool": "ground",
+          "variables": [
+            "scope",
+            "anchors"
+          ],
+          "provides": [
+            "grounded"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 0
+        },
+        {
+          "id": "rule",
+          "order": 1,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "rule",
+          "variables": [
+            "rule"
+          ],
+          "provides": [
+            "rule_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 10
+        },
+        {
+          "id": "session",
+          "order": 2,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "session",
+          "variables": [
+            "session"
+          ],
+          "provides": [
+            "session_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 20
+        },
+        {
+          "id": "ws",
+          "order": 3,
+          "applicability": {},
+          "prerequisites": [
+            "session_read"
+          ],
+          "tool": "ws",
+          "variables": [
+            "session",
+            "channel"
+          ],
+          "provides": [
+            "ws_read"
+          ],
+          "branches": [
+            {
+              "when": {
+                "sample_count": 0
+              },
+              "note": "finite silence does not prove fault; obtain source and preserve unknown"
+            }
+          ],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 2,
+          "priority": 30
+        },
+        {
+          "id": "source",
+          "order": 4,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "source",
+          "variables": [
+            "channel"
+          ],
+          "provides": [
+            "source_read"
+          ],
+          "branches": [],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 2,
+          "priority": 40
+        },
+        {
+          "id": "registry",
+          "order": 5,
+          "applicability": {},
+          "prerequisites": [
+            "grounded"
+          ],
+          "tool": "registry",
+          "variables": [
+            "channel"
+          ],
+          "provides": [
+            "registry_read"
+          ],
+          "branches": [
+            {
+              "when": {
+                "has_503": true
+              },
+              "note": "control error is separate from actual delivery"
+            }
+          ],
+          "source": [
+            "DataStub interface 0.3.5",
+            "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+          ],
+          "cost": 1,
+          "priority": 50
+        }
+      ]
+    }
+  ],
+  "tool_observations": [
+    {
+      "tool": "ground",
+      "bindings": null,
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "payload": {
+        "provenance": "controlled_capture_replay",
+        "scope": "scope-930ab10e5d34",
+        "contexts": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "application": "scope-930ab10e5d34/Application/a",
+            "rule": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+            "channel": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+            "session": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+            "device": "scope-930ab10e5d34/Device/d0",
+            "binding_id": "87ffa3054cdd",
+            "gaps": []
+          }
+        ],
+        "gaps": [],
+        "fact_notice": "configuration/derived edges do not prove live delivery"
+      }
+    },
+    {
+      "tool": "session",
+      "bindings": {
+        "scope": "scope-930ab10e5d34",
+        "application": "scope-930ab10e5d34/Application/a",
+        "rule": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "channel": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "session": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "device": "scope-930ab10e5d34/Device/d0",
+        "binding_id": "316b17920ce2",
+        "gaps": [],
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        }
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "payload": {
+        "provenance": "controlled_capture_replay",
+        "scope": "scope-930ab10e5d34",
+        "session": {
+          "app_id": "a",
+          "opened_elapsed": 0.890416759,
+          "mode": "filtered",
+          "closed_elapsed": 20.543168296,
+          "static_contract_assumed": true,
+          "effective_rule_basis": "controlled_static_contract_assumption_not_runtime_version"
+        },
+        "session_name": "a-epoch0",
+        "fact_class": "observed"
+      }
+    },
+    {
+      "tool": "rule",
+      "bindings": {
+        "scope": "scope-930ab10e5d34",
+        "application": "scope-930ab10e5d34/Application/a",
+        "rule": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "channel": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "session": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "device": "scope-930ab10e5d34/Device/d0",
+        "binding_id": "316b17920ce2",
+        "gaps": [],
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        }
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "payload": {
+        "provenance": "controlled_capture_replay",
+        "scope": "scope-930ab10e5d34",
+        "rule": {
+          "app_id": "a",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "white"
+          ],
+          "device_name": "d0",
+          "device_topic": "event_tick",
+          "declared_config_basis": "first captured registry record; static-window assumption",
+          "observed_at": 0.570361066
+        },
+        "effective": true,
+        "fact_class": "observed"
+      }
+    },
+    {
+      "tool": "ws",
+      "bindings": {
+        "scope": "scope-930ab10e5d34",
+        "application": "scope-930ab10e5d34/Application/a",
+        "rule": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "channel": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "session": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "device": "scope-930ab10e5d34/Device/d0",
+        "binding_id": "316b17920ce2",
+        "gaps": [],
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        }
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "payload": {
+        "provenance": "controlled_capture_replay",
+        "scope": "scope-930ab10e5d34",
+        "observations": [
+          {
+            "app_id": "a",
+            "data": [
+              {
+                "data_mode": "filtered",
+                "device_msg": {
+                  "black": 400,
+                  "sequence": 4
+                },
+                "device_name": "d0",
+                "device_status": "ok",
+                "device_time": "2026-11-29 00:00:00.000",
+                "device_topic": "event_tick",
+                "device_type": 0
+              }
+            ],
+            "_observed_elapsed": 1.3944006629999999
+          },
+          {
+            "app_id": "a",
+            "data": [
+              {
+                "data_mode": "filtered",
+                "device_msg": {
+                  "black": 600,
+                  "sequence": 6
+                },
+                "device_name": "d0",
+                "device_status": "ok",
+                "device_time": "2026-11-29 00:00:00.000",
+                "device_topic": "event_tick",
+                "device_type": 0
+              }
+            ],
+            "_observed_elapsed": 1.495905479
+          },
+          {
+            "app_id": "a",
+            "data": [
+              {
+                "data_mode": "filtered",
+                "device_msg": {
+                  "black": 800,
+                  "sequence": 8
+                },
+                "device_name": "d0",
+                "device_status": "ok",
+                "device_time": "2026-11-29 00:00:00.000",
+                "device_topic": "event_tick",
+                "device_type": 0
+              }
+            ],
+            "_observed_elapsed": 1.597313113
+          },
+          {
+            "app_id": "a",
+            "data": [
+              {
+                "data_mode": "filtered",
+                "device_msg": {
+                  "black": 3800,
+                  "sequence": 38
+                },
+                "device_name": "d0",
+                "device_status": "ok",
+                "device_time": "2026-11-29 00:00:00.000",
+                "device_topic": "event_tick",
+                "device_type": 0
+              }
+            ],
+            "_observed_elapsed": 3.134679397
+          },
+          {
+            "app_id": "a",
+            "data": [
+              {
+                "data_mode": "filtered",
+                "device_msg": {
+                  "black": 4000,
+                  "sequence": 40
+                },
+                "device_name": "d0",
+                "device_status": "ok",
+                "device_time": "2026-11-29 00:00:00.000",
+                "device_topic": "event_tick",
+                "device_type": 0
+              }
+            ],
+            "_observed_elapsed": 3.237358383
+          },
+          {
+            "app_id": "a",
+            "data": [
+              {
+                "data_mode": "filtered",
+                "device_msg": {
+                  "black": 4200,
+                  "sequence": 42
+                },
+                "device_name": "d0",
+                "device_status": "ok",
+                "device_time": "2026-11-29 00:00:00.000",
+                "device_topic": "event_tick",
+                "device_type": 0
+              }
+            ],
+            "_observed_elapsed": 3.339239876
+          }
+        ],
+        "sample_count": 20,
+        "projection": "first/last up to six snapshots; same projection for every method"
+      }
+    },
+    {
+      "tool": "source",
+      "bindings": {
+        "scope": "scope-930ab10e5d34",
+        "application": "scope-930ab10e5d34/Application/a",
+        "rule": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "channel": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "session": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "device": "scope-930ab10e5d34/Device/d0",
+        "binding_id": "316b17920ce2",
+        "gaps": [],
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        }
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "payload": {
+        "provenance": "controlled_capture_replay",
+        "scope": "scope-930ab10e5d34",
+        "source_ledger": [
+          {
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "elapsed": 1.344376675,
+            "parsed": {
+              "black": 400,
+              "sequence": 4,
+              "white": 40
+            },
+            "raw": {
+              "raw_value": "d0",
+              "sequence": 4
+            },
+            "rpc_ok": true,
+            "send_started": 1.343409275
+          },
+          {
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "elapsed": 1.4458990950000001,
+            "parsed": {
+              "black": 600,
+              "sequence": 6,
+              "white": 60
+            },
+            "raw": {
+              "raw_value": "d0",
+              "sequence": 6
+            },
+            "rpc_ok": true,
+            "send_started": 1.44532098
+          },
+          {
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "elapsed": 1.547896434,
+            "parsed": {
+              "black": 800,
+              "sequence": 8,
+              "white": 80
+            },
+            "raw": {
+              "raw_value": "d0",
+              "sequence": 8
+            },
+            "rpc_ok": true,
+            "send_started": 1.547007982
+          },
+          {
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "elapsed": 3.0847870569999998,
+            "parsed": {
+              "black": 3800,
+              "sequence": 38,
+              "white": 380
+            },
+            "raw": {
+              "raw_value": "d0",
+              "sequence": 38
+            },
+            "rpc_ok": true,
+            "send_started": 3.083998694
+          },
+          {
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "elapsed": 3.187344912,
+            "parsed": {
+              "black": 4000,
+              "sequence": 40,
+              "white": 400
+            },
+            "raw": {
+              "raw_value": "d0",
+              "sequence": 40
+            },
+            "rpc_ok": true,
+            "send_started": 3.186645367
+          },
+          {
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "elapsed": 3.289205757,
+            "parsed": {
+              "black": 4200,
+              "sequence": 42,
+              "white": 420
+            },
+            "raw": {
+              "raw_value": "d0",
+              "sequence": 42
+            },
+            "rpc_ok": true,
+            "send_started": 3.288419806
+          }
+        ],
+        "total_attempts_before_window_end": 41,
+        "send_times": [
+          1.291991293,
+          1.343409275,
+          1.394432298,
+          1.44532098,
+          1.495942346,
+          1.547007982,
+          1.5984858979999998,
+          1.6496456240000001,
+          1.701303075,
+          1.752600081,
+          1.804127561,
+          1.8553546619999999,
+          1.9064069319999999,
+          1.95772398,
+          2.009012361,
+          2.059700536,
+          2.110760872,
+          2.161886458,
+          2.213540747,
+          2.264579054,
+          2.315455204,
+          2.366562062,
+          2.418208674,
+          2.469335106,
+          2.521018845,
+          2.572082537,
+          2.623597383,
+          2.674573221,
+          2.725422982,
+          2.776451817,
+          2.8281677629999997,
+          2.879250172,
+          2.930951303,
+          2.9821338710000003,
+          3.033013382,
+          3.083998694,
+          3.135644288,
+          3.186645367,
+          3.237427905,
+          3.288419806
+        ],
+        "projection": "earlier source witnesses for projected WS; if no witness, only in-window attempts"
+      }
+    },
+    {
+      "tool": "related_rules",
+      "bindings": {
+        "scope": "scope-930ab10e5d34",
+        "application": "scope-930ab10e5d34/Application/a",
+        "rule": "scope-930ab10e5d34/SubscriptionRule/a/d0/event_tick",
+        "channel": "scope-930ab10e5d34/DataChannel/d0/event_tick",
+        "session": "scope-930ab10e5d34/ConsumerSession/a-epoch0",
+        "device": "scope-930ab10e5d34/Device/d0",
+        "binding_id": "316b17920ce2",
+        "gaps": [],
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        }
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "payload": {
+        "provenance": "controlled_capture_replay",
+        "scope": "scope-930ab10e5d34",
+        "configured_rules": [
+          {
+            "app_id": "nf",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "white"
+            ],
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "declared_config_basis": "first captured registry record; static-window assumption",
+            "observed_at": 0.570361066
+          },
+          {
+            "app_id": "nr",
+            "data_mode": "raw",
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "declared_config_basis": "first captured registry record; static-window assumption",
+            "observed_at": 0.570361066
+          },
+          {
+            "app_id": "nc",
+            "data_mode": "filtered+raw",
+            "device_fields": [
+              "sequence",
+              "white"
+            ],
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "declared_config_basis": "first captured registry record; static-window assumption",
+            "observed_at": 0.570361066
+          },
+          {
+            "app_id": "a",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "white"
+            ],
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "declared_config_basis": "first captured registry record; static-window assumption",
+            "observed_at": 0.570361066
+          },
+          {
+            "app_id": "ab",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "black"
+            ],
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "declared_config_basis": "first captured registry record; static-window assumption",
+            "observed_at": 0.570361066
+          },
+          {
+            "app_id": "cf",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "white"
+            ],
+            "device_name": "d0",
+            "device_topic": "event_tick",
+            "declared_config_basis": "first captured registry record; static-window assumption",
+            "observed_at": 0.570361066
+          }
+        ],
+        "note": "configuration candidates only, not actual publication traces"
+      }
+    }
+  ]
+}

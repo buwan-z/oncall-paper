@@ -1,0 +1,110 @@
+{
+  "B01": [
+    {
+      "status": "REFUTED",
+      "reason": "positive_event_witness"
+    },
+    {
+      "status": "REFUTED",
+      "reason": "complete_adjacent_gap"
+    }
+  ],
+  "B02": [
+    {
+      "status": "REFUTED",
+      "reason": "positive_event_witness"
+    },
+    {
+      "status": "REFUTED",
+      "reason": "complete_adjacent_gap"
+    },
+    {
+      "status": "SUPPORTED",
+      "reason": "positive_event_witness"
+    }
+  ],
+  "B03": [
+    {
+      "status": "SUPPORTED",
+      "reason": "extra_field_witness"
+    }
+  ],
+  "B04": [
+    {
+      "status": "UNKNOWN",
+      "reason": "effective_contract_unavailable"
+    }
+  ],
+  "B05": [
+    {
+      "status": "UNKNOWN",
+      "reason": "conflicting_effective_contracts"
+    }
+  ],
+  "B06": [
+    {
+      "status": "SUPPORTED",
+      "reason": "complete_zero_observation"
+    },
+    {
+      "status": "UNKNOWN",
+      "reason": "fewer_than_two_events"
+    }
+  ],
+  "B07": [
+    {
+      "status": "UNKNOWN",
+      "reason": "coverage_not_complete"
+    },
+    {
+      "status": "UNKNOWN",
+      "reason": "coverage_not_complete"
+    }
+  ],
+  "B08": [
+    {
+      "status": "REFUTED",
+      "reason": "positive_event_witness"
+    },
+    {
+      "status": "REFUTED",
+      "reason": "complete_adjacent_gap"
+    }
+  ],
+  "B09": [
+    {
+      "status": "UNKNOWN",
+      "reason": "no_matching_observation"
+    }
+  ],
+  "B10": [
+    {
+      "status": "UNKNOWN",
+      "reason": "coverage_not_complete"
+    },
+    {
+      "status": "REFUTED",
+      "reason": "positive_event_witness"
+    }
+  ],
+  "B11": [
+    {
+      "status": "REFUTED",
+      "reason": "positive_event_witness"
+    },
+    {
+      "status": "REFUTED",
+      "reason": "complete_adjacent_gap"
+    }
+  ],
+  "B12": [
+    {
+      "status": "REFUTED",
+      "reason": "positive_event_witness"
+    },
+    {
+      "status": "REFUTED",
+      "reason": "complete_adjacent_gap"
+    }
+  ]
+}

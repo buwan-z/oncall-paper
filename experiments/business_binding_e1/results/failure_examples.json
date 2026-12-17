@@ -1,0 +1,2448 @@
+[
+  {
+    "family": "namespace",
+    "case_id": "case-6cac04d649f607",
+    "task": {
+      "scope": "id-c04ec4b13f14f91c7dbb574b",
+      "anchors": {
+        "app": "app-0e7a80",
+        "device": "dev-c059f6",
+        "topic": "event_tick",
+        "device_namespace": "ns-2f3689"
+      },
+      "window": {
+        "start": 20.0,
+        "end": 25.0
+      }
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "id-ab2748ac22b2e5041e6b58a2",
+          "kind": "DataChannel",
+          "name": "id-c1291a9e858857192cfc4bd3",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-c059f6",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-20f8eca1a701bf0f463c7b99",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-09f8b362a083364e77c615fc",
+          "kind": "DataChannel",
+          "name": "id-a5b6ecaed6d8f8acec6f3733",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-c059f6",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-ea3092e89cd2d72c168c9754",
+          "kind": "ConsumerSession",
+          "name": "session-510ef4",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-0e7a80"
+          }
+        },
+        {
+          "id": "id-3fbe6d921af4f7871a2eca11",
+          "kind": "Device",
+          "name": "dev-c059f6",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-f00d70"
+          }
+        },
+        {
+          "id": "id-c93ed9e29c18ace80925e2a4",
+          "kind": "Application",
+          "name": "app-0e7a80",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "global-app"
+          }
+        },
+        {
+          "id": "id-f5392c96afd67a22eef9a725",
+          "kind": "SubscriptionRule",
+          "name": "id-f65640e01ff1a43aff324896",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-0e7a80",
+            "device_name": "dev-c059f6",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-28335c1a1f2343f934991c00",
+          "kind": "Device",
+          "name": "dev-c059f6",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-acc26d"
+          }
+        },
+        {
+          "id": "id-6276002a34b28b35db09319d",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-a721406a2e079581695d78d5",
+          "kind": "ConsumerSession",
+          "name": "session-c823d7",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-0e7a80"
+          }
+        },
+        {
+          "id": "id-45d31b6186e4b21e2a9dc480",
+          "kind": "ConsumerSession",
+          "name": "session-6cfc85",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-0e7a80"
+          }
+        },
+        {
+          "id": "id-3a78adc30e6105364d0376fa",
+          "kind": "SubscriptionRule",
+          "name": "id-ace1e7bc79895dd71db2bcbc",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-0e7a80",
+            "device_name": "dev-c059f6",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-451e599e352c01ece2b9ef46",
+          "kind": "Device",
+          "name": "dev-c059f6",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-d0326c"
+          }
+        },
+        {
+          "id": "id-61f5dda556f7cbcf59845149",
+          "kind": "ConsumerSession",
+          "name": "session-4476bc",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-0e7a80"
+          }
+        },
+        {
+          "id": "id-4ba01eb923315eb19d5a8c21",
+          "kind": "SubscriptionRule",
+          "name": "id-dc9c93593943fdedfa88ffa3",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-0e7a80",
+            "device_name": "dev-c059f6",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-4c306d9a7c0ffe2914c61286",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-ff98ac0984f1eb623ad1fe0c",
+          "kind": "DataChannel",
+          "name": "id-ba28d96f442ee22b41c49e67",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-c059f6",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-a338d362a2006ce1427aa4e7",
+          "kind": "SubscriptionRule",
+          "name": "id-2df0a37bbdebf426f63a1f48",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-0e7a80",
+            "device_name": "dev-c059f6",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-ddd010df5acf4c4f3c7f25a4",
+          "kind": "Device",
+          "name": "dev-c059f6",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-2f3689"
+          }
+        },
+        {
+          "id": "id-e66a657c7e973a76435efb09",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-c8020f2046ea81b6fe0ca0c0",
+          "kind": "DataChannel",
+          "name": "id-57c4bb1704d9767779784787",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-c059f6",
+            "device_topic": "event_tick"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-ab2748ac22b2e5041e6b58a2",
+          "end": "id-451e599e352c01ece2b9ef46",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c93ed9e29c18ace80925e2a4",
+          "end": "id-4ba01eb923315eb19d5a8c21",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c8020f2046ea81b6fe0ca0c0",
+          "end": "id-28335c1a1f2343f934991c00",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-a721406a2e079581695d78d5",
+          "end": "id-f5392c96afd67a22eef9a725",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-ea3092e89cd2d72c168c9754",
+          "end": "id-e66a657c7e973a76435efb09",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-61f5dda556f7cbcf59845149",
+          "end": "id-4ba01eb923315eb19d5a8c21",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-45d31b6186e4b21e2a9dc480",
+          "end": "id-a338d362a2006ce1427aa4e7",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-a721406a2e079581695d78d5",
+          "end": "id-6276002a34b28b35db09319d",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-f5392c96afd67a22eef9a725",
+          "end": "id-09f8b362a083364e77c615fc",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c93ed9e29c18ace80925e2a4",
+          "end": "id-a721406a2e079581695d78d5",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-a338d362a2006ce1427aa4e7",
+          "end": "id-ab2748ac22b2e5041e6b58a2",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-ff98ac0984f1eb623ad1fe0c",
+          "end": "id-3fbe6d921af4f7871a2eca11",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-09f8b362a083364e77c615fc",
+          "end": "id-ddd010df5acf4c4f3c7f25a4",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c93ed9e29c18ace80925e2a4",
+          "end": "id-ea3092e89cd2d72c168c9754",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c93ed9e29c18ace80925e2a4",
+          "end": "id-3a78adc30e6105364d0376fa",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c93ed9e29c18ace80925e2a4",
+          "end": "id-f5392c96afd67a22eef9a725",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c93ed9e29c18ace80925e2a4",
+          "end": "id-a338d362a2006ce1427aa4e7",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-3a78adc30e6105364d0376fa",
+          "end": "id-ff98ac0984f1eb623ad1fe0c",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c93ed9e29c18ace80925e2a4",
+          "end": "id-61f5dda556f7cbcf59845149",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-c93ed9e29c18ace80925e2a4",
+          "end": "id-45d31b6186e4b21e2a9dc480",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-61f5dda556f7cbcf59845149",
+          "end": "id-4c306d9a7c0ffe2914c61286",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-ea3092e89cd2d72c168c9754",
+          "end": "id-3a78adc30e6105364d0376fa",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-45d31b6186e4b21e2a9dc480",
+          "end": "id-20f8eca1a701bf0f463c7b99",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "start": "id-4ba01eb923315eb19d5a8c21",
+          "end": "id-c8020f2046ea81b6fe0ca0c0",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        }
+      ]
+    },
+    "reference": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-f5392c96afd67a22eef9a725",
+          "channel": "id-09f8b362a083364e77c615fc",
+          "device": "id-ddd010df5acf4c4f3c7f25a4",
+          "session": "id-a721406a2e079581695d78d5",
+          "consumer": "id-6276002a34b28b35db09319d",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "physical_targets": [
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-f5392c96afd67a22eef9a725",
+          "channel": "id-09f8b362a083364e77c615fc",
+          "device": "id-ddd010df5acf4c4f3c7f25a4",
+          "session": "id-a721406a2e079581695d78d5",
+          "consumer": "id-6276002a34b28b35db09319d",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "deployment_records": [
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-a338d362a2006ce1427aa4e7",
+          "channel": "id-ab2748ac22b2e5041e6b58a2",
+          "device": "id-451e599e352c01ece2b9ef46",
+          "session": "id-45d31b6186e4b21e2a9dc480",
+          "consumer": "id-20f8eca1a701bf0f463c7b99",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "app_name": "app-0e7a80",
+          "app_ns": "global-app",
+          "device_name": "dev-c059f6",
+          "device_ns": "ns-d0326c",
+          "topic": "event_tick",
+          "session_name": "session-6cfc85",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        },
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-f5392c96afd67a22eef9a725",
+          "channel": "id-09f8b362a083364e77c615fc",
+          "device": "id-ddd010df5acf4c4f3c7f25a4",
+          "session": "id-a721406a2e079581695d78d5",
+          "consumer": "id-6276002a34b28b35db09319d",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "app_name": "app-0e7a80",
+          "app_ns": "global-app",
+          "device_name": "dev-c059f6",
+          "device_ns": "ns-2f3689",
+          "topic": "event_tick",
+          "session_name": "session-c823d7",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        },
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-3a78adc30e6105364d0376fa",
+          "channel": "id-ff98ac0984f1eb623ad1fe0c",
+          "device": "id-3fbe6d921af4f7871a2eca11",
+          "session": "id-ea3092e89cd2d72c168c9754",
+          "consumer": "id-e66a657c7e973a76435efb09",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "app_name": "app-0e7a80",
+          "app_ns": "global-app",
+          "device_name": "dev-c059f6",
+          "device_ns": "ns-f00d70",
+          "topic": "event_tick",
+          "session_name": "session-510ef4",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        },
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-4ba01eb923315eb19d5a8c21",
+          "channel": "id-c8020f2046ea81b6fe0ca0c0",
+          "device": "id-28335c1a1f2343f934991c00",
+          "session": "id-61f5dda556f7cbcf59845149",
+          "consumer": "id-4c306d9a7c0ffe2914c61286",
+          "scope": "id-c04ec4b13f14f91c7dbb574b",
+          "app_name": "app-0e7a80",
+          "app_ns": "global-app",
+          "device_name": "dev-c059f6",
+          "device_ns": "ns-acc26d",
+          "topic": "event_tick",
+          "session_name": "session-4476bc",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        }
+      ],
+      "basis": "deployment specification before graph projection, plus declared observability intervention"
+    },
+    "old": {
+      "status": "UNKNOWN",
+      "bindings": [
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-f5392c96afd67a22eef9a725",
+          "channel": "id-09f8b362a083364e77c615fc",
+          "device": "id-ddd010df5acf4c4f3c7f25a4",
+          "session": "id-a721406a2e079581695d78d5",
+          "consumer": "id-6276002a34b28b35db09319d",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "missing": [
+            "device"
+          ],
+          "partial": {
+            "application": "id-c93ed9e29c18ace80925e2a4",
+            "rule": "id-4ba01eb923315eb19d5a8c21",
+            "channel": "id-c8020f2046ea81b6fe0ca0c0",
+            "device": null,
+            "session": "id-61f5dda556f7cbcf59845149",
+            "consumer": "id-4c306d9a7c0ffe2914c61286"
+          }
+        },
+        {
+          "missing": [
+            "device"
+          ],
+          "partial": {
+            "application": "id-c93ed9e29c18ace80925e2a4",
+            "rule": "id-3a78adc30e6105364d0376fa",
+            "channel": "id-ff98ac0984f1eb623ad1fe0c",
+            "device": null,
+            "session": "id-ea3092e89cd2d72c168c9754",
+            "consumer": "id-e66a657c7e973a76435efb09"
+          }
+        },
+        {
+          "missing": [
+            "device"
+          ],
+          "partial": {
+            "application": "id-c93ed9e29c18ace80925e2a4",
+            "rule": "id-a338d362a2006ce1427aa4e7",
+            "channel": "id-ab2748ac22b2e5041e6b58a2",
+            "device": null,
+            "session": "id-45d31b6186e4b21e2a9dc480",
+            "consumer": "id-20f8eca1a701bf0f463c7b99"
+          }
+        }
+      ]
+    },
+    "constrained_graph": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-f5392c96afd67a22eef9a725",
+          "channel": "id-09f8b362a083364e77c615fc",
+          "device": "id-ddd010df5acf4c4f3c7f25a4",
+          "session": "id-a721406a2e079581695d78d5",
+          "consumer": "id-6276002a34b28b35db09319d",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    },
+    "relational_sql": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-c93ed9e29c18ace80925e2a4",
+          "rule": "id-f5392c96afd67a22eef9a725",
+          "channel": "id-09f8b362a083364e77c615fc",
+          "device": "id-ddd010df5acf4c4f3c7f25a4",
+          "session": "id-a721406a2e079581695d78d5",
+          "consumer": "id-6276002a34b28b35db09319d",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "family": "session_window",
+    "case_id": "case-8d98cf567b56ca",
+    "task": {
+      "scope": "id-fb6a069002aa1a8a181c717d",
+      "anchors": {
+        "app": "app-d9a052",
+        "device": "dev-c8a73c",
+        "topic": "event_tick"
+      },
+      "window": {
+        "start": 20.0,
+        "end": 25.0
+      }
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "id-fb63a1dda5142cc27b57e96e",
+          "kind": "Application",
+          "name": "app-d9a052",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "global-app"
+          }
+        },
+        {
+          "id": "id-1fa4079bf6e762a915bd358d",
+          "kind": "SubscriptionRule",
+          "name": "id-c9d2c98b1c875057f8ff0e6e",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-d9a052",
+            "device_name": "dev-c8a73c",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-d90c0f4ef85c503587c50563",
+          "kind": "SubscriptionRule",
+          "name": "id-cfc34c171ba3f8e1d6cff545",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-d9a052",
+            "device_name": "dev-c8a73c",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-304f275fd674f96cccc1b652",
+          "kind": "Device",
+          "name": "dev-c8a73c",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-ae9910"
+          }
+        },
+        {
+          "id": "id-7aa0f94a39df316c2925045f",
+          "kind": "Device",
+          "name": "dev-c8a73c",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-ffa0a8"
+          }
+        },
+        {
+          "id": "id-cb09448746dea369ff437505",
+          "kind": "SubscriptionRule",
+          "name": "id-1df030dd2049e9872bf31081",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-d9a052",
+            "device_name": "dev-c8a73c",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-55c98b43ef10a5bdef6675a7",
+          "kind": "SubscriptionRule",
+          "name": "id-b2ea1a2849bdb80e01f305cc",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-d9a052",
+            "device_name": "dev-c8a73c",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-0057253ade1679e12acaf294",
+          "kind": "ConsumerSession",
+          "name": "session-69eab9",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": 10.0,
+            "app_id": "app-d9a052"
+          }
+        },
+        {
+          "id": "id-b0bb1da49bc6a4552e9fa518",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-73b379126bf4a7e5beae0b5c",
+          "kind": "DataChannel",
+          "name": "id-af2dc7a07639fbb8e35cb2b5",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-c8a73c",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-6ab148cc33de14a4ae9305ff",
+          "kind": "ConsumerSession",
+          "name": "session-492d82",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": 10.0,
+            "app_id": "app-d9a052"
+          }
+        },
+        {
+          "id": "id-cedeb9c837a4ea95d0a825d8",
+          "kind": "DataChannel",
+          "name": "id-35b6612b892d7f93a908fb14",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-c8a73c",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-4e8c0607e4a7922497bde8b5",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-f5e31dab77c6f94a12af9b7a",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-a8745195c608322cc7554452",
+          "kind": "Device",
+          "name": "dev-c8a73c",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-ef7a55"
+          }
+        },
+        {
+          "id": "id-a2f9914b375c9cbfb91b1fb9",
+          "kind": "DataChannel",
+          "name": "id-7658660cf13feba2e5c00b8f",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-c8a73c",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-5df0c3c69765ee4136f1ca24",
+          "kind": "Device",
+          "name": "dev-c8a73c",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-85e91e"
+          }
+        },
+        {
+          "id": "id-72dbb8b26334c011936d4f1e",
+          "kind": "ConsumerSession",
+          "name": "session-aea8ae",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 18.0,
+            "closed_elapsed": 30.0,
+            "app_id": "app-d9a052"
+          }
+        },
+        {
+          "id": "id-97e77d780cf3bfefd1e394b8",
+          "kind": "DataChannel",
+          "name": "id-bac92e746c1b27dece849275",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-c8a73c",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-fb7d9e149135e75ded6b928b",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-d914b1ce055656c3f2d7174c",
+          "kind": "ConsumerSession",
+          "name": "session-3361cb",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": 10.0,
+            "app_id": "app-d9a052"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-fb63a1dda5142cc27b57e96e",
+          "end": "id-1fa4079bf6e762a915bd358d",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-cb09448746dea369ff437505",
+          "end": "id-73b379126bf4a7e5beae0b5c",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-73b379126bf4a7e5beae0b5c",
+          "end": "id-304f275fd674f96cccc1b652",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-d914b1ce055656c3f2d7174c",
+          "end": "id-d90c0f4ef85c503587c50563",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-0057253ade1679e12acaf294",
+          "end": "id-b0bb1da49bc6a4552e9fa518",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-fb63a1dda5142cc27b57e96e",
+          "end": "id-6ab148cc33de14a4ae9305ff",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-fb63a1dda5142cc27b57e96e",
+          "end": "id-d90c0f4ef85c503587c50563",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-d914b1ce055656c3f2d7174c",
+          "end": "id-f5e31dab77c6f94a12af9b7a",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-d90c0f4ef85c503587c50563",
+          "end": "id-a2f9914b375c9cbfb91b1fb9",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-fb63a1dda5142cc27b57e96e",
+          "end": "id-72dbb8b26334c011936d4f1e",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-fb63a1dda5142cc27b57e96e",
+          "end": "id-0057253ade1679e12acaf294",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-0057253ade1679e12acaf294",
+          "end": "id-55c98b43ef10a5bdef6675a7",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-a2f9914b375c9cbfb91b1fb9",
+          "end": "id-7aa0f94a39df316c2925045f",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-6ab148cc33de14a4ae9305ff",
+          "end": "id-1fa4079bf6e762a915bd358d",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-fb63a1dda5142cc27b57e96e",
+          "end": "id-55c98b43ef10a5bdef6675a7",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-72dbb8b26334c011936d4f1e",
+          "end": "id-cb09448746dea369ff437505",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-97e77d780cf3bfefd1e394b8",
+          "end": "id-5df0c3c69765ee4136f1ca24",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-cedeb9c837a4ea95d0a825d8",
+          "end": "id-a8745195c608322cc7554452",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-1fa4079bf6e762a915bd358d",
+          "end": "id-cedeb9c837a4ea95d0a825d8",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-6ab148cc33de14a4ae9305ff",
+          "end": "id-fb7d9e149135e75ded6b928b",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-72dbb8b26334c011936d4f1e",
+          "end": "id-4e8c0607e4a7922497bde8b5",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-fb63a1dda5142cc27b57e96e",
+          "end": "id-cb09448746dea369ff437505",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-fb63a1dda5142cc27b57e96e",
+          "end": "id-d914b1ce055656c3f2d7174c",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "start": "id-55c98b43ef10a5bdef6675a7",
+          "end": "id-97e77d780cf3bfefd1e394b8",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        }
+      ]
+    },
+    "reference": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-cb09448746dea369ff437505",
+          "channel": "id-73b379126bf4a7e5beae0b5c",
+          "device": "id-304f275fd674f96cccc1b652",
+          "session": "id-72dbb8b26334c011936d4f1e",
+          "consumer": "id-4e8c0607e4a7922497bde8b5",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "physical_targets": [
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-cb09448746dea369ff437505",
+          "channel": "id-73b379126bf4a7e5beae0b5c",
+          "device": "id-304f275fd674f96cccc1b652",
+          "session": "id-72dbb8b26334c011936d4f1e",
+          "consumer": "id-4e8c0607e4a7922497bde8b5",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "deployment_records": [
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-d90c0f4ef85c503587c50563",
+          "channel": "id-a2f9914b375c9cbfb91b1fb9",
+          "device": "id-7aa0f94a39df316c2925045f",
+          "session": "id-d914b1ce055656c3f2d7174c",
+          "consumer": "id-f5e31dab77c6f94a12af9b7a",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "app_name": "app-d9a052",
+          "app_ns": "global-app",
+          "device_name": "dev-c8a73c",
+          "device_ns": "ns-ffa0a8",
+          "topic": "event_tick",
+          "session_name": "session-3361cb",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": 10.0
+        },
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-1fa4079bf6e762a915bd358d",
+          "channel": "id-cedeb9c837a4ea95d0a825d8",
+          "device": "id-a8745195c608322cc7554452",
+          "session": "id-6ab148cc33de14a4ae9305ff",
+          "consumer": "id-fb7d9e149135e75ded6b928b",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "app_name": "app-d9a052",
+          "app_ns": "global-app",
+          "device_name": "dev-c8a73c",
+          "device_ns": "ns-ef7a55",
+          "topic": "event_tick",
+          "session_name": "session-492d82",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": 10.0
+        },
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-cb09448746dea369ff437505",
+          "channel": "id-73b379126bf4a7e5beae0b5c",
+          "device": "id-304f275fd674f96cccc1b652",
+          "session": "id-72dbb8b26334c011936d4f1e",
+          "consumer": "id-4e8c0607e4a7922497bde8b5",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "app_name": "app-d9a052",
+          "app_ns": "global-app",
+          "device_name": "dev-c8a73c",
+          "device_ns": "ns-ae9910",
+          "topic": "event_tick",
+          "session_name": "session-aea8ae",
+          "consumer_name": "consumer",
+          "opened": 18.0,
+          "closed": 30.0
+        },
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-55c98b43ef10a5bdef6675a7",
+          "channel": "id-97e77d780cf3bfefd1e394b8",
+          "device": "id-5df0c3c69765ee4136f1ca24",
+          "session": "id-0057253ade1679e12acaf294",
+          "consumer": "id-b0bb1da49bc6a4552e9fa518",
+          "scope": "id-fb6a069002aa1a8a181c717d",
+          "app_name": "app-d9a052",
+          "app_ns": "global-app",
+          "device_name": "dev-c8a73c",
+          "device_ns": "ns-85e91e",
+          "topic": "event_tick",
+          "session_name": "session-69eab9",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": 10.0
+        }
+      ],
+      "basis": "deployment specification before graph projection, plus declared observability intervention"
+    },
+    "old": {
+      "status": "UNKNOWN",
+      "bindings": [
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-cb09448746dea369ff437505",
+          "channel": "id-73b379126bf4a7e5beae0b5c",
+          "device": "id-304f275fd674f96cccc1b652",
+          "session": "id-72dbb8b26334c011936d4f1e",
+          "consumer": "id-4e8c0607e4a7922497bde8b5",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "missing": [
+            "session",
+            "consumer"
+          ],
+          "partial": {
+            "application": "id-fb63a1dda5142cc27b57e96e",
+            "rule": "id-1fa4079bf6e762a915bd358d",
+            "channel": "id-cedeb9c837a4ea95d0a825d8",
+            "device": "id-a8745195c608322cc7554452",
+            "session": null,
+            "consumer": null
+          }
+        },
+        {
+          "missing": [
+            "session",
+            "consumer"
+          ],
+          "partial": {
+            "application": "id-fb63a1dda5142cc27b57e96e",
+            "rule": "id-d90c0f4ef85c503587c50563",
+            "channel": "id-a2f9914b375c9cbfb91b1fb9",
+            "device": "id-7aa0f94a39df316c2925045f",
+            "session": null,
+            "consumer": null
+          }
+        },
+        {
+          "missing": [
+            "session",
+            "consumer"
+          ],
+          "partial": {
+            "application": "id-fb63a1dda5142cc27b57e96e",
+            "rule": "id-55c98b43ef10a5bdef6675a7",
+            "channel": "id-97e77d780cf3bfefd1e394b8",
+            "device": "id-5df0c3c69765ee4136f1ca24",
+            "session": null,
+            "consumer": null
+          }
+        }
+      ]
+    },
+    "constrained_graph": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-cb09448746dea369ff437505",
+          "channel": "id-73b379126bf4a7e5beae0b5c",
+          "device": "id-304f275fd674f96cccc1b652",
+          "session": "id-72dbb8b26334c011936d4f1e",
+          "consumer": "id-4e8c0607e4a7922497bde8b5",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    },
+    "relational_sql": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-fb63a1dda5142cc27b57e96e",
+          "rule": "id-cb09448746dea369ff437505",
+          "channel": "id-73b379126bf4a7e5beae0b5c",
+          "device": "id-304f275fd674f96cccc1b652",
+          "session": "id-72dbb8b26334c011936d4f1e",
+          "consumer": "id-4e8c0607e4a7922497bde8b5",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "family": "consumer_uid",
+    "case_id": "case-92f2e3a4ee561a",
+    "task": {
+      "scope": "id-7a0e1070ea52f9f334199e4b",
+      "anchors": {
+        "app": "app-8b5d84",
+        "device": "dev-47eabb",
+        "topic": "event_tick",
+        "consumer_instance": "id-44c569a8c574443c0f6834ee"
+      },
+      "window": {
+        "start": 20.0,
+        "end": 25.0
+      }
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "id-d93112cc803ce66708beb042",
+          "kind": "ConsumerSession",
+          "name": "session-e2a070",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-8b5d84"
+          }
+        },
+        {
+          "id": "id-e5138c4a2022fd76676a6708",
+          "kind": "DataChannel",
+          "name": "id-3869e45b80ccfb8710f718fb",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-47eabb",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-c35d2ecd6a7d0b83b95b2fb9",
+          "kind": "ConsumerSession",
+          "name": "session-fb39df",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-8b5d84"
+          }
+        },
+        {
+          "id": "id-ce24f6376cd2725d9871f395",
+          "kind": "DataChannel",
+          "name": "id-572604dbd54ca931d97ca5a6",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-47eabb",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-27c73710cff6c7be63ca51a1",
+          "kind": "DataChannel",
+          "name": "id-bb88be2be8837b696e30509e",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-47eabb",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-4f23912ac8de65d96a21d427",
+          "kind": "SubscriptionRule",
+          "name": "id-fc9960fd3f62c3d25e1d55d8",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-8b5d84",
+            "device_name": "dev-47eabb",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-c98ee90772af3894cf0c1395",
+          "kind": "SubscriptionRule",
+          "name": "id-5f97cc2384b495754af5d3a8",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-8b5d84",
+            "device_name": "dev-47eabb",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-d3e01e022e11a40a02a04e4e",
+          "kind": "ConsumerSession",
+          "name": "session-ec4415",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-8b5d84"
+          }
+        },
+        {
+          "id": "id-08c64f0b0537e8f8f1c0e262",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-bb5324eb7ce1deb39f0c4f24",
+          "kind": "SubscriptionRule",
+          "name": "id-be3bfb9e7d9e0cc223db3710",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-8b5d84",
+            "device_name": "dev-47eabb",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-353bb92141ec60d684483f15",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-44c569a8c574443c0f6834ee",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-8490b610b9c66104bbfc14b7",
+          "kind": "Device",
+          "name": "dev-47eabb",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-49c683"
+          }
+        },
+        {
+          "id": "id-9a3317e7996421369676fa1c",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-0b18bfc35cc7238b79734042",
+          "kind": "DataChannel",
+          "name": "id-0a63a7c64427c26dc3d689d5",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-47eabb",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-01f98f1d477a5cc1e957871d",
+          "kind": "SubscriptionRule",
+          "name": "id-a62797b53035b4bda8e1922b",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-8b5d84",
+            "device_name": "dev-47eabb",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-5d8c76409247f328143e22b0",
+          "kind": "Application",
+          "name": "app-8b5d84",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "global-app"
+          }
+        },
+        {
+          "id": "id-2da9c9a8d89a525be3e4742f",
+          "kind": "Device",
+          "name": "dev-47eabb",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-182b2e"
+          }
+        },
+        {
+          "id": "id-19578e0dd440ea5d2e76f34a",
+          "kind": "Device",
+          "name": "dev-47eabb",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-6c49e5"
+          }
+        },
+        {
+          "id": "id-6d4967425fdfed87e27df8f5",
+          "kind": "ConsumerSession",
+          "name": "session-a70436",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-8b5d84"
+          }
+        },
+        {
+          "id": "id-242aa6bb741ad159e7099944",
+          "kind": "Device",
+          "name": "dev-47eabb",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-b4cc12"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-c35d2ecd6a7d0b83b95b2fb9",
+          "end": "id-4f23912ac8de65d96a21d427",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-bb5324eb7ce1deb39f0c4f24",
+          "end": "id-27c73710cff6c7be63ca51a1",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-e5138c4a2022fd76676a6708",
+          "end": "id-19578e0dd440ea5d2e76f34a",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-5d8c76409247f328143e22b0",
+          "end": "id-d3e01e022e11a40a02a04e4e",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-5d8c76409247f328143e22b0",
+          "end": "id-c35d2ecd6a7d0b83b95b2fb9",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-5d8c76409247f328143e22b0",
+          "end": "id-01f98f1d477a5cc1e957871d",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-5d8c76409247f328143e22b0",
+          "end": "id-d93112cc803ce66708beb042",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-ce24f6376cd2725d9871f395",
+          "end": "id-8490b610b9c66104bbfc14b7",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-5d8c76409247f328143e22b0",
+          "end": "id-4f23912ac8de65d96a21d427",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-01f98f1d477a5cc1e957871d",
+          "end": "id-e5138c4a2022fd76676a6708",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-27c73710cff6c7be63ca51a1",
+          "end": "id-2da9c9a8d89a525be3e4742f",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-c35d2ecd6a7d0b83b95b2fb9",
+          "end": "id-08c64f0b0537e8f8f1c0e262",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-6d4967425fdfed87e27df8f5",
+          "end": "id-bb5324eb7ce1deb39f0c4f24",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-5d8c76409247f328143e22b0",
+          "end": "id-c98ee90772af3894cf0c1395",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-0b18bfc35cc7238b79734042",
+          "end": "id-242aa6bb741ad159e7099944",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-d93112cc803ce66708beb042",
+          "end": "id-c98ee90772af3894cf0c1395",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-d93112cc803ce66708beb042",
+          "end": "id-353bb92141ec60d684483f15",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-d3e01e022e11a40a02a04e4e",
+          "end": "id-01f98f1d477a5cc1e957871d",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-d3e01e022e11a40a02a04e4e",
+          "end": "id-9a3317e7996421369676fa1c",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-5d8c76409247f328143e22b0",
+          "end": "id-bb5324eb7ce1deb39f0c4f24",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-c98ee90772af3894cf0c1395",
+          "end": "id-ce24f6376cd2725d9871f395",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-4f23912ac8de65d96a21d427",
+          "end": "id-0b18bfc35cc7238b79734042",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-5d8c76409247f328143e22b0",
+          "end": "id-6d4967425fdfed87e27df8f5",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "start": "id-6d4967425fdfed87e27df8f5",
+          "end": "id-44c569a8c574443c0f6834ee",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        }
+      ]
+    },
+    "reference": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-bb5324eb7ce1deb39f0c4f24",
+          "channel": "id-27c73710cff6c7be63ca51a1",
+          "device": "id-2da9c9a8d89a525be3e4742f",
+          "session": "id-6d4967425fdfed87e27df8f5",
+          "consumer": "id-44c569a8c574443c0f6834ee",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "physical_targets": [
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-bb5324eb7ce1deb39f0c4f24",
+          "channel": "id-27c73710cff6c7be63ca51a1",
+          "device": "id-2da9c9a8d89a525be3e4742f",
+          "session": "id-6d4967425fdfed87e27df8f5",
+          "consumer": "id-44c569a8c574443c0f6834ee",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "deployment_records": [
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-01f98f1d477a5cc1e957871d",
+          "channel": "id-e5138c4a2022fd76676a6708",
+          "device": "id-19578e0dd440ea5d2e76f34a",
+          "session": "id-d3e01e022e11a40a02a04e4e",
+          "consumer": "id-9a3317e7996421369676fa1c",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "app_name": "app-8b5d84",
+          "app_ns": "global-app",
+          "device_name": "dev-47eabb",
+          "device_ns": "ns-6c49e5",
+          "topic": "event_tick",
+          "session_name": "session-ec4415",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        },
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-4f23912ac8de65d96a21d427",
+          "channel": "id-0b18bfc35cc7238b79734042",
+          "device": "id-242aa6bb741ad159e7099944",
+          "session": "id-c35d2ecd6a7d0b83b95b2fb9",
+          "consumer": "id-08c64f0b0537e8f8f1c0e262",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "app_name": "app-8b5d84",
+          "app_ns": "global-app",
+          "device_name": "dev-47eabb",
+          "device_ns": "ns-b4cc12",
+          "topic": "event_tick",
+          "session_name": "session-fb39df",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        },
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-bb5324eb7ce1deb39f0c4f24",
+          "channel": "id-27c73710cff6c7be63ca51a1",
+          "device": "id-2da9c9a8d89a525be3e4742f",
+          "session": "id-6d4967425fdfed87e27df8f5",
+          "consumer": "id-44c569a8c574443c0f6834ee",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "app_name": "app-8b5d84",
+          "app_ns": "global-app",
+          "device_name": "dev-47eabb",
+          "device_ns": "ns-182b2e",
+          "topic": "event_tick",
+          "session_name": "session-a70436",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        },
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-c98ee90772af3894cf0c1395",
+          "channel": "id-ce24f6376cd2725d9871f395",
+          "device": "id-8490b610b9c66104bbfc14b7",
+          "session": "id-d93112cc803ce66708beb042",
+          "consumer": "id-353bb92141ec60d684483f15",
+          "scope": "id-7a0e1070ea52f9f334199e4b",
+          "app_name": "app-8b5d84",
+          "app_ns": "global-app",
+          "device_name": "dev-47eabb",
+          "device_ns": "ns-49c683",
+          "topic": "event_tick",
+          "session_name": "session-e2a070",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        }
+      ],
+      "basis": "deployment specification before graph projection, plus declared observability intervention"
+    },
+    "old": {
+      "status": "UNKNOWN",
+      "bindings": [
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-bb5324eb7ce1deb39f0c4f24",
+          "channel": "id-27c73710cff6c7be63ca51a1",
+          "device": "id-2da9c9a8d89a525be3e4742f",
+          "session": "id-6d4967425fdfed87e27df8f5",
+          "consumer": "id-44c569a8c574443c0f6834ee",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "missing": [
+            "session",
+            "consumer"
+          ],
+          "partial": {
+            "application": "id-5d8c76409247f328143e22b0",
+            "rule": "id-01f98f1d477a5cc1e957871d",
+            "channel": "id-e5138c4a2022fd76676a6708",
+            "device": "id-19578e0dd440ea5d2e76f34a",
+            "session": null,
+            "consumer": null
+          }
+        },
+        {
+          "missing": [
+            "session",
+            "consumer"
+          ],
+          "partial": {
+            "application": "id-5d8c76409247f328143e22b0",
+            "rule": "id-4f23912ac8de65d96a21d427",
+            "channel": "id-0b18bfc35cc7238b79734042",
+            "device": "id-242aa6bb741ad159e7099944",
+            "session": null,
+            "consumer": null
+          }
+        },
+        {
+          "missing": [
+            "session",
+            "consumer"
+          ],
+          "partial": {
+            "application": "id-5d8c76409247f328143e22b0",
+            "rule": "id-c98ee90772af3894cf0c1395",
+            "channel": "id-ce24f6376cd2725d9871f395",
+            "device": "id-8490b610b9c66104bbfc14b7",
+            "session": null,
+            "consumer": null
+          }
+        }
+      ]
+    },
+    "constrained_graph": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-bb5324eb7ce1deb39f0c4f24",
+          "channel": "id-27c73710cff6c7be63ca51a1",
+          "device": "id-2da9c9a8d89a525be3e4742f",
+          "session": "id-6d4967425fdfed87e27df8f5",
+          "consumer": "id-44c569a8c574443c0f6834ee",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    },
+    "relational_sql": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-5d8c76409247f328143e22b0",
+          "rule": "id-bb5324eb7ce1deb39f0c4f24",
+          "channel": "id-27c73710cff6c7be63ca51a1",
+          "device": "id-2da9c9a8d89a525be3e4742f",
+          "session": "id-6d4967425fdfed87e27df8f5",
+          "consumer": "id-44c569a8c574443c0f6834ee",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "family": "device_id",
+    "case_id": "case-df3d2d68da7fff",
+    "task": {
+      "scope": "id-1cd2607432339a406e9a19c2",
+      "anchors": {
+        "app": "app-c8a247",
+        "device": "id-37cb44ade9fd51e1d0dc6d8b",
+        "topic": "event_tick"
+      },
+      "window": {
+        "start": 20.0,
+        "end": 25.0
+      }
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "id-fd7c46affe8d623e080af743",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-ce0e16d62bc5293511de0e6c",
+          "kind": "ConsumerSession",
+          "name": "session-d7b63d",
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-c8a247"
+          }
+        },
+        {
+          "id": "id-3cbab4e26938be976d49cf12",
+          "kind": "DataChannel",
+          "name": "id-1c58fc54541d34b8de7a655a",
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "dev-573b50",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-5d38a8df19647964419171f3",
+          "kind": "SubscriptionRule",
+          "name": "id-048c11fc8a92f788f612363b",
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-c8a247",
+            "device_name": "dev-573b50",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-37cb44ade9fd51e1d0dc6d8b",
+          "kind": "Device",
+          "name": "dev-573b50",
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-b56989"
+          }
+        },
+        {
+          "id": "id-521fe6dd9eed4a40ea2891f9",
+          "kind": "Application",
+          "name": "app-c8a247",
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "global-app"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "start": "id-521fe6dd9eed4a40ea2891f9",
+          "end": "id-ce0e16d62bc5293511de0e6c",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "start": "id-3cbab4e26938be976d49cf12",
+          "end": "id-37cb44ade9fd51e1d0dc6d8b",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "start": "id-ce0e16d62bc5293511de0e6c",
+          "end": "id-5d38a8df19647964419171f3",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "start": "id-521fe6dd9eed4a40ea2891f9",
+          "end": "id-5d38a8df19647964419171f3",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "start": "id-5d38a8df19647964419171f3",
+          "end": "id-3cbab4e26938be976d49cf12",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "start": "id-ce0e16d62bc5293511de0e6c",
+          "end": "id-fd7c46affe8d623e080af743",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        }
+      ]
+    },
+    "reference": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-521fe6dd9eed4a40ea2891f9",
+          "rule": "id-5d38a8df19647964419171f3",
+          "channel": "id-3cbab4e26938be976d49cf12",
+          "device": "id-37cb44ade9fd51e1d0dc6d8b",
+          "session": "id-ce0e16d62bc5293511de0e6c",
+          "consumer": "id-fd7c46affe8d623e080af743",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "physical_targets": [
+        {
+          "application": "id-521fe6dd9eed4a40ea2891f9",
+          "rule": "id-5d38a8df19647964419171f3",
+          "channel": "id-3cbab4e26938be976d49cf12",
+          "device": "id-37cb44ade9fd51e1d0dc6d8b",
+          "session": "id-ce0e16d62bc5293511de0e6c",
+          "consumer": "id-fd7c46affe8d623e080af743",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "deployment_records": [
+        {
+          "application": "id-521fe6dd9eed4a40ea2891f9",
+          "rule": "id-5d38a8df19647964419171f3",
+          "channel": "id-3cbab4e26938be976d49cf12",
+          "device": "id-37cb44ade9fd51e1d0dc6d8b",
+          "session": "id-ce0e16d62bc5293511de0e6c",
+          "consumer": "id-fd7c46affe8d623e080af743",
+          "scope": "id-1cd2607432339a406e9a19c2",
+          "app_name": "app-c8a247",
+          "app_ns": "global-app",
+          "device_name": "dev-573b50",
+          "device_ns": "ns-b56989",
+          "topic": "event_tick",
+          "session_name": "session-d7b63d",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        }
+      ],
+      "basis": "deployment specification before graph projection, plus declared observability intervention"
+    },
+    "old": {
+      "status": "UNKNOWN",
+      "bindings": [],
+      "gaps": []
+    },
+    "constrained_graph": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-521fe6dd9eed4a40ea2891f9",
+          "rule": "id-5d38a8df19647964419171f3",
+          "channel": "id-3cbab4e26938be976d49cf12",
+          "device": "id-37cb44ade9fd51e1d0dc6d8b",
+          "session": "id-ce0e16d62bc5293511de0e6c",
+          "consumer": "id-fd7c46affe8d623e080af743",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    },
+    "relational_sql": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-521fe6dd9eed4a40ea2891f9",
+          "rule": "id-5d38a8df19647964419171f3",
+          "channel": "id-3cbab4e26938be976d49cf12",
+          "device": "id-37cb44ade9fd51e1d0dc6d8b",
+          "session": "id-ce0e16d62bc5293511de0e6c",
+          "consumer": "id-fd7c46affe8d623e080af743",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "family": "identity_conflict",
+    "case_id": "case-978fd32d0afc08",
+    "task": {
+      "scope": "id-0602ad3cc6701b461abc20b3",
+      "anchors": {
+        "app": "app-9980be",
+        "device": "dev-09850f",
+        "topic": "event_tick",
+        "session": "id-e0bc729f5b9e632c08cc54f0"
+      },
+      "window": {
+        "start": 20.0,
+        "end": 25.0
+      }
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "id-27374b48a07db0211d0d2a84",
+          "kind": "Instance",
+          "name": "consumer",
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "role": "consumer"
+          }
+        },
+        {
+          "id": "id-7f99d45eef0f637184fc1cd5",
+          "kind": "SubscriptionRule",
+          "name": "id-0bd53947a42ed47aa5e398aa",
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "app_id": "app-9980be",
+            "device_name": "dev-09850f",
+            "device_topic": "event_tick"
+          }
+        },
+        {
+          "id": "id-519405945cfcf2a0d8122046",
+          "kind": "Application",
+          "name": "app-9980be",
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "global-app"
+          }
+        },
+        {
+          "id": "id-60d4c5fe3a8452433985ab78",
+          "kind": "Device",
+          "name": "another-798836",
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "namespace": "ns-a71b99"
+          }
+        },
+        {
+          "id": "id-e0bc729f5b9e632c08cc54f0",
+          "kind": "ConsumerSession",
+          "name": "session-576bb2",
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "opened_elapsed": 0.0,
+            "closed_elapsed": null,
+            "app_id": "app-9980be"
+          }
+        },
+        {
+          "id": "id-f7e241fb31edfaec3821db38",
+          "kind": "DataChannel",
+          "name": "id-d5ffb74b36018c34d7e48a71",
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture",
+          "attrs": {
+            "device_name": "another-798836",
+            "device_topic": "event_tick"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "start": "id-e0bc729f5b9e632c08cc54f0",
+          "end": "id-27374b48a07db0211d0d2a84",
+          "type": "HANDLED_BY",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "start": "id-e0bc729f5b9e632c08cc54f0",
+          "end": "id-7f99d45eef0f637184fc1cd5",
+          "type": "CAPTURES_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "start": "id-7f99d45eef0f637184fc1cd5",
+          "end": "id-f7e241fb31edfaec3821db38",
+          "type": "SELECTS",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "start": "id-519405945cfcf2a0d8122046",
+          "end": "id-7f99d45eef0f637184fc1cd5",
+          "type": "HAS_RULE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "start": "id-f7e241fb31edfaec3821db38",
+          "end": "id-60d4c5fe3a8452433985ab78",
+          "type": "FOR_DEVICE",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        },
+        {
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "start": "id-519405945cfcf2a0d8122046",
+          "end": "id-e0bc729f5b9e632c08cc54f0",
+          "type": "HAS_SESSION",
+          "fact_class": "inferred",
+          "source": "mechanical_fixture"
+        }
+      ]
+    },
+    "reference": {
+      "status": "UNKNOWN",
+      "bindings": [],
+      "physical_targets": [
+        {
+          "application": "id-519405945cfcf2a0d8122046",
+          "rule": "id-7f99d45eef0f637184fc1cd5",
+          "channel": "id-f7e241fb31edfaec3821db38",
+          "device": "id-60d4c5fe3a8452433985ab78",
+          "session": "id-e0bc729f5b9e632c08cc54f0",
+          "consumer": "id-27374b48a07db0211d0d2a84",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "deployment_records": [
+        {
+          "application": "id-519405945cfcf2a0d8122046",
+          "rule": "id-7f99d45eef0f637184fc1cd5",
+          "channel": "id-f7e241fb31edfaec3821db38",
+          "device": "id-60d4c5fe3a8452433985ab78",
+          "session": "id-e0bc729f5b9e632c08cc54f0",
+          "consumer": "id-27374b48a07db0211d0d2a84",
+          "scope": "id-0602ad3cc6701b461abc20b3",
+          "app_name": "app-9980be",
+          "app_ns": "global-app",
+          "device_name": "dev-09850f",
+          "device_ns": "ns-a71b99",
+          "topic": "event_tick",
+          "session_name": "session-576bb2",
+          "consumer_name": "consumer",
+          "opened": 0.0,
+          "closed": null
+        }
+      ],
+      "basis": "deployment specification before graph projection, plus declared observability intervention"
+    },
+    "old": {
+      "status": "RESOLVED",
+      "bindings": [
+        {
+          "application": "id-519405945cfcf2a0d8122046",
+          "rule": "id-7f99d45eef0f637184fc1cd5",
+          "channel": "id-f7e241fb31edfaec3821db38",
+          "device": "id-60d4c5fe3a8452433985ab78",
+          "session": "id-e0bc729f5b9e632c08cc54f0",
+          "consumer": "id-27374b48a07db0211d0d2a84",
+          "window": {
+            "start": 20.0,
+            "end": 25.0
+          }
+        }
+      ],
+      "gaps": []
+    },
+    "constrained_graph": {
+      "status": "UNKNOWN",
+      "bindings": [],
+      "gaps": []
+    },
+    "relational_sql": {
+      "status": "UNKNOWN",
+      "bindings": [],
+      "gaps": []
+    }
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "app_id": "nf",
+    "elapsed": 0.948392323,
+    "kind": "opened",
+    "mode_at_open": "filtered",
+    "phase": "connected_idle",
+    "session": "nf-epoch0"
+  },
+  {
+    "app_id": "nr",
+    "elapsed": 0.949126065,
+    "kind": "opened",
+    "mode_at_open": "raw",
+    "phase": "connected_idle",
+    "session": "nr-epoch0"
+  },
+  {
+    "app_id": "nc",
+    "elapsed": 0.949712162,
+    "kind": "opened",
+    "mode_at_open": "filtered+raw",
+    "phase": "connected_idle",
+    "session": "nc-epoch0"
+  },
+  {
+    "app_id": "a",
+    "elapsed": 0.950166527,
+    "kind": "opened",
+    "mode_at_open": "filtered",
+    "phase": "connected_idle",
+    "session": "a-epoch0"
+  },
+  {
+    "app_id": "ab",
+    "elapsed": 0.950619433,
+    "kind": "opened",
+    "mode_at_open": "filtered",
+    "phase": "connected_idle",
+    "session": "ab-epoch0"
+  },
+  {
+    "app_id": "cf",
+    "elapsed": 0.951103843,
+    "kind": "opened",
+    "mode_at_open": "filtered",
+    "phase": "connected_idle",
+    "session": "cf-epoch0"
+  },
+  {
+    "app_id": "nc",
+    "elapsed": 1.0509621710000001,
+    "kind": "snapshot",
+    "message": {
+      "app_id": "nc",
+      "data": [
+        {
+          "data_mode": "filtered+raw",
+          "device_name": "d0",
+          "device_status": "error",
+          "device_time": null,
+          "device_topic": "event_tick",
+          "device_type": 0
+        }
+      ]
+    },
+    "phase": "connected_idle",
+    "session": "nc-epoch0"
+  },
+  {
+    "app_id": "nr",
+    "elapsed": 1.051039864,
+    "kind": "snapshot",
+    "message": {
+      "app_id": "nr",
+      "data": [
+        {
+          "data_mode": "raw",
+          "device_name": "d0",
+          "device_status": "error",
+          "device_time": null,
+          "device_topic": "event_tick",
+          "device_type": 0
+        }
+      ]
+    },
+    "phase": "connected_idle",
+    "session": "nr-epoch0"
+  },
+  {
+    "app_id": "nf",
+    "elapsed": 1.051103941,
+    "kind": "snapshot",
+    "message": {
+      "app_id": "nf",
+      "data": [
+        {
+          "data_mode": "filtered",
+          "device_name": "d0",
+          "device_status": "error",
+          "device_time": null,
+          "device_topic": "event_tick",
+          "device_type": 0
+        },
+        {
+          "data_mode": "filtered",
+          "device_name": "d1",
+          "device_status": "error",
+          "device_time": null,
+          "device_topic": "event_tick",
+          "device_type": 0
+        }
+      ]
+    },
+    "phase": "connected_idle",
+    "session": "nf-epoch0"
+  },
+  {
+    "app_id": "a",
+    "elapsed": 1.051130814,
+    "kind": "snapshot",
+    "message": {
+      "app_id": "a",
+      "data": [
+        {
+          "data_mode": "filtered",
+          "device_name": "d0",
+          "device_status": "error",
+          "device_time": null,
+          "device_topic": "event_tick",
+          "device_type": 0
+        }
+      ]
+    },
+    "phase": "connected_idle",
+    "session": "a-epoch0"
+  },
+  {
+    "app_id": "cf",
+    "elapsed": 1.051942164,
+    "kind": "snapshot",
+    "message": {
+      "app_id": "cf",
+      "data": [
+        {
+          "data_mode": "filtered",
+          "device_name": "d0",
+          "device_status": "error",
+          "device_time": null,
+          "device_topic": "event_tick",
+          "device_type": 0
+        }
+      ]
+    },
+    "phase": "connected_idle",
+    "session": "cf-epoch0"
+  },
+  {
+    "app_id": "ab",
+    "elapsed": 1.051965835,
+    "kind": "snapshot",
+    "message": {
+      "app_id": "ab",
+      "data": [
+        {
+          "data_mode": "filtered",
+          "device_name": "d0",
+          "device_status": "error",
+          "device_time": null,
+          "device_topic": "event_tick",
+          "device_type": 0
+        }
+      ]
+    },
+    "phase": "connected_idle",
+    "session": "ab-epoch0"
+  },
+  {
+    "app_id": "nr",
+    "detail": "websocket: close 1013: producer initialization failed",
+    "elapsed": 1.101212222,
+    "kind": "read_end",
+    "phase": "connected_idle",
+    "session": "nr-epoch0"
+  },
+  {
+    "app_id": "nc",
+    "detail": "websocket: close 1013: producer initialization failed",
+    "elapsed": 1.101295958,
+    "kind": "read_end",
+    "phase": "connected_idle",
+    "session": "nc-epoch0"
+  },
+  {
+    "app_id": "nf",
+    "detail": "websocket: close 1013: producer initialization failed",
+    "elapsed": 1.101360422,
+    "kind": "read_end",
+    "phase": "connected_idle",
+    "session": "nf-epoch0"
+  },
+  {
+    "app_id": "ab",
+    "detail": "websocket: close 1013: producer initialization failed",
+    "elapsed": 1.101372915,
+    "kind": "read_end",
+    "phase": "connected_idle",
+    "session": "ab-epoch0"
+  },
+  {
+    "app_id": "a",
+    "detail": "websocket: close 1013: producer initialization failed",
+    "elapsed": 1.101386548,
+    "kind": "read_end",
+    "phase": "connected_idle",
+    "session": "a-epoch0"
+  },
+  {
+    "app_id": "cf",
+    "detail": "websocket: close 1013: producer initialization failed",
+    "elapsed": 1.101622513,
+    "kind": "read_end",
+    "phase": "connected_idle",
+    "session": "cf-epoch0"
+  },
+  {
+    "app_id": "cf",
+    "elapsed": 12.403389456,
+    "kind": "opened",
+    "mode_at_open": "filtered+raw",
+    "phase": "reconnected",
+    "session": "cf-epoch1"
+  },
+  {
+    "app_id": "cf",
+    "elapsed": 12.504634698,
+    "kind": "snapshot",
+    "message": {
+      "app_id": "cf",
+      "data": [
+        {
+          "data_mode": "filtered",
+          "device_name": "d0",
+          "device_status": "error",
+          "device_time": null,
+          "device_topic": "event_tick",
+          "device_type": 0
+        }
+      ]
+    },
+    "phase": "reconnected",
+    "session": "cf-epoch1"
+  },
+  {
+    "app_id": "cf",
+    "detail": "websocket: close 1013: producer initialization failed",
+    "elapsed": 12.554794803,
+    "kind": "read_end",
+    "phase": "reconnected",
+    "session": "cf-epoch1"
+  }
+]

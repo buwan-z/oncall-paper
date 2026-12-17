@@ -1,0 +1,12 @@
+test_bad_selector_cannot_invent_an_action (__main__.PlanningChecks.test_bad_selector_cannot_invent_an_action) ... ok
+test_frozen_e2_unchanged (__main__.PlanningChecks.test_frozen_e2_unchanged) ... ok
+test_new_policies_preserve_independent_support (__main__.PlanningChecks.test_new_policies_preserve_independent_support) ... ok
+test_read_only_adapter_without_selector_matches_frozen_executor (__main__.PlanningChecks.test_read_only_adapter_without_selector_matches_frozen_executor) ... ok
+test_selector_receives_only_observed_prefix (__main__.PlanningChecks.test_selector_receives_only_observed_prefix) ... ok
+test_simulator_matches_actual_cost_for_static_and_conditional_orders (__main__.PlanningChecks.test_simulator_matches_actual_cost_for_static_and_conditional_orders) ... ok
+test_unseen_prefix_falls_back_without_guessing_a_verdict (__main__.PlanningChecks.test_unseen_prefix_falls_back_without_guessing_a_verdict) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 21.313s
+
+OK

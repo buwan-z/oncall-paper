@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "response": "{\"ok\":true}",
+  "scope": "separate connectivity preflight; no business data, not a diagnostic result"
+}

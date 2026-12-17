@@ -1,0 +1,17 @@
+{
+  "post_hoc_audit": true,
+  "task": "T03",
+  "source_evidence_id": "E583",
+  "full_in_window_send_count": 118,
+  "max_adjacent_send_gap_seconds": 0.05247609199999914,
+  "selected_content_witness_count": 6,
+  "max_gap_between_content_witnesses_seconds": 5.634891733,
+  "send_timeline_retained_in_C2_C3": false,
+  "projection_notice_retained": "earlier source witnesses for projected WS; if no witness, only in-window attempts",
+  "conclusion": "Gaps between projected content witnesses cannot establish source inactivity. Typed observation point alone does not preserve coverage.",
+  "planned_followup_not_implemented": [
+    "Retain coverage kind and original/shown counts.",
+    "Preserve source activity summaries with lineage, or retain the complete timeline.",
+    "Disallow absence claims from incomplete samples without a coverage guarantee."
+  ]
+}

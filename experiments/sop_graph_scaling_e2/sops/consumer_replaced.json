@@ -1,0 +1,47 @@
+{
+  "id": "consumer_replaced",
+  "title": "Consumer 实例变化专项",
+  "order": 10,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "identity",
+  "condition": {
+    "path": "discovery.replaced",
+    "equals": true
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "discovery",
+      "tool": "discovery",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "discovery"
+      ]
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": [
+        "discovery"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

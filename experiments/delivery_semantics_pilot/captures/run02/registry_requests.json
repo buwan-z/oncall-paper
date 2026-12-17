@@ -1,0 +1,948 @@
+[
+  {
+    "changed": false,
+    "elapsed": 0.56945265,
+    "path": "/register_producer_address",
+    "phase": "setup",
+    "query": "",
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.570361066,
+    "path": "/get_consumer_subscriptions",
+    "phase": "setup",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "response": [
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nr",
+        "data_mode": "raw",
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nc",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "a",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "ab",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "black"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "cf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.571858133,
+    "path": "/get_consumer_subscriptions",
+    "phase": "setup",
+    "query": "device_name=d1\u0026device_topic=event_tick",
+    "response": [
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.571994973,
+    "path": "/register_producer_address",
+    "phase": "setup",
+    "query": "",
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.889150106,
+    "path": "/get_consumer_subscriptions",
+    "phase": "connected_idle",
+    "query": "app_id=nf",
+    "response": [
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.889424744,
+    "path": "/get_consumer_subscriptions",
+    "phase": "connected_idle",
+    "query": "app_id=nr",
+    "response": [
+      {
+        "app_id": "nr",
+        "data_mode": "raw",
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.88979831,
+    "path": "/get_producer_address",
+    "phase": "connected_idle",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.889847548,
+    "path": "/get_producer_address",
+    "phase": "connected_idle",
+    "query": "device_name=d1\u0026device_topic=event_tick",
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.890037001,
+    "path": "/get_consumer_subscriptions",
+    "phase": "connected_idle",
+    "query": "app_id=nc",
+    "response": [
+      {
+        "app_id": "nc",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.890526476,
+    "path": "/get_consumer_subscriptions",
+    "phase": "connected_idle",
+    "query": "app_id=a",
+    "response": [
+      {
+        "app_id": "a",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.890917421,
+    "path": "/get_consumer_subscriptions",
+    "phase": "connected_idle",
+    "query": "app_id=ab",
+    "response": [
+      {
+        "app_id": "ab",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "black"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": false,
+    "elapsed": 0.891312835,
+    "path": "/get_consumer_subscriptions",
+    "phase": "connected_idle",
+    "query": "app_id=cf",
+    "response": [
+      {
+        "app_id": "cf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 5.601964901,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "response": [
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nr",
+        "data_mode": "raw",
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nc",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "a",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "ab",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "black"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "cf",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 6.066207376,
+    "path": "/get_producer_address",
+    "phase": "config_transition",
+    "query": "device_name=d1\u0026device_topic=event_tick",
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 6.066327688,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=a",
+    "response": [
+      {
+        "app_id": "a",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 6.067213152,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=ab",
+    "response": [
+      {
+        "app_id": "ab",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "black"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 6.067274071,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=nf",
+    "response": [
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 6.067390001,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=cf",
+    "response": [
+      {
+        "app_id": "cf",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 6.067431517,
+    "path": "/get_producer_address",
+    "phase": "config_transition",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 6.067424038,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=nr",
+    "response": [
+      {
+        "app_id": "nr",
+        "data_mode": "raw",
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 6.067429217,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=nc",
+    "response": [
+      {
+        "app_id": "nc",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 10.615475326,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "response": [
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nr",
+        "data_mode": "raw",
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nc",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "a",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "ab",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "black"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "cf",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 11.316177266,
+    "path": "/get_producer_address",
+    "phase": "config_transition",
+    "query": "device_name=d1\u0026device_topic=event_tick",
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 11.316286849,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=a",
+    "response": [
+      {
+        "app_id": "a",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 11.316716927,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=ab",
+    "response": [
+      {
+        "app_id": "ab",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "black"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 11.316782996,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=nr",
+    "response": [
+      {
+        "app_id": "nr",
+        "data_mode": "raw",
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 11.316872216,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=cf",
+    "response": [
+      {
+        "app_id": "cf",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 11.316966808,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=nc",
+    "response": [
+      {
+        "app_id": "nc",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 11.317142372,
+    "path": "/get_consumer_subscriptions",
+    "phase": "config_transition",
+    "query": "app_id=nf",
+    "response": [
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 11.31723705,
+    "path": "/get_producer_address",
+    "phase": "config_transition",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 15.626807562,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.498279815,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.566738749,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=nc",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.56674224,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=cf",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.566760935,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=nr",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.566763347,
+    "path": "/get_producer_address",
+    "phase": "registry503",
+    "query": "device_name=d1\u0026device_topic=event_tick",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.566767387,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=a",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.566834463,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=nf",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.566872695,
+    "path": "/get_producer_address",
+    "phase": "registry503",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 16.56694418,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=ab",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 17.566594314,
+    "path": "/get_producer_address",
+    "phase": "registry503",
+    "query": "device_name=d1\u0026device_topic=event_tick",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 17.566632017,
+    "path": "/get_producer_address",
+    "phase": "registry503",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 17.566636,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=nf",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 17.566673196,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=nr",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 17.56668035,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=a",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 17.816272973,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=cf",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 17.816336377,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=ab",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 17.81635459,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=nc",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 18.59799446,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 19.31670785,
+    "path": "/get_consumer_subscriptions",
+    "phase": "registry503",
+    "query": "app_id=nr",
+    "status": 503
+  },
+  {
+    "changed": true,
+    "elapsed": 19.566675456,
+    "path": "/get_consumer_subscriptions",
+    "phase": "recovery",
+    "query": "app_id=nc",
+    "response": [
+      {
+        "app_id": "nc",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 19.816814888,
+    "path": "/get_producer_address",
+    "phase": "recovery",
+    "query": "device_name=d1\u0026device_topic=event_tick",
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 19.816820448,
+    "path": "/get_producer_address",
+    "phase": "recovery",
+    "query": "device_name=d0\u0026device_topic=event_tick",
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 19.816883656999998,
+    "path": "/get_consumer_subscriptions",
+    "phase": "recovery",
+    "query": "app_id=cf",
+    "response": [
+      {
+        "app_id": "cf",
+        "data_mode": "filtered+raw",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 19.816888737,
+    "path": "/get_consumer_subscriptions",
+    "phase": "recovery",
+    "query": "app_id=a",
+    "response": [
+      {
+        "app_id": "a",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 20.066156076,
+    "path": "/get_consumer_subscriptions",
+    "phase": "recovery",
+    "query": "app_id=nf",
+    "response": [
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "nf",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "white"
+        ],
+        "device_name": "d1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "changed": true,
+    "elapsed": 20.066180849,
+    "path": "/get_consumer_subscriptions",
+    "phase": "recovery",
+    "query": "app_id=ab",
+    "response": [
+      {
+        "app_id": "ab",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "black"
+        ],
+        "device_name": "d0",
+        "device_topic": "event_tick"
+      }
+    ],
+    "status": 200
+  }
+]

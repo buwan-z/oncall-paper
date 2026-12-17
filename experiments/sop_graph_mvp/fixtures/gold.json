@@ -1,0 +1,11 @@
+[
+ {"id":"M01","expected":"CONTENT_VIOLATION","rationale":"a规则只允许sequence/white，回放实际black；没有中间trace故定位未知","sufficient_tools":["rule","session","ws","source"]},
+ {"id":"M02","expected":"OBSERVED_PASS","rationale":"left静态规则下投影样本相容，仅本窗口","sufficient_tools":["rule","session","ws","source"]},
+ {"id":"M03","expected":"CONTENT_VIOLATION","rationale":"相同前缀机制重复，不当独立事故","sufficient_tools":["rule","session","ws","source"]},
+ {"id":"M04","expected":"UNKNOWN","rationale":"d1订阅后无新输入/首次missing，不等于故障","sufficient_tools":["rule","session","ws","source","registry"]},
+ {"id":"M05","expected":"OBSERVED_PASS_WITH_CONTROL_ERROR","rationale":"正常内容和受控503共存，不能扩为交付故障","sufficient_tools":["rule","session","ws","source","registry"]},
+ {"id":"M06","expected":"IDLE_RECONNECT_PATTERN","rationale":"历史客户端实测超时、四次连接与合并源活动空档及历史2秒文档相容，不是端到端根因","sufficient_tools":["session","source","client"]},
+ {"id":"M07","expected":"NO_RECONNECT_OBSERVED","rationale":"历史受控对照完整窗单连接无接收错误，不证明永久健康","sufficient_tools":["session","source","client"]},
+ {"id":"M08","expected":"UNKNOWN","rationale":"人工隐藏会话实际生效规则，不能按期望规则强判","sufficient_tools":["rule","session","ws","source"]},
+ {"id":"M09","expected":"UNKNOWN","rationale":"旧集群冻结图没有活跃会话与交付观测，不应编造","sufficient_tools":["ground","rule"]}
+]

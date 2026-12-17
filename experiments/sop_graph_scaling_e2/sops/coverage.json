@@ -1,0 +1,49 @@
+{
+  "id": "coverage",
+  "title": "证据覆盖与缺口收敛",
+  "order": 7,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "coverage",
+  "condition": null,
+  "evidence_routes": [
+    [
+      "session",
+      "rule",
+      "source_summary",
+      "ws"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": []
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": []
+    },
+    {
+      "id": "source_summary",
+      "tool": "source_summary",
+      "requires": []
+    },
+    {
+      "id": "ws",
+      "tool": "ws",
+      "requires": [
+        "session"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q01",
+    "expected": "OBSERVED_PASS",
+    "manual_rationale": "exact selected fields; scoped static content only"
+  },
+  {
+    "id": "q02",
+    "expected": "OBSERVED_PASS",
+    "manual_rationale": "raw contains source raw only"
+  },
+  {
+    "id": "q03",
+    "expected": "OBSERVED_PASS",
+    "manual_rationale": "combined matching fields and raw"
+  },
+  {
+    "id": "q04",
+    "expected": "OBSERVED_PASS",
+    "manual_rationale": "exclusion-only means all minus black"
+  },
+  {
+    "id": "q05",
+    "expected": "OBSERVED_PASS",
+    "manual_rationale": "include union followed by exclusions"
+  },
+  {
+    "id": "q06",
+    "expected": "UNKNOWN",
+    "manual_rationale": "missing is not device offline or delivery violation"
+  },
+  {
+    "id": "q07",
+    "expected": "UNKNOWN",
+    "manual_rationale": "silence/finite observation cannot prove failure"
+  },
+  {
+    "id": "q08",
+    "expected": "OBSERVED_PASS",
+    "manual_rationale": "intermediate values may be coalesced; no per-message claim"
+  },
+  {
+    "id": "q09",
+    "expected": "OBSERVED_PASS",
+    "manual_rationale": "sequence is payload; no max-sequence/latest-generation rule asserted"
+  },
+  {
+    "id": "q10",
+    "expected": "LOCAL_ERROR",
+    "manual_rationale": "explicit target error is local, not exact code root cause"
+  },
+  {
+    "id": "q11",
+    "expected": "CONTENT_VIOLATION",
+    "manual_rationale": "unselected black field in observed payload"
+  },
+  {
+    "id": "q12",
+    "expected": "CONTENT_VIOLATION",
+    "manual_rationale": "observed unsubscribed target identity"
+  },
+  {
+    "id": "q13",
+    "expected": "CONTENT_VIOLATION",
+    "manual_rationale": "known static contract disagrees with declared mode"
+  },
+  {
+    "id": "q14",
+    "expected": "UNKNOWN",
+    "manual_rationale": "effective rule is unavailable"
+  },
+  {
+    "id": "q15",
+    "expected": "CONTENT_VIOLATION",
+    "manual_rationale": "filtered observation contains unrequested raw component"
+  },
+  {
+    "id": "q16",
+    "expected": "UNKNOWN",
+    "manual_rationale": "input content reference unavailable"
+  },
+  {
+    "id": "q17",
+    "expected": "UNKNOWN",
+    "manual_rationale": "future send cannot explain an earlier observation"
+  },
+  {
+    "id": "q18",
+    "expected": "OBSERVED_PASS",
+    "manual_rationale": "* also matches newline inside JSON key"
+  }
+]

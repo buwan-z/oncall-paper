@@ -1,0 +1,2398 @@
+{
+  "case-e6812bc5a8914428": {
+    "family": "session_ambiguity",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-ec7a11cdb4aa85b3": {
+    "family": "session_ambiguity",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-ebedd392b4f6bab0": {
+    "family": "session_ambiguity",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-66a5b155e5a7fb0f": {
+    "family": "session_ambiguity",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-6a0cf56508309c3e": {
+    "family": "session_ambiguity",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-5e8cd5c313b9ded6": {
+    "family": "session_ambiguity",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-82fda895574f728c": {
+    "family": "missing_handler",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-87a08dda4ca3b6e1": {
+    "family": "missing_handler",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-c6bbfe86feeccdaa": {
+    "family": "missing_handler",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-7d1f56a251cea289": {
+    "family": "missing_handler",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-a84a6168da852747": {
+    "family": "missing_handler",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-8dd797db6b136278": {
+    "family": "missing_handler",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-026a5d268fb906a6": {
+    "family": "unknown_contract",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-8148b19aaca1996a": {
+    "family": "unknown_contract",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-cfa61231bedc8f5a": {
+    "family": "unknown_contract",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-a4d1a893a486c321": {
+    "family": "unknown_contract",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-8c1f0689f621ce99": {
+    "family": "unknown_contract",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-491d04976b6fe95d": {
+    "family": "unknown_contract",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-c77c89c393adb585": {
+    "family": "chained_gaps",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-d802faad74f852e6": {
+    "family": "chained_gaps",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-3f0d9e385565fba1": {
+    "family": "chained_gaps",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-f9e4e0cabb259842": {
+    "family": "chained_gaps",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-c9573d2295732a41": {
+    "family": "chained_gaps",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-123396a60838f184": {
+    "family": "chained_gaps",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-8301ba4a67ff76a6": {
+    "family": "complete_control",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": null,
+    "independent_incident_count": 0
+  },
+  "case-66ed723c1c3dfd28": {
+    "family": "session_ambiguity",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-07eb81ad5a3fccf9": {
+    "family": "session_ambiguity",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-434685a44e2b96e0": {
+    "family": "session_ambiguity",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-e2d378ebee1c4121": {
+    "family": "session_ambiguity",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-fc9666f9a9339a33": {
+    "family": "session_ambiguity",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-2c047a62ecdcf3c3": {
+    "family": "session_ambiguity",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-14a35fef835d9b10": {
+    "family": "missing_handler",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-2d19855803a18d1b": {
+    "family": "missing_handler",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-155a362c36c7df13": {
+    "family": "missing_handler",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-cce3b1248f2548b8": {
+    "family": "missing_handler",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-f2b87114eeeb3ed8": {
+    "family": "missing_handler",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-809f6fe8e98190fe": {
+    "family": "missing_handler",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-ca38b9ff60f6544c": {
+    "family": "unknown_contract",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-02e187c47a130aae": {
+    "family": "unknown_contract",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-a0784100cf6d2729": {
+    "family": "unknown_contract",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-900638a06b38c15e": {
+    "family": "unknown_contract",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-6125626113905e99": {
+    "family": "unknown_contract",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-da6705ebab079eca": {
+    "family": "unknown_contract",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-a894057abbf1c594": {
+    "family": "chained_gaps",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-1822aa647cec596c": {
+    "family": "chained_gaps",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-467e75050e571b2e": {
+    "family": "chained_gaps",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-7192c8bd18b53a84": {
+    "family": "chained_gaps",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-85e886c08830a599": {
+    "family": "chained_gaps",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-f0b1349167ffd192": {
+    "family": "chained_gaps",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-aa268fa43c06ac96": {
+    "family": "complete_control",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": null,
+    "independent_incident_count": 0
+  },
+  "case-3db58ed72f60b0f7": {
+    "family": "session_ambiguity",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-1ec3d4b47e0f35f4": {
+    "family": "session_ambiguity",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-9295000dae9853c7": {
+    "family": "session_ambiguity",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-9a4fba8f1bb5a7d9": {
+    "family": "session_ambiguity",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-63a64b1b8cae1153": {
+    "family": "session_ambiguity",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-6cce1a1ddf8a37b7": {
+    "family": "session_ambiguity",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-21dbd349d90bd081": {
+    "family": "missing_handler",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-77e158a1c9fce543": {
+    "family": "missing_handler",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-fbf022e390d26d67": {
+    "family": "missing_handler",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-e87184528f9becb5": {
+    "family": "missing_handler",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-b2c789225a9adfb0": {
+    "family": "missing_handler",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-222f76a155f30e0d": {
+    "family": "missing_handler",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-1083a84f6fff3dcb": {
+    "family": "unknown_contract",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-6a14a79f9b9671d4": {
+    "family": "unknown_contract",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-4439b01e23aae3d9": {
+    "family": "unknown_contract",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-e74e824226a800a8": {
+    "family": "unknown_contract",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-a2d59332026fd43b": {
+    "family": "unknown_contract",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-5cb2fd0b84136b7b": {
+    "family": "unknown_contract",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-7243d969777af332": {
+    "family": "chained_gaps",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-f64d0702263ccc9b": {
+    "family": "chained_gaps",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-f36b77db72ffbd2b": {
+    "family": "chained_gaps",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-dad13491dabb6893": {
+    "family": "chained_gaps",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-20bfe010a23c6c14": {
+    "family": "chained_gaps",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-37c58fe3de4c62cb": {
+    "family": "chained_gaps",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-4a7a3e934bc481bd": {
+    "family": "complete_control",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": null,
+    "independent_incident_count": 0
+  },
+  "case-4d63cc05052d3cc2": {
+    "family": "session_ambiguity",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-1f2be403b892cb7e": {
+    "family": "session_ambiguity",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-e2ee70e2319bc51c": {
+    "family": "session_ambiguity",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-ed42f596bc44f97f": {
+    "family": "session_ambiguity",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-2d686fa7c217c79b": {
+    "family": "session_ambiguity",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-2b03b2cf73449a6d": {
+    "family": "session_ambiguity",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-492528bde1e11792": {
+    "family": "missing_handler",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-9c009a5e57870d0e": {
+    "family": "missing_handler",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-4c5f7ec4d8608ec8": {
+    "family": "missing_handler",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-f0a79b20f4229e9b": {
+    "family": "missing_handler",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-18833200cbdac06e": {
+    "family": "missing_handler",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-a7072f3bc38a5b42": {
+    "family": "missing_handler",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-08e265de0a13e226": {
+    "family": "unknown_contract",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-503d6d06658c4a6f": {
+    "family": "unknown_contract",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-2735bfa5296a62e7": {
+    "family": "unknown_contract",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-b63ab7ddb7037333": {
+    "family": "unknown_contract",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-0acc1dc21fa7743a": {
+    "family": "unknown_contract",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-70449be1cdbacf63": {
+    "family": "unknown_contract",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-6a43815cfe5eee07": {
+    "family": "chained_gaps",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-278ed8741da43932": {
+    "family": "chained_gaps",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-29e941e34ca49946": {
+    "family": "chained_gaps",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-492ab63cb2eb5c35": {
+    "family": "chained_gaps",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-76d89c2fd181fb4a": {
+    "family": "chained_gaps",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-93fdadbad792251f": {
+    "family": "chained_gaps",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-27e2483377e0b8c2": {
+    "family": "complete_control",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "development",
+    "seed": 17,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": null,
+    "independent_incident_count": 0
+  },
+  "case-89666feac3444de2": {
+    "family": "session_ambiguity",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-14086049ef36fcc3": {
+    "family": "session_ambiguity",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-aee437f926a3f26f": {
+    "family": "session_ambiguity",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-d5e89510f41ed7d2": {
+    "family": "session_ambiguity",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-e8326020139ca708": {
+    "family": "session_ambiguity",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-4d8ed92c9f917bca": {
+    "family": "session_ambiguity",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-00c97854bd39934a": {
+    "family": "missing_handler",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-4e9ea4ecf237c0ad": {
+    "family": "missing_handler",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-8ab777e743bf1021": {
+    "family": "missing_handler",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-bea301281c1cf889": {
+    "family": "missing_handler",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-e2d8ff8d87621f45": {
+    "family": "missing_handler",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-a8b8ee0b46b9e25b": {
+    "family": "missing_handler",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-cfaa263cc88d28e9": {
+    "family": "unknown_contract",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-f5cae8515e8be453": {
+    "family": "unknown_contract",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-088ba6867d398a5b": {
+    "family": "unknown_contract",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-3bd5cb5922592a75": {
+    "family": "unknown_contract",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-4db2827f3b2d84b9": {
+    "family": "unknown_contract",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-03973c5fa7fb9eca": {
+    "family": "unknown_contract",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-e7e31b7af09eccfc": {
+    "family": "chained_gaps",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-28765a2137dd33b5": {
+    "family": "chained_gaps",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-af0a5603f8a04022": {
+    "family": "chained_gaps",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-1fbea4281a3c907b": {
+    "family": "chained_gaps",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-101c6df8f19d6f3b": {
+    "family": "chained_gaps",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-e279cdc608fe3c68": {
+    "family": "chained_gaps",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-e61a8160938e693e": {
+    "family": "complete_control",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": null,
+    "independent_incident_count": 0
+  },
+  "case-961b2f8fcfdd5966": {
+    "family": "session_ambiguity",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-f48bc3f5eeecaa33": {
+    "family": "session_ambiguity",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-2a6a11475c512891": {
+    "family": "session_ambiguity",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-225890f0fdc7c358": {
+    "family": "session_ambiguity",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-d2b2d6cf455e4918": {
+    "family": "session_ambiguity",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-9a43d08a184a8b3e": {
+    "family": "session_ambiguity",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-242a248e67c77b00": {
+    "family": "missing_handler",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-deaf373dc7bc759e": {
+    "family": "missing_handler",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-9e024b442fb2650a": {
+    "family": "missing_handler",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-414e7cface24174d": {
+    "family": "missing_handler",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-3864a9110bfb1562": {
+    "family": "missing_handler",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-97c9cff8a4d21754": {
+    "family": "missing_handler",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-5438b8a36e79fc7e": {
+    "family": "unknown_contract",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-047b97dd29092387": {
+    "family": "unknown_contract",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-3f74a275a7f842d0": {
+    "family": "unknown_contract",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-2100ad933546d66f": {
+    "family": "unknown_contract",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-11e67b09ed4034f5": {
+    "family": "unknown_contract",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-3ff222d19c8cc8c7": {
+    "family": "unknown_contract",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-9825d939b689629d": {
+    "family": "chained_gaps",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-2a67327c9a3eaf4c": {
+    "family": "chained_gaps",
+    "condition": "unavailable",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-5460274a5e4189bd": {
+    "family": "chained_gaps",
+    "condition": "stale",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-9bae57c9babc1889": {
+    "family": "chained_gaps",
+    "condition": "conflicting",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-acf1d1c38e45e1a4": {
+    "family": "chained_gaps",
+    "condition": "wrong_scope",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-7c6728328f070714": {
+    "family": "chained_gaps",
+    "condition": "capability_missing",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-99771a0fea92b8ff": {
+    "family": "complete_control",
+    "condition": "sufficient",
+    "candidates": 2,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": null,
+    "independent_incident_count": 0
+  },
+  "case-d820ddc67351cdcf": {
+    "family": "session_ambiguity",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-4570eb9064923bcf": {
+    "family": "session_ambiguity",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-dbc9e1704a3950ef": {
+    "family": "session_ambiguity",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-98b15b519c72875e": {
+    "family": "session_ambiguity",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-01de4ff0f4da73c6": {
+    "family": "session_ambiguity",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-f4fb813cb2344b64": {
+    "family": "session_ambiguity",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-29e455e724222e39": {
+    "family": "missing_handler",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-9996d3033f00d2e1": {
+    "family": "missing_handler",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-879c811e50e7b64b": {
+    "family": "missing_handler",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-f50aaed80a899c78": {
+    "family": "missing_handler",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-d7201a4a0c542751": {
+    "family": "missing_handler",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-c408fad1d6ca953a": {
+    "family": "missing_handler",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-af72d1716e6badb7": {
+    "family": "unknown_contract",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-24583fd06f6f49c1": {
+    "family": "unknown_contract",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-a41418ea87825959": {
+    "family": "unknown_contract",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-2912fe6b3264bfac": {
+    "family": "unknown_contract",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-e80503b98de8f004": {
+    "family": "unknown_contract",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-df204f710905f1cd": {
+    "family": "unknown_contract",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-47cd291605525ea6": {
+    "family": "chained_gaps",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-522d022371e69b6f": {
+    "family": "chained_gaps",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-b9b486a16f3f1d8b": {
+    "family": "chained_gaps",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-e216bf7b02df28e7": {
+    "family": "chained_gaps",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-b8ac6346f36a7cd5": {
+    "family": "chained_gaps",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-179e1077df78a43c": {
+    "family": "chained_gaps",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-6e49acf1b9a101e8": {
+    "family": "complete_control",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "compatible",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": null,
+    "independent_incident_count": 0
+  },
+  "case-06d14255e623b36d": {
+    "family": "session_ambiguity",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-c83f7da051c8ecde": {
+    "family": "session_ambiguity",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-ebf5424c4543bc37": {
+    "family": "session_ambiguity",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-e09245222debe656": {
+    "family": "session_ambiguity",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-b3093c88014964b4": {
+    "family": "session_ambiguity",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-57c3a95ef7504831": {
+    "family": "session_ambiguity",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_client",
+    "independent_incident_count": 0
+  },
+  "case-02144ba128d9a5f1": {
+    "family": "missing_handler",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-b64e85591b576bbe": {
+    "family": "missing_handler",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-3b4e4103f59faa9b": {
+    "family": "missing_handler",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-a563e39b525dccc7": {
+    "family": "missing_handler",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-cad5b552a2af8103": {
+    "family": "missing_handler",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-6bfe4525a07c1ab3": {
+    "family": "missing_handler",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_handler",
+    "independent_incident_count": 0
+  },
+  "case-a53530bf94cbe7ca": {
+    "family": "unknown_contract",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-921288b2837f3963": {
+    "family": "unknown_contract",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-e86482cd5d3978b4": {
+    "family": "unknown_contract",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-435ec6c89b99ede7": {
+    "family": "unknown_contract",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-ee87ad5293f02745": {
+    "family": "unknown_contract",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-0ae3032524fe8d26": {
+    "family": "unknown_contract",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-b39fa3d5328ad8d8": {
+    "family": "chained_gaps",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-f65d05bbad820024": {
+    "family": "chained_gaps",
+    "condition": "unavailable",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-161df2fdca127be2": {
+    "family": "chained_gaps",
+    "condition": "stale",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-4db7bc6fe7b335d0": {
+    "family": "chained_gaps",
+    "condition": "conflicting",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-bb84b529c7538d13": {
+    "family": "chained_gaps",
+    "condition": "wrong_scope",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-14d9b1473e64b1c0": {
+    "family": "chained_gaps",
+    "condition": "capability_missing",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": "resolve_contract",
+    "independent_incident_count": 0
+  },
+  "case-f767f27f749a0aba": {
+    "family": "complete_control",
+    "condition": "sufficient",
+    "candidates": 4,
+    "outcome": "violation",
+    "split": "evaluation",
+    "seed": 83,
+    "source_kind": "synthetic_mechanism",
+    "required_tool": null,
+    "independent_incident_count": 0
+  },
+  "history-run02-cf-epoch0": {
+    "family": "historical_effective_contract_gap",
+    "condition": "unavailable",
+    "candidates": 1,
+    "outcome": "unknown",
+    "split": "historical",
+    "source_kind": "historical_replay_with_reconstructed_client_mapping",
+    "independent_incident_count": 0,
+    "source_run": "run02",
+    "provenance": {
+      "connection_event": {
+        "app_id": "cf",
+        "elapsed": 0.891225057,
+        "kind": "opened",
+        "mode_at_open": "filtered",
+        "phase": "connected_idle",
+        "session": "cf-epoch0"
+      },
+      "source_files": [
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run02/events.json",
+          "sha256": "b040896624e928761472cb87d07eb45a5f51ebe193ae243da38e83739defc50e"
+        },
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run02/metadata.json",
+          "sha256": "46dc970b0724f892bcf2fcdd68122159d00bc77761d7e3d6b6b96700e8c9a9ed"
+        }
+      ]
+    }
+  },
+  "history-run02-cf-epoch1": {
+    "family": "historical_effective_contract_gap",
+    "condition": "unavailable",
+    "candidates": 1,
+    "outcome": "unknown",
+    "split": "historical",
+    "source_kind": "historical_replay_with_reconstructed_client_mapping",
+    "independent_incident_count": 0,
+    "source_run": "run02",
+    "provenance": {
+      "connection_event": {
+        "app_id": "cf",
+        "elapsed": 12.448928171,
+        "kind": "opened",
+        "mode_at_open": "filtered+raw",
+        "phase": "reconnected",
+        "session": "cf-epoch1"
+      },
+      "source_files": [
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run02/events.json",
+          "sha256": "b040896624e928761472cb87d07eb45a5f51ebe193ae243da38e83739defc50e"
+        },
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run02/metadata.json",
+          "sha256": "46dc970b0724f892bcf2fcdd68122159d00bc77761d7e3d6b6b96700e8c9a9ed"
+        }
+      ]
+    }
+  },
+  "history-run03-cf-epoch0": {
+    "family": "historical_effective_contract_gap",
+    "condition": "unavailable",
+    "candidates": 1,
+    "outcome": "unknown",
+    "split": "historical",
+    "source_kind": "historical_replay_with_reconstructed_client_mapping",
+    "independent_incident_count": 0,
+    "source_run": "run03",
+    "provenance": {
+      "connection_event": {
+        "app_id": "cf",
+        "elapsed": 0.894826024,
+        "fields_at_open": [
+          "sequence",
+          "white"
+        ],
+        "kind": "opened",
+        "mode_at_open": "filtered",
+        "phase": "connected_idle",
+        "session": "cf-epoch0"
+      },
+      "source_files": [
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run03/events.json",
+          "sha256": "a66596087130ae525c064ffc076417487ccb8a61ba683537297d63251f6d8208"
+        },
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run03/metadata.json",
+          "sha256": "d4bf7b27c3fb2d65cccce818ce0609a945eeb0e1058e594e29f5fc4d1f34e47f"
+        }
+      ]
+    }
+  },
+  "history-run03-cf-epoch1": {
+    "family": "historical_effective_contract_gap",
+    "condition": "unavailable",
+    "candidates": 1,
+    "outcome": "unknown",
+    "split": "historical",
+    "source_kind": "historical_replay_with_reconstructed_client_mapping",
+    "independent_incident_count": 0,
+    "source_run": "run03",
+    "provenance": {
+      "connection_event": {
+        "app_id": "cf",
+        "elapsed": 12.40748249,
+        "fields_at_open": [
+          "sequence",
+          "white"
+        ],
+        "kind": "opened",
+        "mode_at_open": "filtered+raw",
+        "phase": "reconnected",
+        "session": "cf-epoch1"
+      },
+      "source_files": [
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run03/events.json",
+          "sha256": "a66596087130ae525c064ffc076417487ccb8a61ba683537297d63251f6d8208"
+        },
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run03/metadata.json",
+          "sha256": "d4bf7b27c3fb2d65cccce818ce0609a945eeb0e1058e594e29f5fc4d1f34e47f"
+        }
+      ]
+    }
+  },
+  "history-run04-cf-epoch0": {
+    "family": "historical_effective_contract_gap",
+    "condition": "unavailable",
+    "candidates": 1,
+    "outcome": "unknown",
+    "split": "historical",
+    "source_kind": "historical_replay_with_reconstructed_client_mapping",
+    "independent_incident_count": 0,
+    "source_run": "run04",
+    "provenance": {
+      "connection_event": {
+        "app_id": "cf",
+        "elapsed": 0.912068405,
+        "fields_at_open": [
+          "sequence",
+          "white"
+        ],
+        "kind": "opened",
+        "mode_at_open": "filtered",
+        "phase": "connected_idle",
+        "session": "cf-epoch0"
+      },
+      "source_files": [
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run04/events.json",
+          "sha256": "b623057af60094b2257bd37bd9e8b833384f9ade066fac53483c3ab2a4117730"
+        },
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run04/metadata.json",
+          "sha256": "0cd10ff61d18fcbe8ef2feb1334c9336dfee97c8671216d9ba8c6d0ff7a79b6f"
+        }
+      ]
+    }
+  },
+  "history-run04-cf-epoch1": {
+    "family": "historical_effective_contract_gap",
+    "condition": "unavailable",
+    "candidates": 1,
+    "outcome": "unknown",
+    "split": "historical",
+    "source_kind": "historical_replay_with_reconstructed_client_mapping",
+    "independent_incident_count": 0,
+    "source_run": "run04",
+    "provenance": {
+      "connection_event": {
+        "app_id": "cf",
+        "elapsed": 12.467548479,
+        "fields_at_open": [
+          "sequence",
+          "white"
+        ],
+        "kind": "opened",
+        "mode_at_open": "filtered+raw",
+        "phase": "reconnected",
+        "session": "cf-epoch1"
+      },
+      "source_files": [
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run04/events.json",
+          "sha256": "b623057af60094b2257bd37bd9e8b833384f9ade066fac53483c3ab2a4117730"
+        },
+        {
+          "path": "experiments/delivery_semantics_pilot/captures/run04/metadata.json",
+          "sha256": "0cd10ff61d18fcbe8ef2feb1334c9336dfee97c8671216d9ba8c6d0ff7a79b6f"
+        }
+      ]
+    }
+  }
+}

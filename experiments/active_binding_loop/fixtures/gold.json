@@ -1,0 +1,5786 @@
+{
+  "case-e6812bc5a8914428": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-1c64d9cb7b5e3b410bdeb372",
+      "consumer": "n-f600bf4194b129a91b6d61b8",
+      "contract": "n-e6a9b64287a3e3ea89b15c40"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-1c64d9cb7b5e3b410bdeb372"
+      ],
+      "consumer": [
+        "n-f600bf4194b129a91b6d61b8"
+      ],
+      "contract": [
+        "n-e6a9b64287a3e3ea89b15c40"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-ec7a11cdb4aa85b3": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-52b66a8095600f8f3d1332e7",
+      "consumer": "n-1bf01f050b7a19bc905b08d2",
+      "contract": "n-72959d4cd53e9d3417f19818"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-52b66a8095600f8f3d1332e7",
+        "n-8f1c51123fc839bb2c8215f3"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-ebedd392b4f6bab0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-40cf38a6026aebf4d1190c2b",
+      "consumer": "n-ca1bb2efdd498abf23658d46",
+      "contract": "n-dc4adc3dd7d98170dd4942df"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d3ad782151b9010923bf044d",
+        "n-40cf38a6026aebf4d1190c2b"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-66a5b155e5a7fb0f": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d00fdda6309a6e787b09dbd3",
+      "consumer": "n-f161d51986f199df144befee",
+      "contract": "n-85e88f60cd87efdb00899877"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d00fdda6309a6e787b09dbd3",
+        "n-d31d0f2c3f1b677220ea9533"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-6a0cf56508309c3e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-5018bf85ed54b01aaf1b0cd1",
+      "consumer": "n-371bd9704282800952c04cac",
+      "contract": "n-d7625096917c2bb474634691"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-13ca29d37a8e3463caa4d9e1",
+        "n-5018bf85ed54b01aaf1b0cd1"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-5e8cd5c313b9ded6": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-f2007ca376eb79fb77c3632b",
+      "consumer": "n-1f160aedac3832d7aa5f0f8f",
+      "contract": "n-95a68a5e9b41a22d6c3559f1"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-c5f97ee19068ff527824fbc5",
+        "n-f2007ca376eb79fb77c3632b"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-82fda895574f728c": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-97a9c826fbfe2da78544f8e1",
+      "consumer": "n-e7f746c006b2021509471c61",
+      "contract": "n-81aef780154d3c1f04854701"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-97a9c826fbfe2da78544f8e1"
+      ],
+      "consumer": [
+        "n-e7f746c006b2021509471c61"
+      ],
+      "contract": [
+        "n-81aef780154d3c1f04854701"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-87a08dda4ca3b6e1": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-5bf5c15bddcf10b7c6b64e8a",
+      "consumer": "n-127d6649b149ff20bd1db9f6",
+      "contract": "n-ef7ee074b6c0f190d9aa9946"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-5bf5c15bddcf10b7c6b64e8a"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-c6bbfe86feeccdaa": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-6f88a3c8884660eac590d0f1",
+      "consumer": "n-298ef03d81d1c6dc7fbf9ffd",
+      "contract": "n-76ab82fa9a6ce2f89529b4de"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-6f88a3c8884660eac590d0f1"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-7d1f56a251cea289": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-ba1bbb0e491a853c1017621a",
+      "consumer": "n-22a3b575f79e198e5a16b972",
+      "contract": "n-6ef1fdd4dec62b2f41077425"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-ba1bbb0e491a853c1017621a"
+      ],
+      "consumer": [
+        "n-22a3b575f79e198e5a16b972",
+        "n-67afe2dd5ddb9ece08e8e56b"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a84a6168da852747": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-6073767ace85fd6f194076c8",
+      "consumer": "n-3410c4cdbb7f036f30833e8d",
+      "contract": "n-2dfb39ae734b56640a08b870"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-6073767ace85fd6f194076c8"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-8dd797db6b136278": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d62985ca6880fff2dcfe6aaf",
+      "consumer": "n-f925dd85afc9c89ac1cc9ff2",
+      "contract": "n-c3a6c21e000fd2847b411b7f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d62985ca6880fff2dcfe6aaf"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-026a5d268fb906a6": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-827044fedfad36b6c21e8d56",
+      "consumer": "n-e3532b78e1526b60807addab",
+      "contract": "n-ede226b270348f0a0168281d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-827044fedfad36b6c21e8d56"
+      ],
+      "consumer": [
+        "n-e3532b78e1526b60807addab"
+      ],
+      "contract": [
+        "n-ede226b270348f0a0168281d"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-8148b19aaca1996a": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-479c0feccd7850547c92e844",
+      "consumer": "n-6d64a4e540cb0c38e686cdf9",
+      "contract": "n-3abe44346ab6b90c7dc67018"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-479c0feccd7850547c92e844"
+      ],
+      "consumer": [
+        "n-6d64a4e540cb0c38e686cdf9"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-cfa61231bedc8f5a": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-b3496e447c296f5abbe47baa",
+      "consumer": "n-4a0c476cc42c67d174df4d01",
+      "contract": "n-fcdbc6e61f7ae4ce8b946098"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b3496e447c296f5abbe47baa"
+      ],
+      "consumer": [
+        "n-4a0c476cc42c67d174df4d01"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a4d1a893a486c321": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-999dd4bee86484d3253047dc",
+      "consumer": "n-6390b30601c9d2bc40af96b4",
+      "contract": "n-a3b95b20269a5748ed97f875"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-999dd4bee86484d3253047dc"
+      ],
+      "consumer": [
+        "n-6390b30601c9d2bc40af96b4"
+      ],
+      "contract": [
+        "n-a3b95b20269a5748ed97f875",
+        "n-27aa8f0c1512ddf08d922326"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-8c1f0689f621ce99": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-fd98690003bb72f52e86fbcc",
+      "consumer": "n-a9885912838ec279fbc3c2eb",
+      "contract": "n-c9f05ab2dbd83b3cf019f33d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-fd98690003bb72f52e86fbcc"
+      ],
+      "consumer": [
+        "n-a9885912838ec279fbc3c2eb"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-491d04976b6fe95d": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e073b9391a01843bd13ab705",
+      "consumer": "n-b921d5061a814dd695299868",
+      "contract": "n-7ad5d099bd5b4b35feb7da6d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e073b9391a01843bd13ab705"
+      ],
+      "consumer": [
+        "n-b921d5061a814dd695299868"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-c77c89c393adb585": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-b3cd3fb4bc3f9da557f1f727",
+      "consumer": "n-3bc7bae26c0b7a035a3548bb",
+      "contract": "n-3e76e4e42fed51481328ffae"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b3cd3fb4bc3f9da557f1f727"
+      ],
+      "consumer": [
+        "n-3bc7bae26c0b7a035a3548bb"
+      ],
+      "contract": [
+        "n-3e76e4e42fed51481328ffae"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-d802faad74f852e6": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e3d27ad466694729d329c6c3",
+      "consumer": "n-51873f1a8b5c54649feef3c9",
+      "contract": "n-ece50d63d58f1db73557a468"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e3d27ad466694729d329c6c3"
+      ],
+      "consumer": [
+        "n-51873f1a8b5c54649feef3c9"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-3f0d9e385565fba1": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-7a91d42e4b7df2abe3899fa4",
+      "consumer": "n-98acfbc37684acad993c6886",
+      "contract": "n-57aa7de35c41aec71766be95"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-7a91d42e4b7df2abe3899fa4"
+      ],
+      "consumer": [
+        "n-98acfbc37684acad993c6886"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f9e4e0cabb259842": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-a4553e5225a665b20d660eb4",
+      "consumer": "n-1b3ca6606e2734e973482975",
+      "contract": "n-7c3f1ec0732c8b5684a23538"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a4553e5225a665b20d660eb4"
+      ],
+      "consumer": [
+        "n-1b3ca6606e2734e973482975"
+      ],
+      "contract": [
+        "n-7c3f1ec0732c8b5684a23538",
+        "n-e55813a0ab19a85545148c5d"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-c9573d2295732a41": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e2592b3f03a702b04f02a270",
+      "consumer": "n-eeec1beecbab14750d284337",
+      "contract": "n-c3676aa9f87a85f590db0d7d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e2592b3f03a702b04f02a270"
+      ],
+      "consumer": [
+        "n-eeec1beecbab14750d284337"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-123396a60838f184": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-891d3c4fb8afc789c0224e3f",
+      "consumer": "n-275be58374bfa8fb46a0b79d",
+      "contract": "n-f55279af6fd53dbb2c46936c"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-891d3c4fb8afc789c0224e3f"
+      ],
+      "consumer": [
+        "n-275be58374bfa8fb46a0b79d"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-8301ba4a67ff76a6": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-3538fb11793620d0b2676e15",
+      "consumer": "n-814ecc46a7cb31d244691af7",
+      "contract": "n-3786adafc17fbf6ae3feb209"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-3538fb11793620d0b2676e15"
+      ],
+      "consumer": [
+        "n-814ecc46a7cb31d244691af7"
+      ],
+      "contract": [
+        "n-3786adafc17fbf6ae3feb209"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": null,
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-66ed723c1c3dfd28": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-24b1122b380335aed9a169cb",
+      "consumer": "n-f038c6d922bf0cb8b5e16abb",
+      "contract": "n-6862577da4f040b383d28c8d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-24b1122b380335aed9a169cb"
+      ],
+      "consumer": [
+        "n-f038c6d922bf0cb8b5e16abb"
+      ],
+      "contract": [
+        "n-6862577da4f040b383d28c8d"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-07eb81ad5a3fccf9": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-f4347e5cc03d75b27bd8c3b9",
+      "consumer": "n-76fece9db20b2a0ccb645b6a",
+      "contract": "n-d2d0a4894a3a5cb91307cb61"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-f4347e5cc03d75b27bd8c3b9",
+        "n-a0a899b0fa360d47b227d033"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-434685a44e2b96e0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-057c4d154d8045ca46ea97b9",
+      "consumer": "n-6ea1d65e0045028c172bbfba",
+      "contract": "n-e38dbaef0be7196206375df3"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-057c4d154d8045ca46ea97b9",
+        "n-0787fe1b6d287ebf6104194e"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e2d378ebee1c4121": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-fc7dca63aa62c3ad3a682e37",
+      "consumer": "n-0df9a5bd87070d46402fcef3",
+      "contract": "n-0838a59841ac4eb66ad9fcb2"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-fc7dca63aa62c3ad3a682e37",
+        "n-828cdf6c32419aa33f32f104"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-fc9666f9a9339a33": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-ae0dde2178740d9ea542cdcc",
+      "consumer": "n-508c4f35d9fbc2e1f6bf3de8",
+      "contract": "n-9ee9c2ae520b8d5d027cdbb3"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-ae0dde2178740d9ea542cdcc",
+        "n-210dc8c64dec44a457f54480"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2c047a62ecdcf3c3": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-c2580253bf0bcaa9337acf38",
+      "consumer": "n-65f26a1c0757b8db14c7aada",
+      "contract": "n-d8c245a309b681fc6a8bb04f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-c2580253bf0bcaa9337acf38",
+        "n-6cfb9c5a2b1ecb1f5299b707"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-14a35fef835d9b10": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-10d5589442bd357c7577b10a",
+      "consumer": "n-f11175fff8cf5d82dd0a7c5d",
+      "contract": "n-767d1dc55244b937ba5a8070"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-10d5589442bd357c7577b10a"
+      ],
+      "consumer": [
+        "n-f11175fff8cf5d82dd0a7c5d"
+      ],
+      "contract": [
+        "n-767d1dc55244b937ba5a8070"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2d19855803a18d1b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-9da03bd9b2b792276a43040a",
+      "consumer": "n-10effccaa02741eb8419a9c9",
+      "contract": "n-947039bf0e52e9a3da86decd"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-9da03bd9b2b792276a43040a"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-155a362c36c7df13": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-6dc4ed320aab1e03f043258c",
+      "consumer": "n-46a159a2bcb72be6d906f33c",
+      "contract": "n-08b4600c68c8191fc4dd8444"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-6dc4ed320aab1e03f043258c"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-cce3b1248f2548b8": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-002385c2edece328a55bf97d",
+      "consumer": "n-79370f31568e40b0c70cbb95",
+      "contract": "n-913d67996f550ab1617c485a"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-002385c2edece328a55bf97d"
+      ],
+      "consumer": [
+        "n-79370f31568e40b0c70cbb95",
+        "n-8cebf4525e5c05fcde215e79"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f2b87114eeeb3ed8": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-87419c21f03137df478929e3",
+      "consumer": "n-d8503b0be9afade1bc65dfb3",
+      "contract": "n-d5989d6186fe2e25a576d796"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-87419c21f03137df478929e3"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-809f6fe8e98190fe": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-c5f3fd7037cad3f173a9c9c7",
+      "consumer": "n-26c9c6bff12104538406f74f",
+      "contract": "n-a9a2fe29555d23465fe61cc1"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-c5f3fd7037cad3f173a9c9c7"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-ca38b9ff60f6544c": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-0ddeda5673672905c21f4e77",
+      "consumer": "n-c583b48913a5c285cbbc0bea",
+      "contract": "n-7112111ae318a75949783bb2"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-0ddeda5673672905c21f4e77"
+      ],
+      "consumer": [
+        "n-c583b48913a5c285cbbc0bea"
+      ],
+      "contract": [
+        "n-7112111ae318a75949783bb2"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-02e187c47a130aae": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-46f8bb8f0713e5cbc64bcb42",
+      "consumer": "n-3489a265570c4fff20ab8a06",
+      "contract": "n-5a4665625a2dd44201237c14"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-46f8bb8f0713e5cbc64bcb42"
+      ],
+      "consumer": [
+        "n-3489a265570c4fff20ab8a06"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a0784100cf6d2729": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-dc98da4b11ba5cdca45bd746",
+      "consumer": "n-872e828bd034dc28de6f998c",
+      "contract": "n-479cff597dd884b117938907"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-dc98da4b11ba5cdca45bd746"
+      ],
+      "consumer": [
+        "n-872e828bd034dc28de6f998c"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-900638a06b38c15e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-33d3c45843f8d87973eb6467",
+      "consumer": "n-467fcf35b61a7768b89ab242",
+      "contract": "n-03bc147d8c7c93ed5e635bd2"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-33d3c45843f8d87973eb6467"
+      ],
+      "consumer": [
+        "n-467fcf35b61a7768b89ab242"
+      ],
+      "contract": [
+        "n-03bc147d8c7c93ed5e635bd2",
+        "n-25d0b9d3031b35dedff4e2e5"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-6125626113905e99": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-483cd69696f69820f62ed13f",
+      "consumer": "n-93fec4ec177b3eb34f70e6cf",
+      "contract": "n-2eefb6b77a561cd63ff539dd"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-483cd69696f69820f62ed13f"
+      ],
+      "consumer": [
+        "n-93fec4ec177b3eb34f70e6cf"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-da6705ebab079eca": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-fcb9e85b8bc194c6657bed4f",
+      "consumer": "n-902af8633b9ae552b8f452dc",
+      "contract": "n-ac36052f33f2a1795b3802a2"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-fcb9e85b8bc194c6657bed4f"
+      ],
+      "consumer": [
+        "n-902af8633b9ae552b8f452dc"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a894057abbf1c594": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-6ded3eb9b395ca065aba9962",
+      "consumer": "n-12c28cd84d5b86e66beed26d",
+      "contract": "n-f9b2145b3ad78c75abdf253d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-6ded3eb9b395ca065aba9962"
+      ],
+      "consumer": [
+        "n-12c28cd84d5b86e66beed26d"
+      ],
+      "contract": [
+        "n-f9b2145b3ad78c75abdf253d"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-1822aa647cec596c": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-b7515dddf4816f433bb3fe00",
+      "consumer": "n-742ea3676e00d9ebcc063ffa",
+      "contract": "n-b6f6dd24e00e53471b82150b"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b7515dddf4816f433bb3fe00"
+      ],
+      "consumer": [
+        "n-742ea3676e00d9ebcc063ffa"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-467e75050e571b2e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-14a0e3b105daaf53dcf84335",
+      "consumer": "n-ea03e28e7bddf2e85e28b266",
+      "contract": "n-89ded20309f70f2451cd3f40"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-14a0e3b105daaf53dcf84335"
+      ],
+      "consumer": [
+        "n-ea03e28e7bddf2e85e28b266"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-7192c8bd18b53a84": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-802cbeeb301317a9c371afca",
+      "consumer": "n-2da37b32d9805bbce6463a84",
+      "contract": "n-f4ed0eaf111828e14a5b9b66"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-802cbeeb301317a9c371afca"
+      ],
+      "consumer": [
+        "n-2da37b32d9805bbce6463a84"
+      ],
+      "contract": [
+        "n-f4ed0eaf111828e14a5b9b66",
+        "n-3587bc5ed45b1cae11f9a532"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-85e886c08830a599": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e136ea01bf5ea3f5019b29f3",
+      "consumer": "n-430cda51d88452b2be3ce8f1",
+      "contract": "n-7fc5866e164ec8f06bbbf9af"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e136ea01bf5ea3f5019b29f3"
+      ],
+      "consumer": [
+        "n-430cda51d88452b2be3ce8f1"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f0b1349167ffd192": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-1eb5960846dfd0c2fb5abdab",
+      "consumer": "n-8b969ad9299be6e4f6240e84",
+      "contract": "n-afb0b8b985bc5d0d1ea79b8e"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-1eb5960846dfd0c2fb5abdab"
+      ],
+      "consumer": [
+        "n-8b969ad9299be6e4f6240e84"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-aa268fa43c06ac96": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-4bc9572e2b2d90ff7ab1492d",
+      "consumer": "n-049ed5872104551f97580e9c",
+      "contract": "n-dc69d34bf772868240a70a12"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-4bc9572e2b2d90ff7ab1492d"
+      ],
+      "consumer": [
+        "n-049ed5872104551f97580e9c"
+      ],
+      "contract": [
+        "n-dc69d34bf772868240a70a12"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": null,
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-3db58ed72f60b0f7": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-a19f9053d835b10dfdddcf84",
+      "consumer": "n-6831f8cbcc305d8eaa287881",
+      "contract": "n-763685629fd3e5bf7e398811"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a19f9053d835b10dfdddcf84"
+      ],
+      "consumer": [
+        "n-6831f8cbcc305d8eaa287881"
+      ],
+      "contract": [
+        "n-763685629fd3e5bf7e398811"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-1ec3d4b47e0f35f4": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-b96cee2e3fd972b51bda7d89",
+      "consumer": "n-d38b8af44f5656b5e065a874",
+      "contract": "n-c1730dd58eafdc34d3cf841f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-970a834218e079d7a9f4dc13",
+        "n-b96cee2e3fd972b51bda7d89",
+        "n-cca69541b717d02d9d1a49a9",
+        "n-0e9f0239c2d75eb902d273fe"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-9295000dae9853c7": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-487d0f2962c97b1d6eb678fc",
+      "consumer": "n-09ea38c9e714379fdd91436a",
+      "contract": "n-e20e5b016993408e58970666"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-55368638f9aae04054cb211a",
+        "n-487d0f2962c97b1d6eb678fc",
+        "n-63d29c18e4add4b952066eeb",
+        "n-be6517076ce89c862e498c2c"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-9a4fba8f1bb5a7d9": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-da5a29bd30d21a99db04feaa",
+      "consumer": "n-b54833a5be0959a994d5f2a7",
+      "contract": "n-394ac5755b941e3846c0dfca"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-da5a29bd30d21a99db04feaa",
+        "n-b4644c7e1f06a809f1f2ca54"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-63a64b1b8cae1153": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-c122956817d8461796438849",
+      "consumer": "n-acb33a7a5fc9f7f8f87abcfd",
+      "contract": "n-7fe0db8ce806708a488f8163"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-f9bad28d47b23590d04161d9",
+        "n-e193e53b454fcb83dd13c81f",
+        "n-79859a994a113ff3898734e4",
+        "n-c122956817d8461796438849"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-6cce1a1ddf8a37b7": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-a6bad5f83c664b0c2d8e9727",
+      "consumer": "n-4cf4067673447ef13ace7780",
+      "contract": "n-c9602c25901d07aabc79c0b2"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-f0845da2436f8088b499ec08",
+        "n-1324c0146cf406b53ac50550",
+        "n-1133609193e91de30acdd8b2",
+        "n-a6bad5f83c664b0c2d8e9727"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-21dbd349d90bd081": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-753fe4cc3a4f5e4158a53dc3",
+      "consumer": "n-02d134779559b136afd8ae42",
+      "contract": "n-d1296c1369d2b2b9af47b3c5"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-753fe4cc3a4f5e4158a53dc3"
+      ],
+      "consumer": [
+        "n-02d134779559b136afd8ae42"
+      ],
+      "contract": [
+        "n-d1296c1369d2b2b9af47b3c5"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-77e158a1c9fce543": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-7d84e16ae6a1fb69074cfaff",
+      "consumer": "n-5eac255734b3d459255b12f0",
+      "contract": "n-4f055b34287bbf2c1ffae0b4"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-7d84e16ae6a1fb69074cfaff"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-fbf022e390d26d67": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e8da952a95668a71498fc280",
+      "consumer": "n-52eb46bf0f8aaf2cb990b3bc",
+      "contract": "n-b26abe474250ec64fe4c59be"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e8da952a95668a71498fc280"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e87184528f9becb5": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-5c8be998ff4011935dd230a6",
+      "consumer": "n-9aa85464852e2e0737b1fbe4",
+      "contract": "n-46ecacb7856f76327a8e66b5"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-5c8be998ff4011935dd230a6"
+      ],
+      "consumer": [
+        "n-9aa85464852e2e0737b1fbe4",
+        "n-ae90d027e6f47ed1b2a5efe0"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-b2c789225a9adfb0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-08747452c955032139a728c5",
+      "consumer": "n-b4a465c5b21959156c339cdf",
+      "contract": "n-75d946ac6a6c18e8556344f3"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-08747452c955032139a728c5"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-222f76a155f30e0d": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-2120deea59fe566f526ea24b",
+      "consumer": "n-e90f5732bb56065f962befcb",
+      "contract": "n-505b9a65cde2562f2936ac2c"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-2120deea59fe566f526ea24b"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-1083a84f6fff3dcb": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-212b70d87c93ca18b4c9926f",
+      "consumer": "n-c773786ae52f939b618fddc7",
+      "contract": "n-0a33900f273c47161222519c"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-212b70d87c93ca18b4c9926f"
+      ],
+      "consumer": [
+        "n-c773786ae52f939b618fddc7"
+      ],
+      "contract": [
+        "n-0a33900f273c47161222519c"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-6a14a79f9b9671d4": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-a29c08570c61e5e33783426e",
+      "consumer": "n-dddf3931528bf5720f239ef7",
+      "contract": "n-e52b9ac60f42fda96c9f8524"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a29c08570c61e5e33783426e"
+      ],
+      "consumer": [
+        "n-dddf3931528bf5720f239ef7"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4439b01e23aae3d9": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-da8584c4ba9b3442e22280d2",
+      "consumer": "n-80444020cdb4ac9dd5b170f5",
+      "contract": "n-581ece22b80cefc1e3684d4e"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-da8584c4ba9b3442e22280d2"
+      ],
+      "consumer": [
+        "n-80444020cdb4ac9dd5b170f5"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e74e824226a800a8": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-62c9965e754db7b90bb70b1a",
+      "consumer": "n-62f5f987cac7c1b6b261a10a",
+      "contract": "n-5ab989bcc82d3143fa5e8741"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-62c9965e754db7b90bb70b1a"
+      ],
+      "consumer": [
+        "n-62f5f987cac7c1b6b261a10a"
+      ],
+      "contract": [
+        "n-5ab989bcc82d3143fa5e8741",
+        "n-28a8fe9eaac5e3d59e26478d"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a2d59332026fd43b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-45d962751c6c65b6bba4c801",
+      "consumer": "n-9c43cfdb14af84978070aafe",
+      "contract": "n-130b8494777837c28e4a7fd1"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-45d962751c6c65b6bba4c801"
+      ],
+      "consumer": [
+        "n-9c43cfdb14af84978070aafe"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-5cb2fd0b84136b7b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-c3c4d85a8f0d032963ef1105",
+      "consumer": "n-8e73625e96c60fe2da469da7",
+      "contract": "n-6bbe0f934b4d32e9ce4de6c6"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-c3c4d85a8f0d032963ef1105"
+      ],
+      "consumer": [
+        "n-8e73625e96c60fe2da469da7"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-7243d969777af332": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-07ad8e449335c9f61a575275",
+      "consumer": "n-90e1efcafd2fe442d5fc1c20",
+      "contract": "n-682f6898edf626d2856a1c01"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-07ad8e449335c9f61a575275"
+      ],
+      "consumer": [
+        "n-90e1efcafd2fe442d5fc1c20"
+      ],
+      "contract": [
+        "n-682f6898edf626d2856a1c01"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f64d0702263ccc9b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-746c4f0662176f2e0213dc70",
+      "consumer": "n-2c8a6d1b673ee8dce3995e69",
+      "contract": "n-ee264f856769316c3c185f13"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-746c4f0662176f2e0213dc70"
+      ],
+      "consumer": [
+        "n-2c8a6d1b673ee8dce3995e69"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f36b77db72ffbd2b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-8a05b09ca31550def97bd16d",
+      "consumer": "n-a4c2d84f98a7de4fc7d99a5e",
+      "contract": "n-2cca08fd222f17bd9a93aaff"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-8a05b09ca31550def97bd16d"
+      ],
+      "consumer": [
+        "n-a4c2d84f98a7de4fc7d99a5e"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-dad13491dabb6893": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-0121bff7008640f382186fbc",
+      "consumer": "n-2cf9cd75f6df0d615f9863fb",
+      "contract": "n-c814a31d6d0a7b2431c89629"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-0121bff7008640f382186fbc"
+      ],
+      "consumer": [
+        "n-2cf9cd75f6df0d615f9863fb"
+      ],
+      "contract": [
+        "n-c814a31d6d0a7b2431c89629",
+        "n-7ab0f728e954ba33eb68fafb"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-20bfe010a23c6c14": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-ba9ea76239ecdbfc82e0cea1",
+      "consumer": "n-4ec093c1f50abd2d4694ebaa",
+      "contract": "n-6afba92a7a4dfc8bc8414547"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-ba9ea76239ecdbfc82e0cea1"
+      ],
+      "consumer": [
+        "n-4ec093c1f50abd2d4694ebaa"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-37c58fe3de4c62cb": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-53202d21ee0c7ec90a21b476",
+      "consumer": "n-f2569f62528a6724d2ce69e2",
+      "contract": "n-d880992e253707873a9c2bbb"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-53202d21ee0c7ec90a21b476"
+      ],
+      "consumer": [
+        "n-f2569f62528a6724d2ce69e2"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4a7a3e934bc481bd": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-7723d1f206e3209e43bd8246",
+      "consumer": "n-fe6b7284b0b4506ee81ddd28",
+      "contract": "n-f4fa2861c31c836989b23040"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-7723d1f206e3209e43bd8246"
+      ],
+      "consumer": [
+        "n-fe6b7284b0b4506ee81ddd28"
+      ],
+      "contract": [
+        "n-f4fa2861c31c836989b23040"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": null,
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4d63cc05052d3cc2": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-e89b5bf4c4e6f2f37f282ba3",
+      "consumer": "n-271a2491a6aadf243144d6a5",
+      "contract": "n-105dbc676612dc0fc2b75102"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e89b5bf4c4e6f2f37f282ba3"
+      ],
+      "consumer": [
+        "n-271a2491a6aadf243144d6a5"
+      ],
+      "contract": [
+        "n-105dbc676612dc0fc2b75102"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-1f2be403b892cb7e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-b2bf530fbba444104f17e8ed",
+      "consumer": "n-a73aa6118d1ab5056a8c470f",
+      "contract": "n-29daf56316ffadcf57b324bb"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b2bf530fbba444104f17e8ed",
+        "n-47275870833c772f389d64a4",
+        "n-f7e7cce89f273b23ca116f4c",
+        "n-d95ce5cdc82c6b3e406926eb"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e2ee70e2319bc51c": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-a47f84c6f3a85319913612b2",
+      "consumer": "n-d1e0c5df53dc31c24762938b",
+      "contract": "n-40db0861c974733bbf33298d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-aef5301ee8a947aaacfd852f",
+        "n-1c0de2adfc18150a20787f66",
+        "n-a47f84c6f3a85319913612b2",
+        "n-4d192771cdc2279fd2f4397a"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-ed42f596bc44f97f": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-822813d2009ad81c599afb83",
+      "consumer": "n-cd5f3113d7df2db732257a38",
+      "contract": "n-6c568bba59eea82d703d6a26"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-822813d2009ad81c599afb83",
+        "n-3416f42b43985c33883c2a33"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2d686fa7c217c79b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-f04706f2aa2b24fec7e6b47a",
+      "consumer": "n-a46f18eaa12aab5f9785ba82",
+      "contract": "n-d1d1530e8b952e8845f706a1"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d44395d5428fa556c457c8d6",
+        "n-54b644bc234e6d18f243b68f",
+        "n-f04706f2aa2b24fec7e6b47a",
+        "n-0918a8a7601a8eecbcc202db"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2b03b2cf73449a6d": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-f5ace3943325cfa9bba803b8",
+      "consumer": "n-3ccfe8a9684a877e79544149",
+      "contract": "n-d5806e58f6532e6250705ad8"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a9d7b078b522a61364086b73",
+        "n-8e4c659caa6f86d4217478c6",
+        "n-6fe67707647623a220b1a986",
+        "n-f5ace3943325cfa9bba803b8"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-492528bde1e11792": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-39f7f34514e51a337db243d5",
+      "consumer": "n-7db727b783e226573474e983",
+      "contract": "n-5c3e303312ea4c4996c63768"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-39f7f34514e51a337db243d5"
+      ],
+      "consumer": [
+        "n-7db727b783e226573474e983"
+      ],
+      "contract": [
+        "n-5c3e303312ea4c4996c63768"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-9c009a5e57870d0e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-1da7a1169efd9ecc89d3490c",
+      "consumer": "n-b96a76422f2769b83119de48",
+      "contract": "n-2fe35c2a55a9e7111e7a5029"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-1da7a1169efd9ecc89d3490c"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4c5f7ec4d8608ec8": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-27777f391dddaf9f0d96a492",
+      "consumer": "n-203ad739aed76a0ad4c08d37",
+      "contract": "n-33d37dafeba745680eb4fb71"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-27777f391dddaf9f0d96a492"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f0a79b20f4229e9b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-80d0c334e5025cad6cfc9a23",
+      "consumer": "n-00a3be335756d8cdf8d51841",
+      "contract": "n-085f541dbf3baca87622d897"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-80d0c334e5025cad6cfc9a23"
+      ],
+      "consumer": [
+        "n-00a3be335756d8cdf8d51841",
+        "n-c6a4b82c037a3de5210ada86"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-18833200cbdac06e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-4284385392a479604c986edc",
+      "consumer": "n-27c807081e7230bc8e600a8d",
+      "contract": "n-246cfdc8debeec3ab184fe46"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-4284385392a479604c986edc"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a7072f3bc38a5b42": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-63c4e38476e82ecbf68f3591",
+      "consumer": "n-1b44fda592c6da38d292ee80",
+      "contract": "n-31b2e1ea7479624d0d155959"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-63c4e38476e82ecbf68f3591"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-08e265de0a13e226": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-6ba620e257a592e8d4e1a174",
+      "consumer": "n-d87867050403cba887626caf",
+      "contract": "n-c33d1510f30b6752f1663aee"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-6ba620e257a592e8d4e1a174"
+      ],
+      "consumer": [
+        "n-d87867050403cba887626caf"
+      ],
+      "contract": [
+        "n-c33d1510f30b6752f1663aee"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-503d6d06658c4a6f": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-92eece8eaa12e5839737075d",
+      "consumer": "n-b837751c6572bd906851dee4",
+      "contract": "n-29e6ade40fb4a973bc0f0814"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-92eece8eaa12e5839737075d"
+      ],
+      "consumer": [
+        "n-b837751c6572bd906851dee4"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2735bfa5296a62e7": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-aefab8c096fa182dabe14638",
+      "consumer": "n-05f8940260596fd95803fc22",
+      "contract": "n-61f9e8109a80b836d724634a"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-aefab8c096fa182dabe14638"
+      ],
+      "consumer": [
+        "n-05f8940260596fd95803fc22"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-b63ab7ddb7037333": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-ec1a3762d899227ff841f43c",
+      "consumer": "n-c00c73e28c2c55b622d57c7a",
+      "contract": "n-d0d39eecdde95c4b859b0a9d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-ec1a3762d899227ff841f43c"
+      ],
+      "consumer": [
+        "n-c00c73e28c2c55b622d57c7a"
+      ],
+      "contract": [
+        "n-d0d39eecdde95c4b859b0a9d",
+        "n-c3b76dee1ec00b485e9014b3"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-0acc1dc21fa7743a": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d7850047a1b3f52a0035373d",
+      "consumer": "n-8e2c01b36b60f2d4f03c0522",
+      "contract": "n-f310741d9e566c1a710cacfb"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d7850047a1b3f52a0035373d"
+      ],
+      "consumer": [
+        "n-8e2c01b36b60f2d4f03c0522"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-70449be1cdbacf63": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-4f29ddda7f208d9266dc44d3",
+      "consumer": "n-8e0b0462ae9b57a5f99f70b1",
+      "contract": "n-ce8c6291f905a3f201ca5fe0"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-4f29ddda7f208d9266dc44d3"
+      ],
+      "consumer": [
+        "n-8e0b0462ae9b57a5f99f70b1"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-6a43815cfe5eee07": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-1c7518c31b664eb8eecd78cf",
+      "consumer": "n-31e94d8fe3d617f2abd46ccc",
+      "contract": "n-db1d19f9126a39011c21155f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-1c7518c31b664eb8eecd78cf"
+      ],
+      "consumer": [
+        "n-31e94d8fe3d617f2abd46ccc"
+      ],
+      "contract": [
+        "n-db1d19f9126a39011c21155f"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-278ed8741da43932": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-9c98d2000b955ddb4016a3d3",
+      "consumer": "n-7a3e53a1046fa951482460d1",
+      "contract": "n-f784631048f3be736f667705"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-9c98d2000b955ddb4016a3d3"
+      ],
+      "consumer": [
+        "n-7a3e53a1046fa951482460d1"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-29e941e34ca49946": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-02870213d0710735b6b55ee2",
+      "consumer": "n-692fecf91a2b49b7592f8b05",
+      "contract": "n-2af5cf398b16017a5b1f55ad"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-02870213d0710735b6b55ee2"
+      ],
+      "consumer": [
+        "n-692fecf91a2b49b7592f8b05"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-492ab63cb2eb5c35": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-7f91d74928c7e77734084276",
+      "consumer": "n-ad302b5a78f085add21a005e",
+      "contract": "n-4344023adab3fe01b147e70b"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-7f91d74928c7e77734084276"
+      ],
+      "consumer": [
+        "n-ad302b5a78f085add21a005e"
+      ],
+      "contract": [
+        "n-4344023adab3fe01b147e70b",
+        "n-1f8b2bacda34edc8420a6eb7"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-76d89c2fd181fb4a": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-aa68a1ea428616f08cc7fedc",
+      "consumer": "n-4de66e34ef1e60d7f8d60a94",
+      "contract": "n-cc5f23ee9927ab31603c3de4"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-aa68a1ea428616f08cc7fedc"
+      ],
+      "consumer": [
+        "n-4de66e34ef1e60d7f8d60a94"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-93fdadbad792251f": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e47d29b36d252e77b52866ff",
+      "consumer": "n-71cfd72d85fc35273a573794",
+      "contract": "n-962d5eeb5286f933990530b9"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e47d29b36d252e77b52866ff"
+      ],
+      "consumer": [
+        "n-71cfd72d85fc35273a573794"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-27e2483377e0b8c2": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-ed1eda63446c04dc6cdf02a6",
+      "consumer": "n-4321ce967de0837031078671",
+      "contract": "n-422fb593294e891fa427055b"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-ed1eda63446c04dc6cdf02a6"
+      ],
+      "consumer": [
+        "n-4321ce967de0837031078671"
+      ],
+      "contract": [
+        "n-422fb593294e891fa427055b"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": null,
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-89666feac3444de2": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-94eed3cf7cbf3ee34c2e3a9b",
+      "consumer": "n-eba6c3f914c1741304112242",
+      "contract": "n-e6085be0ded2166135b7466f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-94eed3cf7cbf3ee34c2e3a9b"
+      ],
+      "consumer": [
+        "n-eba6c3f914c1741304112242"
+      ],
+      "contract": [
+        "n-e6085be0ded2166135b7466f"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-14086049ef36fcc3": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-0a3c2d2d022da99cddc5b759",
+      "consumer": "n-9af130f465f4a010b5f233b6",
+      "contract": "n-5699522008e97625e9d30bc0"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-0a3c2d2d022da99cddc5b759",
+        "n-5a4a99a47ca5e679a5e46c69"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-aee437f926a3f26f": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-40efb8a10205eb2a6fc1621c",
+      "consumer": "n-8cfca2061483bc0863883a7f",
+      "contract": "n-cf5562dfd81eb4db967db381"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-7e62b22bcf2c007a2455ed40",
+        "n-40efb8a10205eb2a6fc1621c"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-d5e89510f41ed7d2": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-20aec74837c2951a8f2e56e0",
+      "consumer": "n-ccd591d593ddda42c47fdd7a",
+      "contract": "n-6e24bd61f6339853c6645020"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-20aec74837c2951a8f2e56e0",
+        "n-663c2730a1035cacb6abd003"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e8326020139ca708": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-b743f2f96133e5c22ce45cc1",
+      "consumer": "n-654b4f92adf6a77c48705466",
+      "contract": "n-f8278efdda6e325664df9af7"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b743f2f96133e5c22ce45cc1",
+        "n-851721a6c2b380c244f12cac"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4d8ed92c9f917bca": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-0bfd8158a3f75be5991ab4c9",
+      "consumer": "n-ac0bc181414949378443c273",
+      "contract": "n-d34c7fdb11e8e50c41ac7a74"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-9a7ef3e5620e0a55ae928eae",
+        "n-0bfd8158a3f75be5991ab4c9"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-00c97854bd39934a": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-791d2cd779fcdcd3a08234e6",
+      "consumer": "n-e34f0e5e374ecd2beb9d899d",
+      "contract": "n-f411675727db053314a36fb5"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-791d2cd779fcdcd3a08234e6"
+      ],
+      "consumer": [
+        "n-e34f0e5e374ecd2beb9d899d"
+      ],
+      "contract": [
+        "n-f411675727db053314a36fb5"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4e9ea4ecf237c0ad": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-9880c3021da703eab310c66b",
+      "consumer": "n-d1a6ebf7ebb5b7b016bb0d81",
+      "contract": "n-1a3b06aae99e4e6b8e8460de"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-9880c3021da703eab310c66b"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-8ab777e743bf1021": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-84cad5beddd0c7b917ebbb0f",
+      "consumer": "n-c47be76e3854342057955a9c",
+      "contract": "n-15c279652651288af528098f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-84cad5beddd0c7b917ebbb0f"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-bea301281c1cf889": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-577dff0c1c2cecceca278d23",
+      "consumer": "n-6f9455fdae9fdfde4ce6a526",
+      "contract": "n-9d55390551f33bf860f8f3f5"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-577dff0c1c2cecceca278d23"
+      ],
+      "consumer": [
+        "n-6f9455fdae9fdfde4ce6a526",
+        "n-ef3d848d094236d3c85db0c6"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e2d8ff8d87621f45": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-2692e7138b351fdc2d0e3315",
+      "consumer": "n-7223de7913ccb2f3f670680c",
+      "contract": "n-91a68544c93fced7442a59ed"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-2692e7138b351fdc2d0e3315"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a8b8ee0b46b9e25b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e9320cb9b71a2c0c6d42c64c",
+      "consumer": "n-055fc14f7b07fbaf8e54758c",
+      "contract": "n-4041b32e4db810ed422a2309"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e9320cb9b71a2c0c6d42c64c"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-cfaa263cc88d28e9": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-16d5a607d32a9a8e8a6d289d",
+      "consumer": "n-5d6e1088beb713e04d1d0d79",
+      "contract": "n-a8eca242c2eba5afb7c0a464"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-16d5a607d32a9a8e8a6d289d"
+      ],
+      "consumer": [
+        "n-5d6e1088beb713e04d1d0d79"
+      ],
+      "contract": [
+        "n-a8eca242c2eba5afb7c0a464"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f5cae8515e8be453": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-a80b948c11312cb448a6ce20",
+      "consumer": "n-b9b149d5adb08f3859f51f19",
+      "contract": "n-53d1834e175f634bbe2acc70"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a80b948c11312cb448a6ce20"
+      ],
+      "consumer": [
+        "n-b9b149d5adb08f3859f51f19"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-088ba6867d398a5b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-98e0e2a6ef1591ba291f4bd3",
+      "consumer": "n-fd8be950a5d42e25523d62d3",
+      "contract": "n-6cf9df62d6dfc17ce1e09eb8"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-98e0e2a6ef1591ba291f4bd3"
+      ],
+      "consumer": [
+        "n-fd8be950a5d42e25523d62d3"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-3bd5cb5922592a75": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-818c788d76417badbf3ea6a6",
+      "consumer": "n-42a5ff58a41f2a428e93804a",
+      "contract": "n-fed60050d64dec3e1db05d28"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-818c788d76417badbf3ea6a6"
+      ],
+      "consumer": [
+        "n-42a5ff58a41f2a428e93804a"
+      ],
+      "contract": [
+        "n-fed60050d64dec3e1db05d28",
+        "n-413dee3f72305e292cbc746d"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4db2827f3b2d84b9": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-9e19a728725c9f61853d6a98",
+      "consumer": "n-df498a76d4c3b217ae3ed613",
+      "contract": "n-05de4b7a82b7f26cd9673ce9"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-9e19a728725c9f61853d6a98"
+      ],
+      "consumer": [
+        "n-df498a76d4c3b217ae3ed613"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-03973c5fa7fb9eca": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-f66d33ddafef3b06b0444412",
+      "consumer": "n-bb6056025538b5c1636e52a2",
+      "contract": "n-cd0d07c09ed6a97599200926"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-f66d33ddafef3b06b0444412"
+      ],
+      "consumer": [
+        "n-bb6056025538b5c1636e52a2"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e7e31b7af09eccfc": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-6c1b68a9cd38e88ae950251f",
+      "consumer": "n-e8d30e06db5d6372b847b065",
+      "contract": "n-bb4ac952c935c3a56e2ae1bf"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-6c1b68a9cd38e88ae950251f"
+      ],
+      "consumer": [
+        "n-e8d30e06db5d6372b847b065"
+      ],
+      "contract": [
+        "n-bb4ac952c935c3a56e2ae1bf"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-28765a2137dd33b5": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-bc1686a692abb97c4f5c5c8d",
+      "consumer": "n-e531decfea1470aa02e875f5",
+      "contract": "n-fba47a4ec57e2958607dd5ca"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-bc1686a692abb97c4f5c5c8d"
+      ],
+      "consumer": [
+        "n-e531decfea1470aa02e875f5"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-af0a5603f8a04022": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-7eb287bed308b8e1cdcd2650",
+      "consumer": "n-c6f0b5c520c47eec1709550b",
+      "contract": "n-1e31ec2435231040b9b3b7cc"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-7eb287bed308b8e1cdcd2650"
+      ],
+      "consumer": [
+        "n-c6f0b5c520c47eec1709550b"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-1fbea4281a3c907b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-cebbe087093e4816a99de445",
+      "consumer": "n-c4101bdedef84a7dac1f4a2b",
+      "contract": "n-9f81c83cc3524d4516473efd"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-cebbe087093e4816a99de445"
+      ],
+      "consumer": [
+        "n-c4101bdedef84a7dac1f4a2b"
+      ],
+      "contract": [
+        "n-9f81c83cc3524d4516473efd",
+        "n-a48f4d2725b48ff7edc4a2cf"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-101c6df8f19d6f3b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-2493ad52ad85ff9fec295702",
+      "consumer": "n-468bfc22406ddced968dd59a",
+      "contract": "n-806be6e1e71920c0d3855baf"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-2493ad52ad85ff9fec295702"
+      ],
+      "consumer": [
+        "n-468bfc22406ddced968dd59a"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e279cdc608fe3c68": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-024dfa90bbb96dc6b93415f4",
+      "consumer": "n-9b4210c97dbc0938a23f569c",
+      "contract": "n-450b9b8382a298533a83ba77"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-024dfa90bbb96dc6b93415f4"
+      ],
+      "consumer": [
+        "n-9b4210c97dbc0938a23f569c"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e61a8160938e693e": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-b6dbac7cff84d35fac0f0994",
+      "consumer": "n-4b7f76f8f9694ebd1c3079bb",
+      "contract": "n-5b0d68f7a65c405ffce106ce"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b6dbac7cff84d35fac0f0994"
+      ],
+      "consumer": [
+        "n-4b7f76f8f9694ebd1c3079bb"
+      ],
+      "contract": [
+        "n-5b0d68f7a65c405ffce106ce"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": null,
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-961b2f8fcfdd5966": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-2b04637c19408df48d328281",
+      "consumer": "n-eba1895bc137607d00a61583",
+      "contract": "n-895402374056c1c1e1829d89"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-2b04637c19408df48d328281"
+      ],
+      "consumer": [
+        "n-eba1895bc137607d00a61583"
+      ],
+      "contract": [
+        "n-895402374056c1c1e1829d89"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f48bc3f5eeecaa33": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-4c5f3999f12f22d61eaa82e8",
+      "consumer": "n-c88f2d40c09d918f055a8030",
+      "contract": "n-0d16a1b6d4201aac76ee373e"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-26a2264b6a23d107c11a67ba",
+        "n-4c5f3999f12f22d61eaa82e8"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2a6a11475c512891": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-0b7b18ff874da5b49471c86d",
+      "consumer": "n-b3c18faf1fb6891686f6e7bc",
+      "contract": "n-eb06f42761d826fe79968e92"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d8ef9a1f9f4ebaf0b195d6c6",
+        "n-0b7b18ff874da5b49471c86d"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-225890f0fdc7c358": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d5ec5964fd7d8fdea58dc616",
+      "consumer": "n-59cbac46b33bfa2ad6609049",
+      "contract": "n-37e3fa41433136221452f07e"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d5ec5964fd7d8fdea58dc616",
+        "n-5d85f6963b1d6d904585a9d5"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-d2b2d6cf455e4918": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d66db7b15472508195176ad5",
+      "consumer": "n-bfd5c5f8f9b833602d7530df",
+      "contract": "n-90cf7b7840291cf33038f8e0"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-cdbbfc2c66d992cf796e80c7",
+        "n-d66db7b15472508195176ad5"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-9a43d08a184a8b3e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-a2187153119dd4d7d9db1b65",
+      "consumer": "n-00dfb167168fc9469c6067fe",
+      "contract": "n-cf10ae56cf699f58e0e3ca60"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a2187153119dd4d7d9db1b65",
+        "n-7265d5fd9aeda1f67571a274"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-242a248e67c77b00": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-656b733b51601e7603b5e43a",
+      "consumer": "n-fb204d464c5c0075150d6955",
+      "contract": "n-e2120a4dc51946a857292b56"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-656b733b51601e7603b5e43a"
+      ],
+      "consumer": [
+        "n-fb204d464c5c0075150d6955"
+      ],
+      "contract": [
+        "n-e2120a4dc51946a857292b56"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-deaf373dc7bc759e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-97b8b3b65554d4b528cd855f",
+      "consumer": "n-e696465b770998acc7f5bd8e",
+      "contract": "n-5770e6afbbf6de1de0fb8236"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-97b8b3b65554d4b528cd855f"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-9e024b442fb2650a": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-b5ad574531a9d5879a0c31ba",
+      "consumer": "n-c749d70cf6bab31024a6394e",
+      "contract": "n-72c4ce924f331665badc9c41"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b5ad574531a9d5879a0c31ba"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-414e7cface24174d": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-140f17db2d078dc01f37d275",
+      "consumer": "n-7fa962bac22f1f76b0a1ef5b",
+      "contract": "n-a8f91baec4109c2ab2023147"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-140f17db2d078dc01f37d275"
+      ],
+      "consumer": [
+        "n-7fa962bac22f1f76b0a1ef5b",
+        "n-b9d1fce0f4ca35e994b13def"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-3864a9110bfb1562": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-551053216a0f4d8d00f5d41a",
+      "consumer": "n-247b1169a756437c344578d0",
+      "contract": "n-7ef2f270b37abcafb92aca65"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-551053216a0f4d8d00f5d41a"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-97c9cff8a4d21754": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-12b0d6d109af64e0af14bdef",
+      "consumer": "n-a23830bfdd46b2dd0a4c0503",
+      "contract": "n-7a5027a4f696a1f3664c01c7"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-12b0d6d109af64e0af14bdef"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-5438b8a36e79fc7e": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-55fa7e4a6fc1a305ef77ef22",
+      "consumer": "n-255ef12df71fb91b5b53c523",
+      "contract": "n-8970adbc530ae24b9a2521f5"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-55fa7e4a6fc1a305ef77ef22"
+      ],
+      "consumer": [
+        "n-255ef12df71fb91b5b53c523"
+      ],
+      "contract": [
+        "n-8970adbc530ae24b9a2521f5"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-047b97dd29092387": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-b3d0e94aec0ae71ef8ca771f",
+      "consumer": "n-1c70f53151045c15a1dedcdc",
+      "contract": "n-5b328107c78108df19cf0edf"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b3d0e94aec0ae71ef8ca771f"
+      ],
+      "consumer": [
+        "n-1c70f53151045c15a1dedcdc"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-3f74a275a7f842d0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-c0c5122dee01b98ca67408fc",
+      "consumer": "n-d06b09fbc29a83c8df6e27b3",
+      "contract": "n-0f54b023b080071c16d5e39f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-c0c5122dee01b98ca67408fc"
+      ],
+      "consumer": [
+        "n-d06b09fbc29a83c8df6e27b3"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2100ad933546d66f": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-39d36be847d967ab916fae20",
+      "consumer": "n-632ae32f05901e06e20a294e",
+      "contract": "n-88954455a2c8f09b41519aae"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-39d36be847d967ab916fae20"
+      ],
+      "consumer": [
+        "n-632ae32f05901e06e20a294e"
+      ],
+      "contract": [
+        "n-88954455a2c8f09b41519aae",
+        "n-c14c2b90fd01a5f7f22e06b3"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-11e67b09ed4034f5": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-9f64e5c45f4c9d59f070c0d8",
+      "consumer": "n-c394a4fd5ae49488a11035a7",
+      "contract": "n-45f979ff3b605288183dbe99"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-9f64e5c45f4c9d59f070c0d8"
+      ],
+      "consumer": [
+        "n-c394a4fd5ae49488a11035a7"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-3ff222d19c8cc8c7": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-86b473facf41b4c12e6adce5",
+      "consumer": "n-f317334630289ba81c946590",
+      "contract": "n-648317736af683e2e41a1c50"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-86b473facf41b4c12e6adce5"
+      ],
+      "consumer": [
+        "n-f317334630289ba81c946590"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-9825d939b689629d": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-17c50115a3be5b4b27ea7b75",
+      "consumer": "n-c0de9583c80126636ce1f557",
+      "contract": "n-1300054ce9306e488b43ab7c"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-17c50115a3be5b4b27ea7b75"
+      ],
+      "consumer": [
+        "n-c0de9583c80126636ce1f557"
+      ],
+      "contract": [
+        "n-1300054ce9306e488b43ab7c"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2a67327c9a3eaf4c": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-058642f4f73da43aecb29d78",
+      "consumer": "n-cd683ca51ba7cf3601b0afbf",
+      "contract": "n-0df3da550d0de241d483d4cc"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-058642f4f73da43aecb29d78"
+      ],
+      "consumer": [
+        "n-cd683ca51ba7cf3601b0afbf"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-5460274a5e4189bd": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d41501c5bce6695f0d32df0c",
+      "consumer": "n-a33ae85d859445ae9a167713",
+      "contract": "n-c83e916722c60731ab1fce8e"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d41501c5bce6695f0d32df0c"
+      ],
+      "consumer": [
+        "n-a33ae85d859445ae9a167713"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-9bae57c9babc1889": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-b1e50cf86c53a1770596e8c5",
+      "consumer": "n-d758871e28cbe2da77f30c7e",
+      "contract": "n-84bf0ce76c673ed610366029"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b1e50cf86c53a1770596e8c5"
+      ],
+      "consumer": [
+        "n-d758871e28cbe2da77f30c7e"
+      ],
+      "contract": [
+        "n-84bf0ce76c673ed610366029",
+        "n-a6192d182aabe3aa7df8d0f5"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-acf1d1c38e45e1a4": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-0332e0265fa2b59584627eb7",
+      "consumer": "n-a74e149b232d798301302a5c",
+      "contract": "n-61037c930459034cd7ca9427"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-0332e0265fa2b59584627eb7"
+      ],
+      "consumer": [
+        "n-a74e149b232d798301302a5c"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-7c6728328f070714": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-44237d635b531f1c1ea317cd",
+      "consumer": "n-7f1556f8c1fe94b2c702e9a9",
+      "contract": "n-ab64357b7fce938ee0f01b2e"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-44237d635b531f1c1ea317cd"
+      ],
+      "consumer": [
+        "n-7f1556f8c1fe94b2c702e9a9"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-99771a0fea92b8ff": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-8a383b173cd40d5348fe3e1e",
+      "consumer": "n-d8dff007737f85fafad78d7f",
+      "contract": "n-ef93c050fa85a8b48e814cc9"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-8a383b173cd40d5348fe3e1e"
+      ],
+      "consumer": [
+        "n-d8dff007737f85fafad78d7f"
+      ],
+      "contract": [
+        "n-ef93c050fa85a8b48e814cc9"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": null,
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-d820ddc67351cdcf": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-86de7a5f42e4b1594f600a4a",
+      "consumer": "n-0341392419c766a25b42cfe0",
+      "contract": "n-0ca26f6ac505c999cd6a7d2c"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-86de7a5f42e4b1594f600a4a"
+      ],
+      "consumer": [
+        "n-0341392419c766a25b42cfe0"
+      ],
+      "contract": [
+        "n-0ca26f6ac505c999cd6a7d2c"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4570eb9064923bcf": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-1135c969111b49f027153d77",
+      "consumer": "n-c30696ab459a438d21fa886d",
+      "contract": "n-f906789625a8c073ffeea2aa"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a107fee0e37e5966fe74272c",
+        "n-1135c969111b49f027153d77",
+        "n-607d3601f2f99939bec03250",
+        "n-71319c070cdab39c08e6f3ae"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-dbc9e1704a3950ef": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d2462206efb29911b3389511",
+      "consumer": "n-b8d78723fc96a88023d62b6d",
+      "contract": "n-7fda6c7222bab1dee15ec583"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d2462206efb29911b3389511",
+        "n-3e2b1f533cab5874a5028dff",
+        "n-936a6fe1afdddaf7ef217e9b",
+        "n-817a95f339039671333ee243"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-98b15b519c72875e": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-a41f6ac82b59699c323509a9",
+      "consumer": "n-7d1b56caf3f66f1f918c5449",
+      "contract": "n-a2f0f59d67372b5d3c854ca3"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a41f6ac82b59699c323509a9",
+        "n-b3ca1bc85ace99b39f970a43"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-01de4ff0f4da73c6": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-c72360f7cda60d414db5d901",
+      "consumer": "n-0eba61363f8309f1b2719aa9",
+      "contract": "n-5b81776300b58d0b847c56f6"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-9589a0a63277501067ae6169",
+        "n-c72360f7cda60d414db5d901",
+        "n-853a5178b02bafe51496c255",
+        "n-ef960a4d0227eeadcd5c8b01"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f4fb813cb2344b64": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-72e83f3d791a29351cbb4a1c",
+      "consumer": "n-a9348f0d6cf92ce9043b7e6b",
+      "contract": "n-c7b3a5b8933eed6900ef3cf7"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-72e83f3d791a29351cbb4a1c",
+        "n-51b0ce8b3129ecd961cd4ea5",
+        "n-f7176987ad49a9d62a5b3d37",
+        "n-a337fd0aff1cdddd196fef94"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-29e455e724222e39": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-db527859a2caf2347164bce2",
+      "consumer": "n-1f75b6a587e922b4756252e6",
+      "contract": "n-5907983f18c1247a74ac456d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-db527859a2caf2347164bce2"
+      ],
+      "consumer": [
+        "n-1f75b6a587e922b4756252e6"
+      ],
+      "contract": [
+        "n-5907983f18c1247a74ac456d"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-9996d3033f00d2e1": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e68eda4984bb2341931cbacd",
+      "consumer": "n-835f55b6038cb8dcb86fca6e",
+      "contract": "n-32cac82f1de0f280e89f79ef"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e68eda4984bb2341931cbacd"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-879c811e50e7b64b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-0ec4cd24c659433fdf58da39",
+      "consumer": "n-30cee2e88d2b7d547283ed03",
+      "contract": "n-a9c9e57f2b8943708f0ce342"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-0ec4cd24c659433fdf58da39"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f50aaed80a899c78": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-c696cde1d1125941ca462948",
+      "consumer": "n-336b37906a3bb33996aaa517",
+      "contract": "n-c95d29114187aaf5f88f3cab"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-c696cde1d1125941ca462948"
+      ],
+      "consumer": [
+        "n-336b37906a3bb33996aaa517",
+        "n-d6b30507ce9136d7e9e08066"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-d7201a4a0c542751": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d1d33152fae05c06ebc9c281",
+      "consumer": "n-9c6c08370156e3cb8fd89d50",
+      "contract": "n-d2a61a8bbdae1e78e9fff141"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-d1d33152fae05c06ebc9c281"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-c408fad1d6ca953a": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-4ebf44c3b5df34f0ec7a1fa7",
+      "consumer": "n-1af11b99be54ab037e2d9fe3",
+      "contract": "n-237cf81b82fc1b922b0ce84f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-4ebf44c3b5df34f0ec7a1fa7"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-af72d1716e6badb7": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-42ca0a43511993a6f03d8a20",
+      "consumer": "n-3c5606d3257bf85e48014b2d",
+      "contract": "n-e6198f7b6d968a1643a36dd3"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-42ca0a43511993a6f03d8a20"
+      ],
+      "consumer": [
+        "n-3c5606d3257bf85e48014b2d"
+      ],
+      "contract": [
+        "n-e6198f7b6d968a1643a36dd3"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-24583fd06f6f49c1": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-2e65f92871f8ba8e4e69af2e",
+      "consumer": "n-6140ef057d814f47d1f83884",
+      "contract": "n-96650a4f577c1503a3743ad6"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-2e65f92871f8ba8e4e69af2e"
+      ],
+      "consumer": [
+        "n-6140ef057d814f47d1f83884"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a41418ea87825959": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-8ca5aee573afb08ac4b570b1",
+      "consumer": "n-9269e55eed2691b2b7e5668d",
+      "contract": "n-856539e584d6b604ed376616"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-8ca5aee573afb08ac4b570b1"
+      ],
+      "consumer": [
+        "n-9269e55eed2691b2b7e5668d"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-2912fe6b3264bfac": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-151f695669295a1908b6d8a8",
+      "consumer": "n-0ecd22e6a0b2ff010a208f77",
+      "contract": "n-8075c4eb415b04d0452bab74"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-151f695669295a1908b6d8a8"
+      ],
+      "consumer": [
+        "n-0ecd22e6a0b2ff010a208f77"
+      ],
+      "contract": [
+        "n-8075c4eb415b04d0452bab74",
+        "n-7fff5d9793c35d04b09f888c"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e80503b98de8f004": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-6420fb93925b18c4c3c59956",
+      "consumer": "n-ffc733e158d46af4f98c02aa",
+      "contract": "n-0bac2b7722e38b9d424d0d22"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-6420fb93925b18c4c3c59956"
+      ],
+      "consumer": [
+        "n-ffc733e158d46af4f98c02aa"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-df204f710905f1cd": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-febed6d5910b65228993ca3b",
+      "consumer": "n-cae59c5bbbefc163a3604583",
+      "contract": "n-a6706a10ddad470d04d2fafa"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-febed6d5910b65228993ca3b"
+      ],
+      "consumer": [
+        "n-cae59c5bbbefc163a3604583"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-47cd291605525ea6": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-55e67d751cef99059e04c279",
+      "consumer": "n-1a0a7834f25aebb917b786a5",
+      "contract": "n-f517d179f8b85f1bd8e5fe69"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-55e67d751cef99059e04c279"
+      ],
+      "consumer": [
+        "n-1a0a7834f25aebb917b786a5"
+      ],
+      "contract": [
+        "n-f517d179f8b85f1bd8e5fe69"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-522d022371e69b6f": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-50da0aa3d13cbfaf02c2a962",
+      "consumer": "n-685510ac36c066b6eb7e4793",
+      "contract": "n-c12362df2e7cc633d8b32df3"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-50da0aa3d13cbfaf02c2a962"
+      ],
+      "consumer": [
+        "n-685510ac36c066b6eb7e4793"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-b9b486a16f3f1d8b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-559000d1b3916e838a1af410",
+      "consumer": "n-09c67b3050cd659343eac9d0",
+      "contract": "n-ddfd96327cab8a63037e0936"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-559000d1b3916e838a1af410"
+      ],
+      "consumer": [
+        "n-09c67b3050cd659343eac9d0"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e216bf7b02df28e7": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-024c57fa7f58722e4a440fbc",
+      "consumer": "n-53af549830a15d7f8f72aeb9",
+      "contract": "n-e49b8251712b1811f90fcd5d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-024c57fa7f58722e4a440fbc"
+      ],
+      "consumer": [
+        "n-53af549830a15d7f8f72aeb9"
+      ],
+      "contract": [
+        "n-e49b8251712b1811f90fcd5d",
+        "n-22ef72809b781899f52bbb80"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-b8ac6346f36a7cd5": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-34684a020f784b6dfdb2e264",
+      "consumer": "n-3ceef2b7c07c8f8937a31d38",
+      "contract": "n-fcf4e6a8a53a08a2a0adc237"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-34684a020f784b6dfdb2e264"
+      ],
+      "consumer": [
+        "n-3ceef2b7c07c8f8937a31d38"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-179e1077df78a43c": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-f175c6c274c966eeb0b4caaa",
+      "consumer": "n-49f9f3306319aacaaba7c64b",
+      "contract": "n-905cd234a7baa10d7379bb4f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-f175c6c274c966eeb0b4caaa"
+      ],
+      "consumer": [
+        "n-49f9f3306319aacaaba7c64b"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-6e49acf1b9a101e8": {
+    "status": "FIELDS_COMPATIBLE",
+    "actual": {
+      "session": "n-7c455754296095648ff7e18f",
+      "consumer": "n-9f6ddcb1238bd5c694d93825",
+      "contract": "n-895409e1177d29c2e8fa4a65"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-7c455754296095648ff7e18f"
+      ],
+      "consumer": [
+        "n-9f6ddcb1238bd5c694d93825"
+      ],
+      "contract": [
+        "n-895409e1177d29c2e8fa4a65"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": null,
+    "expected_fields": [
+      "sequence",
+      "white"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-06d14255e623b36d": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-7cba1db170c420c7cccf31af",
+      "consumer": "n-b5684a30a62dea867cf24a3f",
+      "contract": "n-2257439c03c37971f07bfc48"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-7cba1db170c420c7cccf31af"
+      ],
+      "consumer": [
+        "n-b5684a30a62dea867cf24a3f"
+      ],
+      "contract": [
+        "n-2257439c03c37971f07bfc48"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-c83f7da051c8ecde": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-d19c5fc407a88196e8b66b31",
+      "consumer": "n-70ee288bf737ea73b3a8e194",
+      "contract": "n-a8613e6a513295eaff7ab13a"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-3ae387659f85df64fa3d9914",
+        "n-d19c5fc407a88196e8b66b31",
+        "n-1796b253b85228da4005873e",
+        "n-f421fc2249dd4fbc991e1c68"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-ebf5424c4543bc37": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-9b7c8d8adce2865d8d57cc56",
+      "consumer": "n-a31f17088af6c3ea2584184d",
+      "contract": "n-b4c54471b6ffbd999ff460c5"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-dd609177cd7ec13614c8b010",
+        "n-4ed7d0709c99a85899003593",
+        "n-094d5750b8838e20a57e291f",
+        "n-9b7c8d8adce2865d8d57cc56"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e09245222debe656": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-0fc433c1d371fcdaf7cc8c71",
+      "consumer": "n-ea075c361509aa59537751c5",
+      "contract": "n-72f40afa0c34728b9441d1d0"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-0fc433c1d371fcdaf7cc8c71",
+        "n-0638c12b08c2f62abc150f4a"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-b3093c88014964b4": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-a5a28fd9684288e3f4f7f930",
+      "consumer": "n-b635fc13b933431663472ffa",
+      "contract": "n-294b99f2a3cd862b2278593f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-a4d30d94b41bc7c6a5521978",
+        "n-a5a28fd9684288e3f4f7f930",
+        "n-acd592e7dd5809b19c7c59b2",
+        "n-750b7a05161fe81e1d05ba80"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-57c3a95ef7504831": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-c0a55689e19800f57b563130",
+      "consumer": "n-56a427a19ac83c8ba817f909",
+      "contract": "n-18180b8e68057160a3d29b1c"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-c0a55689e19800f57b563130",
+        "n-e2a6c9ddb60641a25b6a823f",
+        "n-59801d72d3399094b4bec3e1",
+        "n-d7260d139ff85a8899668d82"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_client",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-02144ba128d9a5f1": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-580e9d72cbe554a00b9f7fd8",
+      "consumer": "n-d538ae14e5e5a24dba734186",
+      "contract": "n-5eedf3daf0e2aea185c4daa1"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-580e9d72cbe554a00b9f7fd8"
+      ],
+      "consumer": [
+        "n-d538ae14e5e5a24dba734186"
+      ],
+      "contract": [
+        "n-5eedf3daf0e2aea185c4daa1"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-b64e85591b576bbe": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-fd54fa6be62446e6dcf83237",
+      "consumer": "n-0b2ba168b98592237f2e908b",
+      "contract": "n-5f174b403ab5fb0c0da377f7"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-fd54fa6be62446e6dcf83237"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-3b4e4103f59faa9b": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-74d38e47617c82b6cbeef753",
+      "consumer": "n-8380ef7ea99269eb0f14f24c",
+      "contract": "n-0ac35b4f0aff2a585bc1a95d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-74d38e47617c82b6cbeef753"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a563e39b525dccc7": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-264ac72be994577aca762814",
+      "consumer": "n-e361baf19769c64f893bca8e",
+      "contract": "n-aeed0cce6bf4a558a92c0a46"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-264ac72be994577aca762814"
+      ],
+      "consumer": [
+        "n-e361baf19769c64f893bca8e",
+        "n-5135869863883e4530b74761"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-cad5b552a2af8103": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-fe5ad7513b53f9b72e6e7536",
+      "consumer": "n-0efa66834a9fff3d0862d7ac",
+      "contract": "n-1d25fa8ac911d89593a1d27f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-fe5ad7513b53f9b72e6e7536"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-6bfe4525a07c1ab3": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-cd1930b9da2f73a79d24f525",
+      "consumer": "n-2e103d86b831a97c35f4cd5f",
+      "contract": "n-c6136339f98c320155d9d1c7"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-cd1930b9da2f73a79d24f525"
+      ],
+      "consumer": [],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_handler",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-a53530bf94cbe7ca": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-b741920fabf0607312474c15",
+      "consumer": "n-a4d843bd663cf400b0760a50",
+      "contract": "n-3352d686759904dd0b5a75d8"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-b741920fabf0607312474c15"
+      ],
+      "consumer": [
+        "n-a4d843bd663cf400b0760a50"
+      ],
+      "contract": [
+        "n-3352d686759904dd0b5a75d8"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-921288b2837f3963": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-72cd0836b395ae13ca2cde23",
+      "consumer": "n-3d266857c9eefb0683d51460",
+      "contract": "n-cf44bb3c79550232bc7cbdca"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-72cd0836b395ae13ca2cde23"
+      ],
+      "consumer": [
+        "n-3d266857c9eefb0683d51460"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-e86482cd5d3978b4": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-89d656594fe834fcee02660d",
+      "consumer": "n-c03076edd4bec6e57e190e6b",
+      "contract": "n-0ac0ce528914f24acc448d79"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-89d656594fe834fcee02660d"
+      ],
+      "consumer": [
+        "n-c03076edd4bec6e57e190e6b"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-435ec6c89b99ede7": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-e096bed86c60fd2117ee9501",
+      "consumer": "n-7b65e4cbf2fb791a43bf96c6",
+      "contract": "n-61312d071dd77cf30c08e82d"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-e096bed86c60fd2117ee9501"
+      ],
+      "consumer": [
+        "n-7b65e4cbf2fb791a43bf96c6"
+      ],
+      "contract": [
+        "n-61312d071dd77cf30c08e82d",
+        "n-0c2240bde823f1bde1b12a97"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-ee87ad5293f02745": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-416eaf18d6aefb0166d8833a",
+      "consumer": "n-3618cd2712e9702e7ae055cf",
+      "contract": "n-e5938df9c68bed57d5a6a81e"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-416eaf18d6aefb0166d8833a"
+      ],
+      "consumer": [
+        "n-3618cd2712e9702e7ae055cf"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-0ae3032524fe8d26": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-2951e9bc0e5aacde9cb29d7b",
+      "consumer": "n-7464e0c7d16d471a563b8833",
+      "contract": "n-30261e15f0080f575bb17bf1"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-2951e9bc0e5aacde9cb29d7b"
+      ],
+      "consumer": [
+        "n-7464e0c7d16d471a563b8833"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-b39fa3d5328ad8d8": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-49c6b977856d6ee0ed4b6fd1",
+      "consumer": "n-60c92d888d286c366b6166fd",
+      "contract": "n-f41c7ea4d733a0960a70ca80"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-49c6b977856d6ee0ed4b6fd1"
+      ],
+      "consumer": [
+        "n-60c92d888d286c366b6166fd"
+      ],
+      "contract": [
+        "n-f41c7ea4d733a0960a70ca80"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f65d05bbad820024": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-3b2ddf1deceab0d4a4414b55",
+      "consumer": "n-6546e67835e2127781bde2df",
+      "contract": "n-6eb7eacab4db3d05596095b0"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-3b2ddf1deceab0d4a4414b55"
+      ],
+      "consumer": [
+        "n-6546e67835e2127781bde2df"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-161df2fdca127be2": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-058d9f7a1488337ea9794aad",
+      "consumer": "n-91555d6b73c61780ac936e3f",
+      "contract": "n-76cad3b527228b3347a2f40f"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-058d9f7a1488337ea9794aad"
+      ],
+      "consumer": [
+        "n-91555d6b73c61780ac936e3f"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-4db7bc6fe7b335d0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-826f6af12baa71cd9e9bf0e1",
+      "consumer": "n-b9ed670c9c88d73c5073d6f7",
+      "contract": "n-fc61d1599d33b8533b4a6d45"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-826f6af12baa71cd9e9bf0e1"
+      ],
+      "consumer": [
+        "n-b9ed670c9c88d73c5073d6f7"
+      ],
+      "contract": [
+        "n-fc61d1599d33b8533b4a6d45",
+        "n-4bbdc369b92b82a918ed4fdb"
+      ]
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-bb84b529c7538d13": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-89710e78eff90b975c570b69",
+      "consumer": "n-63284ffba685d92ead067746",
+      "contract": "n-a488f6dddf7f97894075f3be"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-89710e78eff90b975c570b69"
+      ],
+      "consumer": [
+        "n-63284ffba685d92ead067746"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-14d9b1473e64b1c0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "n-4bc72bd8dc408fdaa88e1ebc",
+      "consumer": "n-eb55aec66333ef2cfa67401d",
+      "contract": "n-37fd54825c1fdfcf1a389fd1"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-4bc72bd8dc408fdaa88e1ebc"
+      ],
+      "consumer": [
+        "n-eb55aec66333ef2cfa67401d"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "case-f767f27f749a0aba": {
+    "status": "FIELD_VIOLATION",
+    "actual": {
+      "session": "n-030f0cb8e8c515a76e30483b",
+      "consumer": "n-ce945d440b58bc052d8cf7bf",
+      "contract": "n-2bd025fd666a003cdf9c1208"
+    },
+    "observable_candidates": {
+      "session": [
+        "n-030f0cb8e8c515a76e30483b"
+      ],
+      "consumer": [
+        "n-ce945d440b58bc052d8cf7bf"
+      ],
+      "contract": [
+        "n-2bd025fd666a003cdf9c1208"
+      ]
+    },
+    "sufficient": true,
+    "required_tool": null,
+    "expected_fields": [
+      "sequence",
+      "black"
+    ],
+    "allowed_fields": [
+      "sequence",
+      "white"
+    ],
+    "basis": "deployment specification before graph masking, plus declared evidence intervention"
+  },
+  "history-run02-cf-epoch0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "capture-run02/session/cf-epoch0",
+      "consumer": "capture-run02/container/dspilot-c-dn7s3jwxyg2f",
+      "contract": null
+    },
+    "observable_candidates": {
+      "session": [
+        "capture-run02/session/cf-epoch0"
+      ],
+      "consumer": [
+        "capture-run02/container/dspilot-c-dn7s3jwxyg2f"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "basis": "No verified effective cached configuration in capture; desired config cannot substitute."
+  },
+  "history-run02-cf-epoch1": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "capture-run02/session/cf-epoch1",
+      "consumer": "capture-run02/container/dspilot-c-dn7s3jwxyg2f",
+      "contract": null
+    },
+    "observable_candidates": {
+      "session": [
+        "capture-run02/session/cf-epoch1"
+      ],
+      "consumer": [
+        "capture-run02/container/dspilot-c-dn7s3jwxyg2f"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "basis": "No verified effective cached configuration in capture; desired config cannot substitute."
+  },
+  "history-run03-cf-epoch0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "capture-run03/session/cf-epoch0",
+      "consumer": "capture-run03/container/dspilot-c-dn7s4tuj5inl",
+      "contract": null
+    },
+    "observable_candidates": {
+      "session": [
+        "capture-run03/session/cf-epoch0"
+      ],
+      "consumer": [
+        "capture-run03/container/dspilot-c-dn7s4tuj5inl"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "basis": "No verified effective cached configuration in capture; desired config cannot substitute."
+  },
+  "history-run03-cf-epoch1": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "capture-run03/session/cf-epoch1",
+      "consumer": "capture-run03/container/dspilot-c-dn7s4tuj5inl",
+      "contract": null
+    },
+    "observable_candidates": {
+      "session": [
+        "capture-run03/session/cf-epoch1"
+      ],
+      "consumer": [
+        "capture-run03/container/dspilot-c-dn7s4tuj5inl"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "basis": "No verified effective cached configuration in capture; desired config cannot substitute."
+  },
+  "history-run04-cf-epoch0": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "capture-run04/session/cf-epoch0",
+      "consumer": "capture-run04/container/dspilot-c-dn7s57x7tkho",
+      "contract": null
+    },
+    "observable_candidates": {
+      "session": [
+        "capture-run04/session/cf-epoch0"
+      ],
+      "consumer": [
+        "capture-run04/container/dspilot-c-dn7s57x7tkho"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "basis": "No verified effective cached configuration in capture; desired config cannot substitute."
+  },
+  "history-run04-cf-epoch1": {
+    "status": "UNKNOWN",
+    "actual": {
+      "session": "capture-run04/session/cf-epoch1",
+      "consumer": "capture-run04/container/dspilot-c-dn7s57x7tkho",
+      "contract": null
+    },
+    "observable_candidates": {
+      "session": [
+        "capture-run04/session/cf-epoch1"
+      ],
+      "consumer": [
+        "capture-run04/container/dspilot-c-dn7s57x7tkho"
+      ],
+      "contract": []
+    },
+    "sufficient": false,
+    "required_tool": "resolve_contract",
+    "basis": "No verified effective cached configuration in capture; desired config cannot substitute."
+  }
+}

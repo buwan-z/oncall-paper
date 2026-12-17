@@ -1,0 +1,12 @@
+{
+  "runs_audited": 4944,
+  "responses_audited": 3798,
+  "frozen_inputs": 18,
+  "prior_files_unchanged": 291,
+  "exact_matrix": true,
+  "response_provenance_verified": true,
+  "score_recomputed": true,
+  "strong_rule_and_loop_equal": true,
+  "wrong_certainty": 0,
+  "scope": "same-generator mechanism cases and six old-capture slices; no independent real incident claim"
+}

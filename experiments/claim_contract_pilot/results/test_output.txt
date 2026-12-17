@@ -1,0 +1,16 @@
+test_conflicting_contracts_cannot_be_pruned_into_certainty (__main__.MechanismTests.test_conflicting_contracts_cannot_be_pruned_into_certainty) ... ok
+test_contract_file_coverage_constraint_actually_controls_decision (__main__.MechanismTests.test_contract_file_coverage_constraint_actually_controls_decision) ... ok
+test_different_point_and_subject_are_rejected (__main__.MechanismTests.test_different_point_and_subject_are_rejected) ... ok
+test_empty_sample_does_not_prove_absence (__main__.MechanismTests.test_empty_sample_does_not_prove_absence) ... ok
+test_joint_and_full_rule_agree_under_event_and_id_permutation (__main__.MechanismTests.test_joint_and_full_rule_agree_under_event_and_id_permutation) ... ok
+test_joint_selection_preserves_shared_claims (__main__.MechanismTests.test_joint_selection_preserves_shared_claims) ... ok
+test_partial_window_does_not_cover_target (__main__.MechanismTests.test_partial_window_does_not_cover_target) ... ok
+test_positive_event_refutes_absence_even_from_partial_capture (__main__.MechanismTests.test_positive_event_refutes_absence_even_from_partial_capture) ... ok
+test_sample_gap_cannot_become_complete_stream_gap (__main__.MechanismTests.test_sample_gap_cannot_become_complete_stream_gap) ... ok
+test_summary_lineage_and_exact_window (__main__.MechanismTests.test_summary_lineage_and_exact_window) ... ok
+test_summary_not_created_from_sample (__main__.MechanismTests.test_summary_not_created_from_sample) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.005s
+
+OK

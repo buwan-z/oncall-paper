@@ -1,0 +1,56 @@
+{
+  "id": "partial_target",
+  "title": "共享会话局部目标缺样本",
+  "order": 15,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "coverage",
+  "condition": {
+    "path": "ws.partial_targets",
+    "equals": true
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule",
+      "source_summary",
+      "ws"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "ws",
+      "tool": "ws",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "ws"
+      ]
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": [
+        "ws"
+      ]
+    },
+    {
+      "id": "source_summary",
+      "tool": "source_summary",
+      "requires": [
+        "ws"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

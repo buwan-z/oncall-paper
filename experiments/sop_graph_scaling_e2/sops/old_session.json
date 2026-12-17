@@ -1,0 +1,32 @@
+{
+  "id": "old_session",
+  "title": "旧会话调查窗口专项",
+  "order": 9,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "connection",
+  "condition": {
+    "path": "session.epoch",
+    "equals": "old"
+  },
+  "evidence_routes": [
+    [
+      "session"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": []
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

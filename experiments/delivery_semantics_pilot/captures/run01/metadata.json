@@ -1,0 +1,22 @@
+{
+  "app_order": [
+    "nf",
+    "nr",
+    "nc",
+    "a",
+    "ab",
+    "cf"
+  ],
+  "consumer_image": "sha256:7ced7d456d2c6352d0b2ac6bb2b347fb2b480080fed9d90ca1cc1557b6e604ae",
+  "containers": [
+    "dspilot-p-dn7s260fju00",
+    "dspilot-c-dn7s260fju00"
+  ],
+  "duration_seconds": 20.492295892,
+  "limits": "each container 0.5 CPU, 256MiB, 128 pids",
+  "network": "dspilot-dn7s260fju00",
+  "producer_image": "sha256:8635174f050463f1e1b5c145c7e4414993331bd568ddf66ec2c34768bb4a9442",
+  "registry": "controlled HTTP simulator",
+  "source_boundary": "direct gRPC to Producer, not physical devices/Mapper/DMI",
+  "started_utc": "2026-11-29T14:51:14.660149582Z"
+}

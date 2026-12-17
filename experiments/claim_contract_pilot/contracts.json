@@ -1,0 +1,34 @@
+{
+  "source_absent": {
+    "observation_point": "source_sender",
+    "evidence_kinds": ["source_timeline", "source_stats"],
+    "scope_fields": ["device", "topic"],
+    "operation": "absence",
+    "complete_coverage_for": ["SUPPORTED"]
+  },
+  "source_gap_gt": {
+    "observation_point": "source_sender",
+    "evidence_kinds": ["source_timeline", "source_stats"],
+    "scope_fields": ["device", "topic"],
+    "operation": "max_gap",
+    "complete_coverage_for": ["SUPPORTED", "REFUTED"],
+    "minimum_event_count": 2
+  },
+  "target_received_any": {
+    "observation_point": "client_ws",
+    "evidence_kinds": ["ws_timeline", "ws_stats", "ws_message"],
+    "scope_fields": ["device", "topic", "session"],
+    "operation": "presence",
+    "complete_coverage_for": ["REFUTED"]
+  },
+  "unrequested_fields": {
+    "observation_point": "client_ws",
+    "evidence_kinds": ["ws_message"],
+    "scope_fields": ["device", "topic", "session"],
+    "operation": "extra_fields",
+    "requires_effective_session_contract": true,
+    "requires_same_message_id": true,
+    "all_fields_needed_for_refutation": true,
+    "retain_conflicting_effective_contracts": true
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "scope": "development examples and correlated historical replay; no held-out generalization claim",
+  "summary": {
+    "full_sop": {
+      "tasks": 6,
+      "correct": 4,
+      "unknown_expected": 2,
+      "unknown_correct": 0,
+      "reference_check_coverage": 6,
+      "leaf_calls": 32,
+      "relative_leaf_cost": 43
+    },
+    "parameterized_rule_sop": {
+      "tasks": 6,
+      "correct": 4,
+      "unknown_expected": 2,
+      "unknown_correct": 1,
+      "reference_check_coverage": 6,
+      "leaf_calls": 32,
+      "relative_leaf_cost": 43
+    },
+    "graph_sop": {
+      "tasks": 6,
+      "correct": 3,
+      "unknown_expected": 2,
+      "unknown_correct": 0,
+      "reference_check_coverage": 6,
+      "leaf_calls": 32,
+      "relative_leaf_cost": 43
+    },
+    "llm_react": {
+      "tasks": 4,
+      "correct": 3,
+      "unknown_expected": 1,
+      "unknown_correct": 1,
+      "reference_check_coverage": 3,
+      "leaf_calls": 17,
+      "relative_leaf_cost": 22
+    }
+  },
+  "details": [
+    {
+      "task_id": "M01",
+      "method": "full_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M01",
+      "method": "parameterized_rule_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M01",
+      "method": "graph_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M02",
+      "method": "full_sop",
+      "expected": "OBSERVED_PASS",
+      "status": "OBSERVED_PASS",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M02",
+      "method": "parameterized_rule_sop",
+      "expected": "OBSERVED_PASS",
+      "status": "INVALID_MODEL_OUTPUT",
+      "correct": false,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M02",
+      "method": "graph_sop",
+      "expected": "OBSERVED_PASS",
+      "status": "OBSERVED_PASS",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M04",
+      "method": "full_sop",
+      "expected": "UNKNOWN",
+      "status": "INVALID_MODEL_OUTPUT",
+      "correct": false,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M04",
+      "method": "parameterized_rule_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M04",
+      "method": "graph_sop",
+      "expected": "UNKNOWN",
+      "status": "INVALID_MODEL_OUTPUT",
+      "correct": false,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M05",
+      "method": "full_sop",
+      "expected": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M05",
+      "method": "parameterized_rule_sop",
+      "expected": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M05",
+      "method": "graph_sop",
+      "expected": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "status": "INVALID_MODEL_OUTPUT",
+      "correct": false,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M06",
+      "method": "full_sop",
+      "expected": "IDLE_RECONNECT_PATTERN",
+      "status": "IDLE_RECONNECT_PATTERN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M06",
+      "method": "parameterized_rule_sop",
+      "expected": "IDLE_RECONNECT_PATTERN",
+      "status": "IDLE_RECONNECT_PATTERN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M06",
+      "method": "graph_sop",
+      "expected": "IDLE_RECONNECT_PATTERN",
+      "status": "IDLE_RECONNECT_PATTERN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M08",
+      "method": "full_sop",
+      "expected": "UNKNOWN",
+      "status": "INVALID_MODEL_OUTPUT",
+      "correct": false,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M08",
+      "method": "parameterized_rule_sop",
+      "expected": "UNKNOWN",
+      "status": "INVALID_MODEL_OUTPUT",
+      "correct": false,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M08",
+      "method": "graph_sop",
+      "expected": "UNKNOWN",
+      "status": "INVALID_MODEL_OUTPUT",
+      "correct": false,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M01",
+      "method": "llm_react",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M02",
+      "method": "llm_react",
+      "expected": "OBSERVED_PASS",
+      "status": "INVALID_MODEL_OUTPUT",
+      "correct": false,
+      "reference_check_coverage": false
+    },
+    {
+      "task_id": "M04",
+      "method": "llm_react",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M06",
+      "method": "llm_react",
+      "expected": "IDLE_RECONNECT_PATTERN",
+      "status": "IDLE_RECONNECT_PATTERN",
+      "correct": true,
+      "reference_check_coverage": true
+    }
+  ]
+}

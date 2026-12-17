@@ -1,0 +1,178 @@
+{
+  "id": "intermittent",
+  "title": "间歇接收与重连",
+  "variables": {
+    "scope": "required",
+    "app": "Application",
+    "device": "Device",
+    "topic": "DataChannel",
+    "session": "ConsumerSession optional; missing remains unknown"
+  },
+  "applicability": {
+    "symptoms_any": [
+      "intermittent"
+    ]
+  },
+  "goals": [
+    {
+      "id": "continuity",
+      "required_provides": [
+        "session_read",
+        "source_read",
+        "client_read"
+      ]
+    }
+  ],
+  "source": [
+    "DataStub interface 0.3.5",
+    "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+  ],
+  "steps": [
+    {
+      "id": "ground",
+      "order": 0,
+      "applicability": {},
+      "prerequisites": [],
+      "tool": "ground",
+      "variables": [
+        "scope",
+        "anchors"
+      ],
+      "provides": [
+        "grounded"
+      ],
+      "branches": [],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "cost": 1,
+      "priority": 0
+    },
+    {
+      "id": "session",
+      "order": 1,
+      "applicability": {},
+      "prerequisites": [
+        "grounded"
+      ],
+      "tool": "session",
+      "variables": [
+        "session"
+      ],
+      "provides": [
+        "session_read"
+      ],
+      "branches": [],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "cost": 1,
+      "priority": 20
+    },
+    {
+      "id": "ws",
+      "order": 2,
+      "applicability": {},
+      "prerequisites": [
+        "session_read"
+      ],
+      "tool": "ws",
+      "variables": [
+        "session",
+        "channel"
+      ],
+      "provides": [
+        "ws_read"
+      ],
+      "branches": [
+        {
+          "when": {
+            "sample_count": 0
+          },
+          "note": "finite silence does not prove fault; obtain source and preserve unknown"
+        }
+      ],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "cost": 2,
+      "priority": 30
+    },
+    {
+      "id": "source",
+      "order": 3,
+      "applicability": {},
+      "prerequisites": [
+        "grounded"
+      ],
+      "tool": "source",
+      "variables": [
+        "channel"
+      ],
+      "provides": [
+        "source_read"
+      ],
+      "branches": [],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "cost": 2,
+      "priority": 40
+    },
+    {
+      "id": "client",
+      "order": 4,
+      "applicability": {},
+      "prerequisites": [
+        "session_read"
+      ],
+      "tool": "client",
+      "variables": [
+        "session"
+      ],
+      "provides": [
+        "client_read"
+      ],
+      "branches": [],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "cost": 1,
+      "priority": 35
+    },
+    {
+      "id": "registry",
+      "order": 5,
+      "applicability": {},
+      "prerequisites": [
+        "grounded"
+      ],
+      "tool": "registry",
+      "variables": [
+        "channel"
+      ],
+      "provides": [
+        "registry_read"
+      ],
+      "branches": [
+        {
+          "when": {
+            "has_503": true
+          },
+          "note": "control error is separate from actual delivery"
+        }
+      ],
+      "source": [
+        "DataStub interface 0.3.5",
+        "0.3.6 implementation and historical diagnostics; human-authored SOP v1"
+      ],
+      "cost": 1,
+      "priority": 50
+    }
+  ]
+}

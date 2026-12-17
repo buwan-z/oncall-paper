@@ -1,0 +1,8 @@
+I1129 14:51:15.186870       1 producer.go:24] datastub-producer version: 0.3.6, build time: 2026-10-19
+I1129 14:51:15.188051       1 producer.go:38] Configuration loaded successfully
+I1129 14:51:15.189142       1 producer.go:55] Cloud registry URL: http://172.30.0.1:45687
+I1129 14:51:15.190710       1 producer.go:62] structured PUB worker is listening on tcp://*:20000
+I1129 14:51:15.190731       1 producer.go:62] stream PUB worker is listening on tcp://*:20001
+I1129 14:51:15.190735       1 producer.go:62] lidar PUB worker is listening on tcp://*:20002
+I1129 14:51:15.190741       1 producer.go:64] Starting datastub-producer...
+I1129 14:51:15.193006       1 server.go:64] gRPC server is listening on Unix Socket /etc/kubeedge/datastub/ds.sock

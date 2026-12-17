@@ -1,0 +1,5 @@
+arm,answers,valid_structured_output,label_match,supported_structured_answer,facts_expected,facts_value_correct,facts_supported,wrong_certainty,unnecessary_unknown,failed_requests,missing_usage,latency_seconds,prompt_tokens,completion_tokens,total_tokens,cached_prompt_tokens_subset
+C0_raw,12.0,7.0,7.0,3.0,36.0,21.0,12.0,0.0,0.0,5.0,1.0,137.2698333207518,45677.0,21344.0,67021.0,21632.0
+C1_generic_compact,12.0,9.0,9.0,6.0,36.0,27.0,22.0,0.0,0.0,3.0,0.0,116.53238191455603,37516.0,19033.0,56549.0,19839.0
+C2_business_selected,12.0,9.0,9.0,2.0,36.0,27.0,14.0,0.0,0.0,3.0,0.0,126.55868217721581,22262.0,21015.0,43277.0,12923.0
+C3_typed_cards,12.0,8.0,8.0,4.0,36.0,23.0,20.0,0.0,0.0,4.0,0.0,135.8388435691595,29606.0,22330.0,51936.0,16512.0

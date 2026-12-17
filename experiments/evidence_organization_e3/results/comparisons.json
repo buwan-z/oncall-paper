@@ -1,0 +1,30 @@
+{
+  "selected_prompt_reduction_vs_generic": 0.4065998507303551,
+  "typed_prompt_reduction_vs_generic": 0.21084337349397586,
+  "typed_prompt_change_vs_selected": 0.32988949779893995,
+  "typed_supported_answer_difference_vs_selected": 2.0,
+  "typed_supported_answer_difference_vs_generic": -2.0,
+  "complete_usage_blocks": 11,
+  "matched_usage_totals": {
+    "C0_raw": {
+      "prompt_tokens": 45677,
+      "completion_tokens": 21344,
+      "total_tokens": 67021
+    },
+    "C1_generic_compact": {
+      "prompt_tokens": 33761,
+      "completion_tokens": 17486,
+      "total_tokens": 51247
+    },
+    "C2_business_selected": {
+      "prompt_tokens": 20207,
+      "completion_tokens": 19389,
+      "total_tokens": 39596
+    },
+    "C3_typed_cards": {
+      "prompt_tokens": 26723,
+      "completion_tokens": 19930,
+      "total_tokens": 46653
+    }
+  }
+}

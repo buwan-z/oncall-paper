@@ -1,0 +1,44 @@
+{
+  "id": "client_timeout",
+  "title": "客户端空闲超时与重连",
+  "order": 5,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "continuity",
+  "condition": null,
+  "evidence_routes": [
+    [
+      "client",
+      "stream"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "client",
+      "tool": "client",
+      "requires": []
+    },
+    {
+      "id": "stream",
+      "tool": "stream",
+      "requires": []
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    },
+    {
+      "when": {
+        "path": "client.connections",
+        "equals": 1
+      },
+      "skip_tools": [
+        "stream"
+      ]
+    }
+  ]
+}

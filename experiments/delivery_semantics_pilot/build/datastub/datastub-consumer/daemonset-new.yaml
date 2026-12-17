@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: datastub-consumer-new
+  namespace: kubeedge
+  labels:
+    app: datastub-consumer-new
+spec:
+  selector:
+    matchLabels:
+      app: datastub-consumer-new
+  template:
+    metadata:
+      labels:
+        app: datastub-consumer-new
+        datastub-image-revision: "7ced7d456d2c"
+    spec:
+      hostNetwork: true
+      nodeSelector:
+        beta.kubernetes.io/arch: amd64
+        beta.kubernetes.io/os: linux
+      dnsPolicy: ClusterFirstWithHostNet
+      containers:
+      - name: datastub-consumer-new
+        image: privreg.com:8443/huajuan6848/fdke-datastub-consumer:0.3.6
+        imagePullPolicy: Always
+        volumeMounts:
+        - name: config
+          mountPath: /app/config.yaml
+          subPath: config.yaml
+      volumes:
+      - name: config
+        configMap:
+          name: datastub-consumer-new
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: datastub-consumer-new
+  namespace: kubeedge
+data:
+  config.yaml: |
+    cloud_registry_url: http://10.192.48.143:32142
+    address: 0.0.0.0
+    port: 9511
+    registry_client:
+      request_timeout: 500ms
+      dial_timeout: 200ms
+      max_idle_connections_per_host: 32
+      max_connections_per_host: 64
+      refresh_interval: 5s
+      max_age: 5m
+      refresh_workers: 8
+      max_entries: 4096
+      idle_ttl: 15m

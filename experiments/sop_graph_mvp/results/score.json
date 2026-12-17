@@ -1,0 +1,250 @@
+{
+  "scope": "development examples and correlated historical replay; no held-out generalization claim",
+  "summary": {
+    "full_sop": {
+      "tasks": 9,
+      "correct": 9,
+      "unknown_expected": 3,
+      "unknown_correct": 3,
+      "reference_check_coverage": 9,
+      "leaf_calls": 44,
+      "relative_leaf_cost": 58
+    },
+    "parameterized_rule_sop": {
+      "tasks": 9,
+      "correct": 9,
+      "unknown_expected": 3,
+      "unknown_correct": 3,
+      "reference_check_coverage": 9,
+      "leaf_calls": 44,
+      "relative_leaf_cost": 58
+    },
+    "graph_sop": {
+      "tasks": 9,
+      "correct": 9,
+      "unknown_expected": 3,
+      "unknown_correct": 3,
+      "reference_check_coverage": 9,
+      "leaf_calls": 44,
+      "relative_leaf_cost": 58
+    }
+  },
+  "details": [
+    {
+      "task_id": "M01",
+      "method": "full_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M01",
+      "method": "parameterized_rule_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M01",
+      "method": "graph_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M02",
+      "method": "full_sop",
+      "expected": "OBSERVED_PASS",
+      "status": "OBSERVED_PASS",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M02",
+      "method": "parameterized_rule_sop",
+      "expected": "OBSERVED_PASS",
+      "status": "OBSERVED_PASS",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M02",
+      "method": "graph_sop",
+      "expected": "OBSERVED_PASS",
+      "status": "OBSERVED_PASS",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M03",
+      "method": "full_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M03",
+      "method": "parameterized_rule_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M03",
+      "method": "graph_sop",
+      "expected": "CONTENT_VIOLATION",
+      "status": "CONTENT_VIOLATION",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M04",
+      "method": "full_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M04",
+      "method": "parameterized_rule_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M04",
+      "method": "graph_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M05",
+      "method": "full_sop",
+      "expected": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M05",
+      "method": "parameterized_rule_sop",
+      "expected": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M05",
+      "method": "graph_sop",
+      "expected": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M06",
+      "method": "full_sop",
+      "expected": "IDLE_RECONNECT_PATTERN",
+      "status": "IDLE_RECONNECT_PATTERN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M06",
+      "method": "parameterized_rule_sop",
+      "expected": "IDLE_RECONNECT_PATTERN",
+      "status": "IDLE_RECONNECT_PATTERN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M06",
+      "method": "graph_sop",
+      "expected": "IDLE_RECONNECT_PATTERN",
+      "status": "IDLE_RECONNECT_PATTERN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M07",
+      "method": "full_sop",
+      "expected": "NO_RECONNECT_OBSERVED",
+      "status": "NO_RECONNECT_OBSERVED",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M07",
+      "method": "parameterized_rule_sop",
+      "expected": "NO_RECONNECT_OBSERVED",
+      "status": "NO_RECONNECT_OBSERVED",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M07",
+      "method": "graph_sop",
+      "expected": "NO_RECONNECT_OBSERVED",
+      "status": "NO_RECONNECT_OBSERVED",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M08",
+      "method": "full_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M08",
+      "method": "parameterized_rule_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M08",
+      "method": "graph_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M09",
+      "method": "full_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M09",
+      "method": "parameterized_rule_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    },
+    {
+      "task_id": "M09",
+      "method": "graph_sop",
+      "expected": "UNKNOWN",
+      "status": "UNKNOWN",
+      "correct": true,
+      "reference_check_coverage": true
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "version": "e2-v1",
+  "libraries": [
+    8,
+    16,
+    24
+  ],
+  "budgets": [
+    8,
+    24,
+    64
+  ],
+  "main_methods": [
+    "full_sop",
+    "rule_graph",
+    "rule_sql",
+    "adaptive"
+  ],
+  "ablations": [
+    "without_binding_constraints",
+    "without_sop",
+    "without_sharing"
+  ],
+  "ablation_settings": {
+    "library": 16,
+    "budget": 64
+  },
+  "files": [
+    {
+      "path": "DEVELOPMENT_NOTES.md",
+      "sha256": "115b8b71f664db6855e7a47ea268238556c910edbc3e665e9753d5a3e2835a5a"
+    },
+    {
+      "path": "ORIGINAL_MANIFEST.json",
+      "sha256": "324f91a3bc9f824381f28367d849b6e40fb52f934ee4dd461134df239ddc5e0d"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "f63b34f816dc890bf17a99decbcca4e5b1d9cf58e6077d5e05ca0c40b58aa1af"
+    },
+    {
+      "path": "README.md",
+      "sha256": "c83e2b7c0fb6ae32f838db446293a1721263ac76f544e7d9d515bdcb0283db9c"
+    },
+    {
+      "path": "SOP_CATALOG.md",
+      "sha256": "e561f7c88863554e1cb979f501cdb41a3e0822eec9ea837577c55dc38b93141d"
+    },
+    {
+      "path": "audit.py",
+      "sha256": "49be243cbc46a7df746d88ce780212453d620d926caee03d802347262a85fbd3"
+    },
+    {
+      "path": "binding.py",
+      "sha256": "2ef7cf338cd75c49d97a5e68eb919eba521e79afe0eaf2dc0585392cc4c590d2"
+    },
+    {
+      "path": "build.py",
+      "sha256": "f20e5422248765dc8707bc85a790c95c3d61538961612513286f1494414d3b12"
+    },
+    {
+      "path": "catalog.py",
+      "sha256": "c5e82b40a9faca3e428e4d47e5fe6f42b2f56ccc60cd8b8281761fec9173c91b"
+    },
+    {
+      "path": "common.py",
+      "sha256": "6323c8d3cffcd368d574c1fe61ce53f90ded3bfd5e33b0b07af7186ba8053b86"
+    },
+    {
+      "path": "engine.py",
+      "sha256": "c8d242989fd818fe7c6bc987ead3b26dc9beaa3daff1ef56eb5701eade0f4937"
+    },
+    {
+      "path": "evidence.py",
+      "sha256": "a79502351af0e5506460bb25451eb8e91a0f7cb232eb748ef96f84d8b221c4ff"
+    },
+    {
+      "path": "fixtures/gold.json",
+      "sha256": "ef397940e88e2ba9ac14a7e5006fb5b813f291d76a17f44e37bd0b587af5c1fd"
+    },
+    {
+      "path": "fixtures/index.json",
+      "sha256": "449aeecfd486408e08f64fde0b086aa102fac83258a3628deb96936349c4676b"
+    },
+    {
+      "path": "fixtures/public_cases.json",
+      "sha256": "2c1c4f010de50b52aaf29cd2c4ec26fd40aea2b1f61195ff13a797bcd22e6568"
+    },
+    {
+      "path": "fixtures/sop_examples.json",
+      "sha256": "202d12d2aa60e0dcda1c395542896ab2e33b2eacc37e327f193ae0e2074235a9"
+    },
+    {
+      "path": "fixtures/source_audit.json",
+      "sha256": "443eb3eddd051c2b11121e263eb194d1cf9d1f8baa48bd149c2a06312370ba00"
+    },
+    {
+      "path": "freeze.py",
+      "sha256": "63d99378ca2ae97bfe3232ff4999648585a6fd1fd3e5573575bf43354dcc9968"
+    },
+    {
+      "path": "report.py",
+      "sha256": "0c4967c72ee25e695bc7a3a8ab340720a3d6d3f39ca7c3474d8c8029907e3330"
+    },
+    {
+      "path": "run.py",
+      "sha256": "4f4d27cba3a93b7d7cdcd21f63c6a6118a88db596511354b6faa2d6ba1ee67f4"
+    },
+    {
+      "path": "score.py",
+      "sha256": "4e276379de3b0ee874b4ce96fb204c4cbb68281452e7528cace6b2e74df230eb"
+    },
+    {
+      "path": "sops/aggregate_window.json",
+      "sha256": "c06923ff03b5f285518a421e7401688561b65b2e82d33ffc29e5c7ed13fb6374"
+    },
+    {
+      "path": "sops/binding.json",
+      "sha256": "e69d1d3e5428d0868e01bce0d7aac142665aaac493e5ad34e7fd8a06b4c0703b"
+    },
+    {
+      "path": "sops/client_timeout.json",
+      "sha256": "f1d3c52ddedc7d6249d3624f43a807c67c65237b63b8f7b2023b181d899b357a"
+    },
+    {
+      "path": "sops/combined_mode.json",
+      "sha256": "b4100811ca9b999ac0e05ffb4e52f928b0f6192388fc5a38866d6ea7f2c3dec3"
+    },
+    {
+      "path": "sops/consumer_replaced.json",
+      "sha256": "b8b71665d4027f0ce310372f8c051ad039eae6299b92c2b732b5fbbf1d585830"
+    },
+    {
+      "path": "sops/content.json",
+      "sha256": "aa92c04ca872599486cb7d2a82af0c80d3e15aace76e6ce4d224e5c6ec7a25a7"
+    },
+    {
+      "path": "sops/control_delivery.json",
+      "sha256": "87e3bb818142e57999640225eb0a20ffa9fbb8ce45d071cd0a67bb50b1c26045"
+    },
+    {
+      "path": "sops/coverage.json",
+      "sha256": "7a1e10896993f566ebcf7e258b8eb032f3a77a9386223cf56dff5c7329d7938a"
+    },
+    {
+      "path": "sops/effective_contract.json",
+      "sha256": "87f60263b860993076f549f49b2f0fcdcebaa5666052ef9305273ed8573a52e4"
+    },
+    {
+      "path": "sops/field_exclusions.json",
+      "sha256": "a1a5b7258a7438c114b5159bd81c77bac48c181b9d4eabd3b13f4be221c59c34"
+    },
+    {
+      "path": "sops/merged_activity.json",
+      "sha256": "eeea58721d6189e30d6c54606a85c8fa2a4ea08ebec79a7d1865ad3cd0234764"
+    },
+    {
+      "path": "sops/missing_device_mapping.json",
+      "sha256": "fff0662d23989c48fba454d110cf681f01395b6e42a09a01d35b5c808d545b1b"
+    },
+    {
+      "path": "sops/missing_session_mapping.json",
+      "sha256": "a1f0f2016e4c579ca111b45a95d1295569710c107b586c1c5d25d43a495e88ba"
+    },
+    {
+      "path": "sops/old_session.json",
+      "sha256": "2a8fd89c206ed84e98d4ff3f6955eaba0bd8100035e4393fe5f26b5df31b6235"
+    },
+    {
+      "path": "sops/partial_target.json",
+      "sha256": "7c818a59090b441e4f51a857313a9f932951fc9aae73a115801c8bc8602cbaff"
+    },
+    {
+      "path": "sops/prefix_rules.json",
+      "sha256": "f2a74605b5ac4c93d462e916442f4d7df5d98da25f5c05f21180ae39af7d04d9"
+    },
+    {
+      "path": "sops/raw_mode.json",
+      "sha256": "2617fe4925003d947f029e7a7e18a95977fb7d7bf65c7f4bf84366f67f8126fe"
+    },
+    {
+      "path": "sops/registry_cache.json",
+      "sha256": "f4c05fbec24ba3340112c81907a60601c734a4824ed620ac7e8026820e5f2c4f"
+    },
+    {
+      "path": "sops/sampled_source.json",
+      "sha256": "6bc80dec615ed4922fd5eb60eedda7368f1f09af4eabec9dd48f2a38f5fb0872"
+    },
+    {
+      "path": "sops/session_connection.json",
+      "sha256": "d43822895fd328ba8dec2276069bd37310c81ae030bff7c3a6e4b244adc72209"
+    },
+    {
+      "path": "sops/source_activity.json",
+      "sha256": "fcdf5fecff87e06c0bf80e11933636245d9aac91454351d412cb309409766f28"
+    },
+    {
+      "path": "sops/topic_mismatch.json",
+      "sha256": "6fd90f5389e77a6e5d64c670c86de638094b1c8602ecd9573136f229b5c01e6c"
+    },
+    {
+      "path": "sops/version_conflict.json",
+      "sha256": "a865db60d3c7a45cd8419d416c9d20df3385308ff0bb09f27f8b6927fa3d21c8"
+    },
+    {
+      "path": "sops/ws_unavailable.json",
+      "sha256": "4cef5193003f031b9df67b6e752410bb166fca5dca7f0e2daf6a76e3fa1b0524"
+    },
+    {
+      "path": "support.py",
+      "sha256": "7e9e57b79d9e50beff8cb80205346dfd8de37aff06650192bf4e80f90e48d157"
+    },
+    {
+      "path": "test_mechanisms.py",
+      "sha256": "6be479a24d8e762629b508032218cb4f335cbfe0ab5b337fa3415e79df9cad00"
+    }
+  ],
+  "scope": "Frozen same-generator controlled mechanism evaluation; not unseen incidents."
+}

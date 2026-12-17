@@ -1,0 +1,11 @@
+cohort,method,cases,contract_correct,resolved_expected,resolved_correct,unknown_expected,unknown_correct,ambiguous_expected,ambiguous_correct,unsupported_resolution,probe_count,wrong_probe_count
+mechanical,frozen_mvp,330,210,220,130,90,60,20,20,30,160,0
+mechanical,constrained_graph,330,330,220,220,90,90,20,20,0,220,0
+mechanical,relational_sql,330,330,220,220,90,90,20,20,0,220,0
+mechanical,graph_without_namespace,330,310,220,200,90,90,20,20,0,200,0
+mechanical,graph_without_lifecycle,330,310,220,200,90,90,20,20,0,200,0
+historical,frozen_mvp,9,9,6,6,3,3,0,0,0,6,0
+historical,constrained_graph,9,9,6,6,3,3,0,0,0,6,0
+historical,relational_sql,9,9,6,6,3,3,0,0,0,6,0
+historical,graph_without_namespace,9,9,6,6,3,3,0,0,0,6,0
+historical,graph_without_lifecycle,9,9,6,6,3,3,0,0,0,6,0

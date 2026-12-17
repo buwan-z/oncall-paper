@@ -1,0 +1,1034 @@
+{
+  "boundary": "direct gRPC, real Producer and Consumer, simulated registry and declared configuration store, Docker status",
+  "control": {
+    "address_query": {
+      "rows": {
+        "device_address": "tcp://172.30.0.2:20000",
+        "device_name": "sensor-F13-1",
+        "device_topic": "event_tick",
+        "last_registered_time": null
+      },
+      "status": 200
+    },
+    "app": "display-F13-1",
+    "consumer_log": "I1217 08:57:34.651907       1 consumer.go:807] datastub-consumer version: 0.3.6, build time: 2026-10-19T06:56:38Z\nI1217 08:57:34.652028       1 consumer.go:808] Configuration loaded successfully, cloud registry URL: http://172.30.0.1:40217, address: 0.0.0.0, port: 9511\nI1217 08:57:34.652070       1 consumer.go:814] Starting datastub-consumer server at 0.0.0.0:9511",
+    "deployed_fixture": [
+      {
+        "app_id": "display-F13-1",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "temperature"
+        ],
+        "device_name": "peer-F13-1",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "display-F13-1",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "temperature"
+        ],
+        "device_name": "sensor-F13-1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "device": "sensor-F13-1",
+    "frames": [
+      {
+        "frame": {
+          "app_id": "display-F13-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 6,
+                "temperature": 26
+              },
+              "device_name": "peer-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 5,
+                "temperature": 25
+              },
+              "device_name": "sensor-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 920
+      },
+      {
+        "frame": {
+          "app_id": "display-F13-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 10,
+                "temperature": 30
+              },
+              "device_name": "peer-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 9,
+                "temperature": 29
+              },
+              "device_name": "sensor-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1074
+      },
+      {
+        "frame": {
+          "app_id": "display-F13-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 14,
+                "temperature": 34
+              },
+              "device_name": "peer-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 13,
+                "temperature": 33
+              },
+              "device_name": "sensor-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1229
+      },
+      {
+        "frame": {
+          "app_id": "display-F13-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 18,
+                "temperature": 38
+              },
+              "device_name": "peer-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 17,
+                "temperature": 37
+              },
+              "device_name": "sensor-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1382
+      },
+      {
+        "frame": {
+          "app_id": "display-F13-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 22,
+                "temperature": 42
+              },
+              "device_name": "peer-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 21,
+                "temperature": 41
+              },
+              "device_name": "sensor-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1535
+      },
+      {
+        "frame": {
+          "app_id": "display-F13-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 26,
+                "temperature": 46
+              },
+              "device_name": "peer-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 25,
+                "temperature": 45
+              },
+              "device_name": "sensor-F13-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1690
+      },
+      {
+        "read_end": "read tcp 127.0.0.1:52482-\u003e127.0.0.1:32802: use of closed network connection",
+        "t": 1992
+      }
+    ],
+    "images": {
+      "consumer": "sha256:7ced7d456d2c6352d0b2ac6bb2b347fb2b480080fed9d90ca1cc1557b6e604ae",
+      "producer": "sha256:8635174f050463f1e1b5c145c7e4414993331bd568ddf66ec2c34768bb4a9442"
+    },
+    "producer_log": "I1217 08:57:34.425756       1 producer.go:24] datastub-producer version: 0.3.6, build time: 2026-10-19\nI1217 08:57:34.425919       1 producer.go:38] Configuration loaded successfully\nI1217 08:57:34.426256       1 producer.go:55] Cloud registry URL: http://172.30.0.1:40217\nI1217 08:57:34.426961       1 producer.go:62] structured PUB worker is listening on tcp://*:20000\nI1217 08:57:34.426992       1 producer.go:62] stream PUB worker is listening on tcp://*:20001\nI1217 08:57:34.426997       1 producer.go:62] lidar PUB worker is listening on tcp://*:20002\nI1217 08:57:34.427003       1 producer.go:64] Starting datastub-producer...\nI1217 08:57:34.427315       1 server.go:64] gRPC server is listening on Unix Socket /etc/kubeedge/datastub/ds.sock",
+    "producer_state": {
+      "Dead": false,
+      "Error": "",
+      "ExitCode": 0,
+      "FinishedAt": "0001-01-01T00:00:00Z",
+      "OOMKilled": false,
+      "Paused": false,
+      "Pid": 3597320,
+      "Restarting": false,
+      "Running": true,
+      "StartedAt": "2026-12-17T08:57:34.273800403Z",
+      "Status": "running"
+    },
+    "registry_requests": [
+      {
+        "path": "/register_producer_address",
+        "query": {},
+        "status": 200,
+        "t": 436
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "device_name": [
+            "sensor-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F13-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 436
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "device_name": [
+            "peer-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F13-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "auxiliary-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F13-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 437
+      },
+      {
+        "path": "/register_producer_address",
+        "query": {},
+        "status": 200,
+        "t": 437
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "app_id": [
+            "display-F13-1"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F13-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F13-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 439
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "sensor-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 441
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "app_id": [
+            "display-F13-1"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F13-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F13-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 468
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "sensor-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 468
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "peer-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 468
+      }
+    ],
+    "requested_app": "display-F13-1",
+    "runtime_query": {
+      "rows": [
+        {
+          "app_id": "display-F13-1",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "temperature"
+          ],
+          "device_name": "peer-F13-1",
+          "device_topic": "event_tick"
+        },
+        {
+          "app_id": "display-F13-1",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "temperature"
+          ],
+          "device_name": "sensor-F13-1",
+          "device_topic": "event_tick"
+        }
+      ],
+      "status": 200
+    },
+    "source_attempts": [
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 1,
+        "t": 434,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 2,
+        "t": 436,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 3,
+        "t": 818,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 4,
+        "t": 819,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 5,
+        "t": 895,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 6,
+        "t": 895,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 7,
+        "t": 972,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 8,
+        "t": 973,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 9,
+        "t": 1049,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 10,
+        "t": 1050,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 11,
+        "t": 1126,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 12,
+        "t": 1127,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 13,
+        "t": 1203,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 14,
+        "t": 1204,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 15,
+        "t": 1280,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 16,
+        "t": 1281,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 17,
+        "t": 1357,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 18,
+        "t": 1358,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 19,
+        "t": 1434,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 20,
+        "t": 1435,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 21,
+        "t": 1511,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 22,
+        "t": 1511,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 23,
+        "t": 1588,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 24,
+        "t": 1588,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 25,
+        "t": 1664,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 26,
+        "t": 1665,
+        "topic": "event_tick"
+      }
+    ],
+    "topic": "event_tick",
+    "trigger_expected": true,
+    "window": [
+      818,
+      1993
+    ],
+    "ws_open": true
+  },
+  "family": "F13",
+  "fault": {
+    "address_query": {
+      "rows": {
+        "device_address": "tcp://172.30.0.2:20000",
+        "device_name": "sensor-F13-1",
+        "device_topic": "event_tick",
+        "last_registered_time": null
+      },
+      "status": 200
+    },
+    "app": "display-F13-1",
+    "consumer_log": "I1217 08:57:32.230872       1 consumer.go:807] datastub-consumer version: 0.3.6, build time: 2026-10-19T06:56:38Z\nI1217 08:57:32.230961       1 consumer.go:808] Configuration loaded successfully, cloud registry URL: http://172.30.0.1:42361, address: 0.0.0.0, port: 9511\nI1217 08:57:32.230984       1 consumer.go:814] Starting datastub-consumer server at 0.0.0.0:9511",
+    "deployed_fixture": [
+      {
+        "app_id": "display-F13-1",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "temperature"
+        ],
+        "device_name": "peer-F13-1",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "display-F13-1",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "temperature"
+        ],
+        "device_name": "sensor-F13-1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "device": "sensor-F13-1",
+    "frames": [
+      {
+        "read_end": "read tcp 127.0.0.1:49172-\u003e127.0.0.1:32800: use of closed network connection",
+        "t": 2122
+      }
+    ],
+    "images": {
+      "consumer": "sha256:7ced7d456d2c6352d0b2ac6bb2b347fb2b480080fed9d90ca1cc1557b6e604ae",
+      "producer": "sha256:8635174f050463f1e1b5c145c7e4414993331bd568ddf66ec2c34768bb4a9442"
+    },
+    "producer_log": "I1217 08:57:31.997148       1 producer.go:24] datastub-producer version: 0.3.6, build time: 2026-10-19\nI1217 08:57:31.997300       1 producer.go:38] Configuration loaded successfully\nI1217 08:57:31.997622       1 producer.go:55] Cloud registry URL: http://172.30.0.1:42361\nI1217 08:57:31.998240       1 producer.go:62] structured PUB worker is listening on tcp://*:20000\nI1217 08:57:31.998258       1 producer.go:62] stream PUB worker is listening on tcp://*:20001\nI1217 08:57:31.998263       1 producer.go:62] lidar PUB worker is listening on tcp://*:20002\nI1217 08:57:31.998269       1 producer.go:64] Starting datastub-producer...\nI1217 08:57:31.998561       1 server.go:64] gRPC server is listening on Unix Socket /etc/kubeedge/datastub/ds.sock",
+    "producer_state": {
+      "Dead": false,
+      "Error": "",
+      "ExitCode": 0,
+      "FinishedAt": "2026-12-17T08:57:32.254596434Z",
+      "OOMKilled": false,
+      "Paused": false,
+      "Pid": 0,
+      "Restarting": false,
+      "Running": false,
+      "StartedAt": "2026-12-17T08:57:31.828266621Z",
+      "Status": "exited"
+    },
+    "registry_requests": [
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "device_name": [
+            "sensor-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F13-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 463
+      },
+      {
+        "path": "/register_producer_address",
+        "query": {},
+        "status": 200,
+        "t": 463
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "device_name": [
+            "peer-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F13-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "auxiliary-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F13-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 464
+      },
+      {
+        "path": "/register_producer_address",
+        "query": {},
+        "status": 200,
+        "t": 464
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "app_id": [
+            "display-F13-1"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F13-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F13-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 586
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "sensor-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 589
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "app_id": [
+            "display-F13-1"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F13-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "display-F13-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F13-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 616
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "peer-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 617
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "sensor-F13-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 617
+      }
+    ],
+    "requested_app": "display-F13-1",
+    "runtime_query": {
+      "rows": [
+        {
+          "app_id": "display-F13-1",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "temperature"
+          ],
+          "device_name": "peer-F13-1",
+          "device_topic": "event_tick"
+        },
+        {
+          "app_id": "display-F13-1",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "temperature"
+          ],
+          "device_name": "sensor-F13-1",
+          "device_topic": "event_tick"
+        }
+      ],
+      "status": 200
+    },
+    "source_attempts": [
+      {
+        "device": "sensor-F13-1",
+        "ok": true,
+        "sequence": 1,
+        "t": 461,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F13-1",
+        "ok": true,
+        "sequence": 2,
+        "t": 463,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 3,
+        "t": 966,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 4,
+        "t": 1042,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 5,
+        "t": 1118,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 6,
+        "t": 1193,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 7,
+        "t": 1268,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 8,
+        "t": 1344,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 9,
+        "t": 1419,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 10,
+        "t": 1495,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 11,
+        "t": 1570,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 12,
+        "t": 1645,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 13,
+        "t": 1721,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F13-1",
+        "error": "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/e5c-860505208/sock/datastub/ds.sock: connect: connection refused\"",
+        "ok": false,
+        "sequence": 14,
+        "t": 1796,
+        "topic": "event_tick"
+      }
+    ],
+    "topic": "event_tick",
+    "trigger_expected": true,
+    "window": [
+      966,
+      2123
+    ],
+    "ws_open": true
+  },
+  "layout": 1,
+  "recorded_utc": "2026-12-17T08:57:36.616659633Z"
+}

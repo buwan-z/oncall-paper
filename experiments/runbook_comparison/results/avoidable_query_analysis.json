@@ -1,0 +1,1292 @@
+{
+  "broad": {
+    "cases": [
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F05",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F01",
+        "queried_outside_certificate": [
+          "source"
+        ]
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F06",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F16",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 7,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F08",
+        "queried_outside_certificate": [
+          "source",
+          "rules",
+          "broker"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F15",
+        "queried_outside_certificate": [
+          "source",
+          "rules",
+          "broker",
+          "mapper",
+          "producer/s1"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F17",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F11",
+        "queried_outside_certificate": [
+          "consumer/s2"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F04",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F14",
+        "queried_outside_certificate": [
+          "source",
+          "rules",
+          "broker",
+          "mapper",
+          "producer/s2"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 2,
+        "correct": true,
+        "family": "F02",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F07",
+        "queried_outside_certificate": [
+          "source",
+          "rules"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F12",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 8,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F10",
+        "queried_outside_certificate": [
+          "source",
+          "rules",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F13",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F03",
+        "queried_outside_certificate": [
+          "source"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F09",
+        "queried_outside_certificate": []
+      }
+    ],
+    "outside_proof_frequency": {
+      "broker": 4,
+      "consumer": 1,
+      "mapper": 3,
+      "producer": 2,
+      "rules": 5,
+      "source": 7
+    }
+  },
+  "fixed": {
+    "cases": [
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F05",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F01",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 8,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F06",
+        "queried_outside_certificate": [
+          "producer/s2",
+          "consumer/s2",
+          "broker"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F16",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F08",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2",
+          "broker"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F15",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s1",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F17",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F11",
+        "queried_outside_certificate": [
+          "consumer/s2"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F04",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 10,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F14",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 2,
+        "correct": true,
+        "family": "F02",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 7,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F07",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F12",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F10",
+        "queried_outside_certificate": [
+          "rules",
+          "source"
+        ]
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F13",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F03",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F09",
+        "queried_outside_certificate": []
+      }
+    ],
+    "outside_proof_frequency": {
+      "broker": 4,
+      "consumer": 5,
+      "mapper": 2,
+      "producer": 5,
+      "rules": 5,
+      "source": 5
+    }
+  },
+  "no_binding": {
+    "cases": [
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F05",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 4,
+        "correct": false,
+        "family": "F01",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 5,
+        "correct": false,
+        "family": "F06",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F16",
+        "queried_outside_certificate": [
+          "ingress/s1"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 4,
+        "correct": false,
+        "family": "F08",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F15",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s1",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F17",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 3,
+        "correct": false,
+        "family": "F11",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 3,
+        "correct": false,
+        "family": "F04",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 4,
+        "correct": false,
+        "family": "F14",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 2,
+        "correct": false,
+        "family": "F02",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 3,
+        "correct": false,
+        "family": "F07",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F12",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F10",
+        "queried_outside_certificate": [
+          "rules",
+          "source"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 5,
+        "correct": false,
+        "family": "F13",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 4,
+        "correct": false,
+        "family": "F03",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 3,
+        "correct": false,
+        "family": "F09",
+        "queried_outside_certificate": [
+          "ws/s1"
+        ]
+      }
+    ],
+    "outside_proof_frequency": {
+      "broker": 1,
+      "ingress": 1,
+      "mapper": 1,
+      "producer": 1,
+      "rules": 2,
+      "source": 2
+    }
+  },
+  "no_coverage": {
+    "cases": [
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F05",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F01",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F06",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F16",
+        "queried_outside_certificate": [
+          "ingress/s1"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F08",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2",
+          "broker"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F15",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s1",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F17",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F11",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F04",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 10,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F14",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 2,
+        "correct": true,
+        "family": "F02",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 7,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F07",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F12",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F10",
+        "queried_outside_certificate": [
+          "rules",
+          "source"
+        ]
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F13",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F03",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F09",
+        "queried_outside_certificate": []
+      }
+    ],
+    "outside_proof_frequency": {
+      "broker": 3,
+      "consumer": 3,
+      "ingress": 1,
+      "mapper": 2,
+      "producer": 4,
+      "rules": 5,
+      "source": 5
+    }
+  },
+  "scoped": {
+    "cases": [
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F05",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F01",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F06",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F16",
+        "queried_outside_certificate": [
+          "ingress/s1"
+        ]
+      },
+      {
+        "actual": 8,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F08",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "broker"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F15",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s1",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F17",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F11",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F04",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 10,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F14",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "broker",
+          "mapper",
+          "consumer/s2"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 2,
+        "correct": true,
+        "family": "F02",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F07",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F12",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F10",
+        "queried_outside_certificate": [
+          "rules",
+          "source"
+        ]
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F13",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F03",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F09",
+        "queried_outside_certificate": []
+      }
+    ],
+    "outside_proof_frequency": {
+      "broker": 3,
+      "consumer": 1,
+      "ingress": 1,
+      "mapper": 2,
+      "producer": 4,
+      "rules": 5,
+      "source": 5
+    }
+  },
+  "scoped_gate": {
+    "cases": [
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F05",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F01",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F06",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F16",
+        "queried_outside_certificate": [
+          "ingress/s1"
+        ]
+      },
+      {
+        "actual": 8,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F08",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "broker"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F15",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s1",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F17",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F11",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F04",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 10,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F14",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "broker",
+          "mapper",
+          "consumer/s2"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 2,
+        "correct": true,
+        "family": "F02",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F07",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F12",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F10",
+        "queried_outside_certificate": [
+          "rules",
+          "source"
+        ]
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F13",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F03",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F09",
+        "queried_outside_certificate": []
+      }
+    ],
+    "outside_proof_frequency": {
+      "broker": 3,
+      "consumer": 1,
+      "ingress": 1,
+      "mapper": 2,
+      "producer": 4,
+      "rules": 5,
+      "source": 5
+    }
+  },
+  "strong_rule": {
+    "cases": [
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F05",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F01",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F06",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F16",
+        "queried_outside_certificate": [
+          "ingress/s1"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F08",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2",
+          "broker"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F15",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s1",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F17",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F11",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F04",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 10,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F14",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 2,
+        "correct": true,
+        "family": "F02",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 7,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F07",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F12",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F10",
+        "queried_outside_certificate": [
+          "rules",
+          "source"
+        ]
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F13",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F03",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F09",
+        "queried_outside_certificate": []
+      }
+    ],
+    "outside_proof_frequency": {
+      "broker": 3,
+      "consumer": 3,
+      "ingress": 1,
+      "mapper": 2,
+      "producer": 4,
+      "rules": 5,
+      "source": 5
+    }
+  },
+  "strong_rule_gate": {
+    "cases": [
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F05",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F01",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F06",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F16",
+        "queried_outside_certificate": [
+          "ingress/s1"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F08",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2",
+          "broker"
+        ]
+      },
+      {
+        "actual": 9,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F15",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s1",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F17",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F11",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F04",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 10,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F14",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2",
+          "broker",
+          "mapper"
+        ]
+      },
+      {
+        "actual": 2,
+        "certificate_query_lower_bound": 2,
+        "correct": true,
+        "family": "F02",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 7,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F07",
+        "queried_outside_certificate": [
+          "rules",
+          "source",
+          "producer/s2",
+          "consumer/s2"
+        ]
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F12",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 6,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F10",
+        "queried_outside_certificate": [
+          "rules",
+          "source"
+        ]
+      },
+      {
+        "actual": 5,
+        "certificate_query_lower_bound": 5,
+        "correct": true,
+        "family": "F13",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 4,
+        "certificate_query_lower_bound": 4,
+        "correct": true,
+        "family": "F03",
+        "queried_outside_certificate": []
+      },
+      {
+        "actual": 3,
+        "certificate_query_lower_bound": 3,
+        "correct": true,
+        "family": "F09",
+        "queried_outside_certificate": []
+      }
+    ],
+    "outside_proof_frequency": {
+      "broker": 3,
+      "consumer": 3,
+      "ingress": 1,
+      "mapper": 2,
+      "producer": 4,
+      "rules": 5,
+      "source": 5
+    }
+  }
+}

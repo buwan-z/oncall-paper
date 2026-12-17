@@ -1,0 +1,1341 @@
+{
+  "A01": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "source_gap_gt",
+      "threshold": 2.0
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-source",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": [
+            13.471588617,
+            13.523420158,
+            13.575133094,
+            13.627466486,
+            13.678731959,
+            13.729802183,
+            13.780872598,
+            13.831862635,
+            13.882913893,
+            13.934560698,
+            13.985915613,
+            14.037101642,
+            14.087998066,
+            14.140002383,
+            14.192114765,
+            14.243453935,
+            14.294611841,
+            14.345560171,
+            14.396494888,
+            14.447417982,
+            14.498384652,
+            14.549538505,
+            14.601320157,
+            14.652681264,
+            14.703846192,
+            14.755212016,
+            14.806647178,
+            14.858092796,
+            14.909396295,
+            14.960559405,
+            15.011561332,
+            15.062684587,
+            15.113720571,
+            15.164829405,
+            15.216326839,
+            15.267549018,
+            15.318559609,
+            15.369591533,
+            15.420575073,
+            15.473051165,
+            15.524387708999999,
+            15.575416224,
+            15.626202727999999,
+            15.677269697,
+            15.728925073,
+            15.780179689,
+            15.831847944,
+            15.88300622,
+            15.934177153,
+            15.98526343,
+            16.037018001,
+            16.088651612,
+            16.139685227,
+            16.190503847,
+            16.241475165,
+            16.292688169,
+            16.34410217,
+            16.394968398,
+            16.446329543,
+            16.497564773,
+            16.548659408,
+            16.600710489,
+            16.652086974,
+            16.703286682,
+            16.75443867,
+            16.805630537,
+            16.857080197,
+            16.90835631,
+            16.959487206,
+            17.010711238,
+            17.061490663,
+            17.112361555,
+            17.163608069,
+            17.215214344,
+            17.266392982,
+            17.317737061,
+            17.369186964,
+            17.420367466,
+            17.471174025,
+            17.522315393,
+            17.573510785,
+            17.624570452,
+            17.675410324,
+            17.727796547,
+            17.779091303,
+            17.830193784,
+            17.881317715,
+            17.932460481,
+            17.983426511,
+            18.034807474,
+            18.085701552,
+            18.136724112,
+            18.187564446,
+            18.238584931,
+            18.290098983,
+            18.341675563,
+            18.393012253,
+            18.444237948,
+            18.495257167,
+            18.546228234,
+            18.597307802,
+            18.648509254,
+            18.700118218,
+            18.751367329,
+            18.802444512,
+            18.853584644,
+            18.904384161,
+            18.955472568,
+            19.006649422,
+            19.057785854,
+            19.10848674,
+            19.159579335,
+            19.211196262,
+            19.262358219,
+            19.313469592,
+            19.364538851,
+            19.415588236,
+            19.466749204
+          ]
+        }
+      }
+    ]
+  },
+  "A02": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "source_gap_gt",
+      "threshold": 2.0
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "content witnesses only; no absence guarantee"
+        },
+        "id": "e-projected",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": [
+            13.420505837,
+            13.523420158,
+            13.627466486,
+            19.262358219,
+            19.364538851,
+            19.466749204
+          ]
+        }
+      }
+    ]
+  },
+  "A03": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 14.0,
+        "end": 18.0
+      },
+      "type": "source_absent"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "content witnesses only; no absence guarantee"
+        },
+        "id": "e-projected",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": [
+            13.420505837,
+            13.523420158,
+            13.627466486,
+            19.262358219,
+            19.364538851,
+            19.466749204
+          ]
+        }
+      }
+    ]
+  },
+  "A04": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 14.0,
+        "end": 18.0
+      },
+      "type": "source_absent"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-source",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": [
+            13.471588617,
+            13.523420158,
+            13.575133094,
+            13.627466486,
+            13.678731959,
+            13.729802183,
+            13.780872598,
+            13.831862635,
+            13.882913893,
+            13.934560698,
+            13.985915613,
+            14.037101642,
+            14.087998066,
+            14.140002383,
+            14.192114765,
+            14.243453935,
+            14.294611841,
+            14.345560171,
+            14.396494888,
+            14.447417982,
+            14.498384652,
+            14.549538505,
+            14.601320157,
+            14.652681264,
+            14.703846192,
+            14.755212016,
+            14.806647178,
+            14.858092796,
+            14.909396295,
+            14.960559405,
+            15.011561332,
+            15.062684587,
+            15.113720571,
+            15.164829405,
+            15.216326839,
+            15.267549018,
+            15.318559609,
+            15.369591533,
+            15.420575073,
+            15.473051165,
+            15.524387708999999,
+            15.575416224,
+            15.626202727999999,
+            15.677269697,
+            15.728925073,
+            15.780179689,
+            15.831847944,
+            15.88300622,
+            15.934177153,
+            15.98526343,
+            16.037018001,
+            16.088651612,
+            16.139685227,
+            16.190503847,
+            16.241475165,
+            16.292688169,
+            16.34410217,
+            16.394968398,
+            16.446329543,
+            16.497564773,
+            16.548659408,
+            16.600710489,
+            16.652086974,
+            16.703286682,
+            16.75443867,
+            16.805630537,
+            16.857080197,
+            16.90835631,
+            16.959487206,
+            17.010711238,
+            17.061490663,
+            17.112361555,
+            17.163608069,
+            17.215214344,
+            17.266392982,
+            17.317737061,
+            17.369186964,
+            17.420367466,
+            17.471174025,
+            17.522315393,
+            17.573510785,
+            17.624570452,
+            17.675410324,
+            17.727796547,
+            17.779091303,
+            17.830193784,
+            17.881317715,
+            17.932460481,
+            17.983426511,
+            18.034807474,
+            18.085701552,
+            18.136724112,
+            18.187564446,
+            18.238584931,
+            18.290098983,
+            18.341675563,
+            18.393012253,
+            18.444237948,
+            18.495257167,
+            18.546228234,
+            18.597307802,
+            18.648509254,
+            18.700118218,
+            18.751367329,
+            18.802444512,
+            18.853584644,
+            18.904384161,
+            18.955472568,
+            19.006649422,
+            19.057785854,
+            19.10848674,
+            19.159579335,
+            19.211196262,
+            19.262358219,
+            19.313469592,
+            19.364538851,
+            19.415588236,
+            19.466749204
+          ]
+        }
+      }
+    ]
+  },
+  "A05": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "source_absent"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-zero",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": []
+        }
+      }
+    ]
+  },
+  "A06": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "source_absent"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false
+        },
+        "id": "e-zero",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": []
+        }
+      }
+    ]
+  },
+  "A07": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "source_gap_gt",
+      "threshold": 2.0
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-source",
+        "kind": "source_timeline",
+        "observation_point": "client",
+        "data": {
+          "times": [
+            14,
+            18
+          ]
+        }
+      }
+    ]
+  },
+  "A08": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "source_absent"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "different-device",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-zero",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": []
+        }
+      }
+    ]
+  },
+  "A09": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "source_absent"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 0,
+          "end": 1
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-zero",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": []
+        }
+      }
+    ]
+  },
+  "A10": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "source_gap_gt",
+      "threshold": 2.0
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 15,
+          "end": 17
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-source",
+        "kind": "source_timeline",
+        "observation_point": "source_sender",
+        "data": {
+          "times": [
+            15.011561332,
+            15.062684587,
+            15.113720571,
+            15.164829405,
+            15.216326839,
+            15.267549018,
+            15.318559609,
+            15.369591533,
+            15.420575073,
+            15.473051165,
+            15.524387708999999,
+            15.575416224,
+            15.626202727999999,
+            15.677269697,
+            15.728925073,
+            15.780179689,
+            15.831847944,
+            15.88300622,
+            15.934177153,
+            15.98526343,
+            16.037018001,
+            16.088651612,
+            16.139685227,
+            16.190503847,
+            16.241475165,
+            16.292688169,
+            16.34410217,
+            16.394968398,
+            16.446329543,
+            16.497564773,
+            16.548659408,
+            16.600710489,
+            16.652086974,
+            16.703286682,
+            16.75443867,
+            16.805630537,
+            16.857080197,
+            16.90835631,
+            16.959487206
+          ]
+        }
+      }
+    ]
+  },
+  "A11": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "target_received_any"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "projected received sample"
+        },
+        "id": "e-ws",
+        "kind": "ws_message",
+        "observation_point": "client_ws",
+        "data": {
+          "t": 13.472046816,
+          "message_id": "msg-1",
+          "fields": [
+            "sequence",
+            "white"
+          ],
+          "fields_complete": true
+        }
+      }
+    ]
+  },
+  "A12": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "target_received_any"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "unavailable",
+          "attested": false
+        },
+        "id": "e-no-ws",
+        "kind": "ws_timeline",
+        "observation_point": "client_ws",
+        "data": {
+          "times": []
+        }
+      }
+    ]
+  },
+  "A13": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "target_received_any"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true
+        },
+        "id": "e-no-ws",
+        "kind": "ws_timeline",
+        "observation_point": "client_ws",
+        "data": {
+          "times": []
+        }
+      }
+    ]
+  },
+  "A14": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "type": "target_received_any"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "nf-epoch0"
+        },
+        "window": {
+          "start": 13.471556054,
+          "end": 19.517561748
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-reg",
+        "kind": "registry",
+        "observation_point": "control_plane",
+        "data": {
+          "status": 503
+        }
+      }
+    ]
+  },
+  "A15": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "type": "unrequested_fields",
+      "message_id": "msg-2"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "projected received sample"
+        },
+        "id": "e-field-message",
+        "kind": "ws_message",
+        "observation_point": "client_ws",
+        "data": {
+          "t": 1.3944006629999999,
+          "message_id": "msg-2",
+          "fields": [
+            "black",
+            "sequence"
+          ],
+          "fields_complete": true
+        }
+      },
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-contract",
+        "kind": "contract",
+        "observation_point": "session_configuration",
+        "data": {
+          "effective": true,
+          "allowed_fields": [
+            "sequence",
+            "white"
+          ],
+          "basis": "controlled static contract assumption; not measured production version"
+        }
+      }
+    ]
+  },
+  "A16": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "type": "unrequested_fields",
+      "message_id": "msg-2"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "projected received sample"
+        },
+        "id": "e-field-message",
+        "kind": "ws_message",
+        "observation_point": "client_ws",
+        "data": {
+          "t": 1.3944006629999999,
+          "message_id": "msg-2",
+          "fields": [
+            "black",
+            "sequence"
+          ],
+          "fields_complete": true
+        }
+      },
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-contract",
+        "kind": "contract",
+        "observation_point": "session_configuration",
+        "data": {
+          "effective": false,
+          "allowed_fields": [
+            "sequence",
+            "white"
+          ],
+          "basis": "controlled static contract assumption; not measured production version"
+        }
+      }
+    ]
+  },
+  "A17": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "type": "unrequested_fields",
+      "message_id": "msg-2"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "projected received sample"
+        },
+        "id": "e-field-message",
+        "kind": "ws_message",
+        "observation_point": "client_ws",
+        "data": {
+          "t": 1.3944006629999999,
+          "message_id": "msg-2",
+          "fields": [
+            "sequence",
+            "white"
+          ],
+          "fields_complete": true
+        }
+      },
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-contract",
+        "kind": "contract",
+        "observation_point": "session_configuration",
+        "data": {
+          "effective": true,
+          "allowed_fields": [
+            "sequence",
+            "white"
+          ],
+          "basis": "controlled static contract assumption; not measured production version"
+        }
+      }
+    ]
+  },
+  "A18": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "type": "unrequested_fields",
+      "message_id": "msg-2"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "projected received sample"
+        },
+        "id": "e-field-message",
+        "kind": "ws_message",
+        "observation_point": "client_ws",
+        "data": {
+          "t": 1.3944006629999999,
+          "message_id": "msg-2",
+          "fields": [
+            "black",
+            "sequence"
+          ],
+          "fields_complete": true
+        }
+      },
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "old-session"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-contract",
+        "kind": "contract",
+        "observation_point": "session_configuration",
+        "data": {
+          "effective": true,
+          "allowed_fields": [
+            "sequence",
+            "white"
+          ],
+          "basis": "controlled static contract assumption; not measured production version"
+        }
+      }
+    ]
+  },
+  "A19": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "type": "unrequested_fields",
+      "message_id": "msg-2"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "projected received sample"
+        },
+        "id": "e-field-message",
+        "kind": "ws_message",
+        "observation_point": "client_ws",
+        "data": {
+          "t": 1.3944006629999999,
+          "message_id": "msg-2",
+          "fields": [
+            "sequence"
+          ],
+          "fields_complete": false
+        }
+      },
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-contract",
+        "kind": "contract",
+        "observation_point": "session_configuration",
+        "data": {
+          "effective": true,
+          "allowed_fields": [
+            "sequence",
+            "white"
+          ],
+          "basis": "controlled static contract assumption; not measured production version"
+        }
+      }
+    ]
+  },
+  "A20": {
+    "claim": {
+      "scope": "scope-930ab10e5d34",
+      "subject": {
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "type": "unrequested_fields",
+      "message_id": "msg-2"
+    },
+    "evidence": [
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "partial",
+          "attested": false,
+          "basis": "projected received sample"
+        },
+        "id": "e-field-message",
+        "kind": "ws_message",
+        "observation_point": "client_ws",
+        "data": {
+          "t": 1.3944006629999999,
+          "message_id": "msg-2",
+          "fields": [
+            "black",
+            "sequence"
+          ],
+          "fields_complete": true
+        }
+      },
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-contract",
+        "kind": "contract",
+        "observation_point": "session_configuration",
+        "data": {
+          "effective": true,
+          "allowed_fields": [
+            "sequence",
+            "white"
+          ],
+          "basis": "controlled static contract assumption; not measured production version"
+        }
+      },
+      {
+        "scope": "scope-930ab10e5d34",
+        "subject": {
+          "device": "d0",
+          "topic": "event_tick",
+          "session": "a-epoch0"
+        },
+        "window": {
+          "start": 1.2919259269999999,
+          "end": 3.339257308
+        },
+        "coverage": {
+          "mode": "complete",
+          "attested": true,
+          "basis": "controlled sender ledger, not physical-device completeness"
+        },
+        "id": "e-conflicting-contract",
+        "kind": "contract",
+        "observation_point": "session_configuration",
+        "data": {
+          "effective": true,
+          "allowed_fields": [
+            "sequence",
+            "black"
+          ],
+          "basis": "controlled static contract assumption; not measured production version"
+        }
+      }
+    ]
+  }
+}

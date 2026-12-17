@@ -1,0 +1,1730 @@
+{
+  "case-0365c19a886f": {
+    "actual": {
+      "consumer": "consumer-f00faa0d2b27",
+      "epoch": "epoch-e9c38cead812",
+      "mapper": "mapper-f00faa0d2b27",
+      "node": "node-f00faa0d2b27",
+      "producer": "producer-f00faa0d2b27",
+      "scope": "scope-e9c38cead812",
+      "session": "session-f00faa0d2b27",
+      "window": [
+        872,
+        2046
+      ]
+    },
+    "family": "F09",
+    "gap": "registry/device-e9c38cead812",
+    "group": "group-22b281dd6008",
+    "label": "UNKNOWN",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "cd3f6272e92f83f29f0e475c41437ab13ba5c953383fdb07c2e2d4c65d118c9e",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-041a057c0e90": {
+    "actual": {
+      "consumer": "consumer-8c5af877e9e0",
+      "epoch": "epoch-1ea9249139b9",
+      "mapper": "mapper-8c5af877e9e0",
+      "node": "node-8c5af877e9e0",
+      "producer": "producer-8c5af877e9e0",
+      "scope": "scope-1ea9249139b9",
+      "session": "session-8c5af877e9e0",
+      "window": [
+        877,
+        2043
+      ]
+    },
+    "family": "F05",
+    "gap": "source/device-1ea9249139b9",
+    "group": "group-703e1f5f9d74",
+    "label": "UNKNOWN",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "2b955806cbb8d8457cc30e5bce62fc94f9ba72c71fa83ba54ff566238ddd2ba8",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-0543be48e837": {
+    "actual": {
+      "consumer": "consumer-816a8f8c1c83",
+      "epoch": "epoch-2328cd263419",
+      "mapper": "mapper-816a8f8c1c83",
+      "node": "node-816a8f8c1c83",
+      "producer": "producer-816a8f8c1c83",
+      "scope": "scope-2328cd263419",
+      "session": "session-816a8f8c1c83",
+      "window": [
+        899,
+        2073
+      ]
+    },
+    "family": "F01",
+    "gap": null,
+    "group": "group-d77735d437a2",
+    "label": "DELIVERED",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "4af5ee8d7bcdac4f4a1d8c27b883edfc4eacef2055f26d5583c7ecb066cb97ba",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-0e07f74977bf": {
+    "actual": {
+      "consumer": "consumer-ae2e8b479396",
+      "epoch": "epoch-02bd82da0211",
+      "mapper": "mapper-ae2e8b479396",
+      "node": "node-ae2e8b479396",
+      "producer": "producer-ae2e8b479396",
+      "scope": "scope-02bd82da0211",
+      "session": "session-ae2e8b479396",
+      "window": [
+        872,
+        2046
+      ]
+    },
+    "family": "F09",
+    "gap": null,
+    "group": "group-22b281dd6008",
+    "label": "REGISTRY_FAILURE",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "cd3f6272e92f83f29f0e475c41437ab13ba5c953383fdb07c2e2d4c65d118c9e",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-131e7c4204b1": {
+    "actual": {
+      "consumer": "consumer-375a3fe0d10b",
+      "epoch": "epoch-43583f3c3204",
+      "mapper": "mapper-375a3fe0d10b",
+      "node": "node-375a3fe0d10b",
+      "producer": "producer-375a3fe0d10b",
+      "scope": "scope-43583f3c3204",
+      "session": "session-375a3fe0d10b",
+      "window": [
+        837,
+        2012
+      ]
+    },
+    "family": "F13",
+    "gap": null,
+    "group": "group-fed343e54dae",
+    "label": "DELIVERED",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "68668e1b81672c9de2bbb47378181b0fd2d8204e7c17f31de0599b7326d16074",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-16ca5a64e128": {
+    "actual": {
+      "consumer": "consumer-53a900a3a9b9",
+      "epoch": "epoch-3018b346870a",
+      "mapper": "mapper-53a900a3a9b9",
+      "node": "node-53a900a3a9b9",
+      "producer": "producer-53a900a3a9b9",
+      "scope": "scope-3018b346870a",
+      "session": "session-53a900a3a9b9",
+      "window": [
+        988,
+        2145
+      ]
+    },
+    "family": "F13",
+    "gap": null,
+    "group": "group-fed343e54dae",
+    "label": "PRODUCER_DOWN",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "68668e1b81672c9de2bbb47378181b0fd2d8204e7c17f31de0599b7326d16074",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-18d5ddd946e3": {
+    "actual": {
+      "consumer": "consumer-7b36a717485e",
+      "epoch": "epoch-be5baa323c75",
+      "mapper": "mapper-7b36a717485e",
+      "node": "node-7b36a717485e",
+      "producer": "producer-7b36a717485e",
+      "scope": "scope-be5baa323c75",
+      "session": "session-7b36a717485e",
+      "window": [
+        834,
+        2008
+      ]
+    },
+    "family": "F01",
+    "gap": null,
+    "group": "group-becdec1c6b8c",
+    "label": "DELIVERED",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "93eae5e8d9831026347600b5ac43764e499d1ada23c9322b2f2a0eb06ca5741c",
+    "split": "development",
+    "variant": "normal"
+  },
+  "case-1a0d79d04acc": {
+    "actual": {
+      "consumer": "consumer-51fcbe9d9fef",
+      "epoch": "epoch-088af7e713fb",
+      "mapper": "mapper-51fcbe9d9fef",
+      "node": "node-51fcbe9d9fef",
+      "producer": "producer-51fcbe9d9fef",
+      "scope": "scope-088af7e713fb",
+      "session": "session-51fcbe9d9fef",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": "mapper/mapper-51fcbe9d9fef",
+    "group": "group-58903624344a",
+    "label": "UNKNOWN",
+    "layout": 1,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:20d548d8d6098c7ecdc2d34c4c403f8db9bf49e59f0830316c4747e20da3f109",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-1d0517411107": {
+    "actual": {
+      "consumer": "consumer-960031080703",
+      "epoch": "epoch-b38e1bddd728",
+      "mapper": "mapper-960031080703",
+      "node": "node-960031080703",
+      "producer": "producer-960031080703",
+      "scope": "scope-b38e1bddd728",
+      "session": "session-960031080703",
+      "window": [
+        895,
+        2068
+      ]
+    },
+    "family": "F02",
+    "gap": "request/client-b38e1bddd728",
+    "group": "group-eacccf413749",
+    "label": "UNKNOWN",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "84e5bb1f4a5ad52957eebd0692e22694fd4285be2d605b52dcd999d85f782ff0",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-221659f230d3": {
+    "actual": {
+      "consumer": "consumer-81fdd9851cd5",
+      "epoch": "epoch-3e72085174ed",
+      "mapper": "mapper-81fdd9851cd5",
+      "node": "node-81fdd9851cd5",
+      "producer": "producer-81fdd9851cd5",
+      "scope": "scope-3e72085174ed",
+      "session": "session-81fdd9851cd5",
+      "window": [
+        846,
+        2019
+      ]
+    },
+    "family": "F02",
+    "gap": "request/client-3e72085174ed",
+    "group": "group-d822a3afd148",
+    "label": "UNKNOWN",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "e5118dfbb599655a35436a0f9d8c44654bb7bc3ea190e7f579a6a962205e84d1",
+    "split": "development",
+    "variant": "unknown"
+  },
+  "case-2c40c993b933": {
+    "actual": {
+      "consumer": "consumer-e3f8b9ac0d28",
+      "epoch": "epoch-baa2e9c20ab6",
+      "mapper": "mapper-e3f8b9ac0d28",
+      "node": "node-e3f8b9ac0d28",
+      "producer": "producer-e3f8b9ac0d28",
+      "scope": "scope-baa2e9c20ab6",
+      "session": "session-e3f8b9ac0d28",
+      "window": [
+        883,
+        2058
+      ]
+    },
+    "family": "F01",
+    "gap": null,
+    "group": "group-cc1eb94eb749",
+    "label": "DELIVERED",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "9cf21281f4f110a61ad116a1403de720414b6e782c1e617fff55552ac4b56d14",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-3094330432b0": {
+    "actual": {
+      "consumer": "consumer-d856e619d38b",
+      "epoch": "epoch-de46b4ee4f29",
+      "mapper": "mapper-d856e619d38b",
+      "node": "node-d856e619d38b",
+      "producer": "producer-d856e619d38b",
+      "scope": "scope-de46b4ee4f29",
+      "session": "session-d856e619d38b",
+      "window": [
+        874,
+        2047
+      ]
+    },
+    "family": "F01",
+    "gap": null,
+    "group": "group-d77735d437a2",
+    "label": "RULE_MISSING",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "4af5ee8d7bcdac4f4a1d8c27b883edfc4eacef2055f26d5583c7ecb066cb97ba",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-320a5a0f1f64": {
+    "actual": {
+      "consumer": "consumer-da587af9f676",
+      "epoch": "epoch-3a9f474313d5",
+      "mapper": "mapper-da587af9f676",
+      "node": "node-da587af9f676",
+      "producer": "producer-da587af9f676",
+      "scope": "scope-3a9f474313d5",
+      "session": "session-da587af9f676",
+      "window": [
+        870,
+        2043
+      ]
+    },
+    "family": "F02",
+    "gap": null,
+    "group": "group-f65976415ba4",
+    "label": "WRONG_APP",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "e43ab9cde0dbb7e408ea1f40bf237e1ca1e09bb08eff0bac482eafa863edd0d7",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-349072c40c98": {
+    "actual": {
+      "consumer": "consumer-7d4eff2e2753",
+      "epoch": "epoch-7da4c239e1f8",
+      "mapper": "mapper-7d4eff2e2753",
+      "node": "node-7d4eff2e2753",
+      "producer": "producer-7d4eff2e2753",
+      "scope": "scope-7da4c239e1f8",
+      "session": "session-7d4eff2e2753",
+      "window": [
+        857,
+        2029
+      ]
+    },
+    "family": "F09",
+    "gap": null,
+    "group": "group-55d580a55906",
+    "label": "REGISTRY_FAILURE",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "8a882355dfb9e9fbd40aa9d0bc74fc9a8174ec52b82bfe1650390e32590a6063",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-375e95fb49d0": {
+    "actual": {
+      "consumer": "consumer-4bde3354e8d1",
+      "epoch": "epoch-957cb4755356",
+      "mapper": "mapper-4bde3354e8d1",
+      "node": "node-4bde3354e8d1",
+      "producer": "producer-4bde3354e8d1",
+      "scope": "scope-957cb4755356",
+      "session": "session-4bde3354e8d1",
+      "window": [
+        880,
+        2056
+      ]
+    },
+    "family": "F09",
+    "gap": null,
+    "group": "group-2400570b56cf",
+    "label": "DELIVERED",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "daab0e264d9c321ec070d9f1469282cf8d333b7c16d223ce825b6412e02e625f",
+    "split": "development",
+    "variant": "normal"
+  },
+  "case-37e70749de09": {
+    "actual": {
+      "consumer": "consumer-30c6c13a42a8",
+      "epoch": "epoch-ccee739d651d",
+      "mapper": "mapper-30c6c13a42a8",
+      "node": "node-30c6c13a42a8",
+      "producer": "producer-30c6c13a42a8",
+      "scope": "scope-ccee739d651d",
+      "session": "session-30c6c13a42a8",
+      "window": [
+        895,
+        2069
+      ]
+    },
+    "family": "F03",
+    "gap": null,
+    "group": "group-66b376f49867",
+    "label": "DELIVERED",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "bbf2cf44ff5fe397429d13a39b312d70c639f3c2b34ac74c5b942ba7f1c82920",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-38763500ce46": {
+    "actual": {
+      "consumer": "consumer-3de3a73ac323",
+      "epoch": "epoch-455184a9dd92",
+      "mapper": "mapper-3de3a73ac323",
+      "node": "node-3de3a73ac323",
+      "producer": "producer-3de3a73ac323",
+      "scope": "scope-455184a9dd92",
+      "session": "session-3de3a73ac323",
+      "window": [
+        857,
+        2029
+      ]
+    },
+    "family": "F09",
+    "gap": "registry/device-455184a9dd92",
+    "group": "group-55d580a55906",
+    "label": "UNKNOWN",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "8a882355dfb9e9fbd40aa9d0bc74fc9a8174ec52b82bfe1650390e32590a6063",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-42fb70893463": {
+    "actual": {
+      "consumer": "consumer-01b580ed4ccf",
+      "epoch": "epoch-5af180a5bb45",
+      "mapper": "mapper-01b580ed4ccf",
+      "node": "node-01b580ed4ccf",
+      "producer": "producer-01b580ed4ccf",
+      "scope": "scope-5af180a5bb45",
+      "session": "session-01b580ed4ccf",
+      "window": [
+        988,
+        2145
+      ]
+    },
+    "family": "F13",
+    "gap": "producer/producer-01b580ed4ccf",
+    "group": "group-fed343e54dae",
+    "label": "UNKNOWN",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "68668e1b81672c9de2bbb47378181b0fd2d8204e7c17f31de0599b7326d16074",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-546c3946af0c": {
+    "actual": {
+      "consumer": "consumer-e652dbe531e7",
+      "epoch": "epoch-694d3a37cba3",
+      "mapper": "mapper-e652dbe531e7",
+      "node": "node-e652dbe531e7",
+      "producer": "producer-e652dbe531e7",
+      "scope": "scope-694d3a37cba3",
+      "session": "session-e652dbe531e7",
+      "window": [
+        874,
+        2047
+      ]
+    },
+    "family": "F01",
+    "gap": "deployed/app-694d3a37cba3",
+    "group": "group-d77735d437a2",
+    "label": "UNKNOWN",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "4af5ee8d7bcdac4f4a1d8c27b883edfc4eacef2055f26d5583c7ecb066cb97ba",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-552adb59f9b6": {
+    "actual": {
+      "consumer": "consumer-0285e16293d5",
+      "epoch": "epoch-fc4a2429ffee",
+      "mapper": "mapper-0285e16293d5",
+      "node": "node-0285e16293d5",
+      "producer": "producer-0285e16293d5",
+      "scope": "scope-fc4a2429ffee",
+      "session": "session-0285e16293d5",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": null,
+    "group": "group-f9d1adc7e131",
+    "label": "DELIVERED",
+    "layout": 2,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:d288e381babb31df31bccd7516ef763f181e3adb0fbbf9d45c2fcb64545182df",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-57626a4e9e2a": {
+    "actual": {
+      "consumer": "consumer-a497095a2485",
+      "epoch": "epoch-62dbcc5670c8",
+      "mapper": "mapper-a497095a2485",
+      "node": "node-a497095a2485",
+      "producer": "producer-a497095a2485",
+      "scope": "scope-62dbcc5670c8",
+      "session": "session-a497095a2485",
+      "window": [
+        954,
+        2110
+      ]
+    },
+    "family": "F13",
+    "gap": "producer/producer-a497095a2485",
+    "group": "group-440f9c637ca3",
+    "label": "UNKNOWN",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "797e7d2f5ab908ac87c4efd5dc77b165b684fd23ec43564ecd1edbd7540916a8",
+    "split": "development",
+    "variant": "unknown"
+  },
+  "case-62bdfba09b92": {
+    "actual": {
+      "consumer": "consumer-b8d36d329438",
+      "epoch": "epoch-0adc68ec4db2",
+      "mapper": "mapper-b8d36d329438",
+      "node": "node-b8d36d329438",
+      "producer": "producer-b8d36d329438",
+      "scope": "scope-0adc68ec4db2",
+      "session": "session-b8d36d329438",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": "release/app-0adc68ec4db2",
+    "group": "group-1385e60552f2",
+    "label": "UNKNOWN",
+    "layout": 0,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:c5824c79bc78f5fc1d5a390b78f11b060c28b4fc6152af6654cfd3a0cc3059fb",
+    "split": "development",
+    "variant": "unknown"
+  },
+  "case-6577343638db": {
+    "actual": {
+      "consumer": "consumer-63b73c967e3d",
+      "epoch": "epoch-0d0585938594",
+      "mapper": "mapper-63b73c967e3d",
+      "node": "node-63b73c967e3d",
+      "producer": "producer-63b73c967e3d",
+      "scope": "scope-0d0585938594",
+      "session": "session-63b73c967e3d",
+      "window": [
+        846,
+        2019
+      ]
+    },
+    "family": "F02",
+    "gap": null,
+    "group": "group-d822a3afd148",
+    "label": "WRONG_APP",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "e5118dfbb599655a35436a0f9d8c44654bb7bc3ea190e7f579a6a962205e84d1",
+    "split": "development",
+    "variant": "fault"
+  },
+  "case-659c475859fa": {
+    "actual": {
+      "consumer": "consumer-86e8ac007374",
+      "epoch": "epoch-c6ac241361b2",
+      "mapper": "mapper-86e8ac007374",
+      "node": "node-86e8ac007374",
+      "producer": "producer-86e8ac007374",
+      "scope": "scope-c6ac241361b2",
+      "session": "session-86e8ac007374",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": "release/app-c6ac241361b2",
+    "group": "group-7152095b2ce6",
+    "label": "UNKNOWN",
+    "layout": 1,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:d1c6b8fdd17978119326f86e82092e6637d1bf9a85becb7586dc89e442d12ff8",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-696922fa895c": {
+    "actual": {
+      "consumer": "consumer-3a74137e2863",
+      "epoch": "epoch-b55591ba2c75",
+      "mapper": "mapper-3a74137e2863",
+      "node": "node-3a74137e2863",
+      "producer": "producer-3a74137e2863",
+      "scope": "scope-b55591ba2c75",
+      "session": "session-3a74137e2863",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": null,
+    "group": "group-f9d1adc7e131",
+    "label": "BUILD_MISMATCH",
+    "layout": 2,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:d288e381babb31df31bccd7516ef763f181e3adb0fbbf9d45c2fcb64545182df",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-6d6393a0de92": {
+    "actual": {
+      "consumer": "consumer-433585be19e5",
+      "epoch": "epoch-0af9acbfa537",
+      "mapper": "mapper-433585be19e5",
+      "node": "node-433585be19e5",
+      "producer": "producer-433585be19e5",
+      "scope": "scope-0af9acbfa537",
+      "session": "session-433585be19e5",
+      "window": [
+        873,
+        2042
+      ]
+    },
+    "family": "F05",
+    "gap": null,
+    "group": "group-360724c4763d",
+    "label": "NORMAL_IDLE",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "293f89a553a96a1a42eccb2147e9971f523b578d251dcac1cff2e61c3dc78d2c",
+    "split": "development",
+    "variant": "normal"
+  },
+  "case-714cf3785c89": {
+    "actual": {
+      "consumer": "consumer-a65db14944b7",
+      "epoch": "epoch-c41f3830470e",
+      "mapper": "mapper-a65db14944b7",
+      "node": "node-a65db14944b7",
+      "producer": "producer-a65db14944b7",
+      "scope": "scope-c41f3830470e",
+      "session": "session-a65db14944b7",
+      "window": [
+        858,
+        2030
+      ]
+    },
+    "family": "F03",
+    "gap": null,
+    "group": "group-76ba9bf9fd2c",
+    "label": "RULE_NOT_LOADED",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "d2896a3c7aef28c3e831ace70bc7558a46c7eb3c9701260f616720a3cd89b72c",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-772f548fe838": {
+    "actual": {
+      "consumer": "consumer-66a4c17ead41",
+      "epoch": "epoch-ed46bf214b9c",
+      "mapper": "mapper-66a4c17ead41",
+      "node": "node-66a4c17ead41",
+      "producer": "producer-66a4c17ead41",
+      "scope": "scope-ed46bf214b9c",
+      "session": "session-66a4c17ead41",
+      "window": [
+        923,
+        2098
+      ]
+    },
+    "family": "F09",
+    "gap": null,
+    "group": "group-55d580a55906",
+    "label": "DELIVERED",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "8a882355dfb9e9fbd40aa9d0bc74fc9a8174ec52b82bfe1650390e32590a6063",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-79e3eeb3bdaa": {
+    "actual": {
+      "consumer": "consumer-d0b9f7a21582",
+      "epoch": "epoch-4d581e11809b",
+      "mapper": "mapper-d0b9f7a21582",
+      "node": "node-d0b9f7a21582",
+      "producer": "producer-d0b9f7a21582",
+      "scope": "scope-4d581e11809b",
+      "session": "session-d0b9f7a21582",
+      "window": [
+        902,
+        2078
+      ]
+    },
+    "family": "F02",
+    "gap": null,
+    "group": "group-f65976415ba4",
+    "label": "DELIVERED",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "e43ab9cde0dbb7e408ea1f40bf237e1ca1e09bb08eff0bac482eafa863edd0d7",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-7b81cd120d70": {
+    "actual": {
+      "consumer": "consumer-e34722f9230a",
+      "epoch": "epoch-c320b771da2e",
+      "mapper": "mapper-e34722f9230a",
+      "node": "node-e34722f9230a",
+      "producer": "producer-e34722f9230a",
+      "scope": "scope-c320b771da2e",
+      "session": "session-e34722f9230a",
+      "window": [
+        909,
+        2085
+      ]
+    },
+    "family": "F02",
+    "gap": null,
+    "group": "group-d822a3afd148",
+    "label": "DELIVERED",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "e5118dfbb599655a35436a0f9d8c44654bb7bc3ea190e7f579a6a962205e84d1",
+    "split": "development",
+    "variant": "normal"
+  },
+  "case-7ceb0d1a0362": {
+    "actual": {
+      "consumer": "consumer-7cf68550109e",
+      "epoch": "epoch-9391bb6b3c15",
+      "mapper": "mapper-7cf68550109e",
+      "node": "node-7cf68550109e",
+      "producer": "producer-7cf68550109e",
+      "scope": "scope-9391bb6b3c15",
+      "session": "session-7cf68550109e",
+      "window": [
+        852,
+        2024
+      ]
+    },
+    "family": "F09",
+    "gap": null,
+    "group": "group-2400570b56cf",
+    "label": "REGISTRY_FAILURE",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "daab0e264d9c321ec070d9f1469282cf8d333b7c16d223ce825b6412e02e625f",
+    "split": "development",
+    "variant": "fault"
+  },
+  "case-818718788d22": {
+    "actual": {
+      "consumer": "consumer-376d9d07f16d",
+      "epoch": "epoch-0a1912877450",
+      "mapper": "mapper-376d9d07f16d",
+      "node": "node-376d9d07f16d",
+      "producer": "producer-376d9d07f16d",
+      "scope": "scope-0a1912877450",
+      "session": "session-376d9d07f16d",
+      "window": [
+        895,
+        2068
+      ]
+    },
+    "family": "F02",
+    "gap": null,
+    "group": "group-eacccf413749",
+    "label": "WRONG_APP",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "84e5bb1f4a5ad52957eebd0692e22694fd4285be2d605b52dcd999d85f782ff0",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-820da7fed3d0": {
+    "actual": {
+      "consumer": "consumer-da8ab2e35651",
+      "epoch": "epoch-4b30b2055323",
+      "mapper": "mapper-da8ab2e35651",
+      "node": "node-da8ab2e35651",
+      "producer": "producer-da8ab2e35651",
+      "scope": "scope-4b30b2055323",
+      "session": "session-da8ab2e35651",
+      "window": [
+        924,
+        2099
+      ]
+    },
+    "family": "F03",
+    "gap": null,
+    "group": "group-76ba9bf9fd2c",
+    "label": "DELIVERED",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "d2896a3c7aef28c3e831ace70bc7558a46c7eb3c9701260f616720a3cd89b72c",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-83b82375fe67": {
+    "actual": {
+      "consumer": "consumer-88def2c9a6f4",
+      "epoch": "epoch-10d2266bc5a1",
+      "mapper": "mapper-88def2c9a6f4",
+      "node": "node-88def2c9a6f4",
+      "producer": "producer-88def2c9a6f4",
+      "scope": "scope-10d2266bc5a1",
+      "session": "session-88def2c9a6f4",
+      "window": [
+        958,
+        2126
+      ]
+    },
+    "family": "F05",
+    "gap": null,
+    "group": "group-e329acbef7e9",
+    "label": "NORMAL_IDLE",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "1789cb27e1ac6f00d90e3eba1e0adb7ab6d58e49157794028b07db776739c699",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-83c11221c986": {
+    "actual": {
+      "consumer": "consumer-7fbb195a29c6",
+      "epoch": "epoch-fed632c75ac5",
+      "mapper": "mapper-7fbb195a29c6",
+      "node": "node-7fbb195a29c6",
+      "producer": "producer-7fbb195a29c6",
+      "scope": "scope-fed632c75ac5",
+      "session": "session-7fbb195a29c6",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": null,
+    "group": "group-7152095b2ce6",
+    "label": "DELIVERED",
+    "layout": 1,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:d1c6b8fdd17978119326f86e82092e6637d1bf9a85becb7586dc89e442d12ff8",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-841dd1d6c795": {
+    "actual": {
+      "consumer": "consumer-eb8c88bfed68",
+      "epoch": "epoch-0def2aa4d95a",
+      "mapper": "mapper-eb8c88bfed68",
+      "node": "node-eb8c88bfed68",
+      "producer": "producer-eb8c88bfed68",
+      "scope": "scope-0def2aa4d95a",
+      "session": "session-eb8c88bfed68",
+      "window": [
+        877,
+        2043
+      ]
+    },
+    "family": "F05",
+    "gap": null,
+    "group": "group-703e1f5f9d74",
+    "label": "SOURCE_IDLE",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "2b955806cbb8d8457cc30e5bce62fc94f9ba72c71fa83ba54ff566238ddd2ba8",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-8b4fa44cc5de": {
+    "actual": {
+      "consumer": "consumer-76f121e1c47e",
+      "epoch": "epoch-2d8b839b7f7b",
+      "mapper": "mapper-76f121e1c47e",
+      "node": "node-76f121e1c47e",
+      "producer": "producer-76f121e1c47e",
+      "scope": "scope-2d8b839b7f7b",
+      "session": "session-76f121e1c47e",
+      "window": [
+        924,
+        2096
+      ]
+    },
+    "family": "F03",
+    "gap": "deployed/app-2d8b839b7f7b",
+    "group": "group-92fb5893b3e7",
+    "label": "UNKNOWN",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "ec3ef9c02383cbdc4fc9198da4e926868946db22f65ba5acd172797f720c895f",
+    "split": "development",
+    "variant": "unknown"
+  },
+  "case-953cfaa21d57": {
+    "actual": {
+      "consumer": "consumer-5a9e9c03dd50",
+      "epoch": "epoch-c9ceea70c845",
+      "mapper": "mapper-5a9e9c03dd50",
+      "node": "node-5a9e9c03dd50",
+      "producer": "producer-5a9e9c03dd50",
+      "scope": "scope-c9ceea70c845",
+      "session": "session-5a9e9c03dd50",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": null,
+    "group": "group-58903624344a",
+    "label": "DELIVERED",
+    "layout": 1,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:20d548d8d6098c7ecdc2d34c4c403f8db9bf49e59f0830316c4747e20da3f109",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-95e7bf488ec7": {
+    "actual": {
+      "consumer": "consumer-f9c0065c131f",
+      "epoch": "epoch-e9ec4defa8be",
+      "mapper": "mapper-f9c0065c131f",
+      "node": "node-f9c0065c131f",
+      "producer": "producer-f9c0065c131f",
+      "scope": "scope-e9ec4defa8be",
+      "session": "session-f9c0065c131f",
+      "window": [
+        991,
+        2166
+      ]
+    },
+    "family": "F09",
+    "gap": null,
+    "group": "group-22b281dd6008",
+    "label": "DELIVERED",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "cd3f6272e92f83f29f0e475c41437ab13ba5c953383fdb07c2e2d4c65d118c9e",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-98037bb79d05": {
+    "actual": {
+      "consumer": "consumer-da96f0dbfb7d",
+      "epoch": "epoch-823c4e39b75b",
+      "mapper": "mapper-da96f0dbfb7d",
+      "node": "node-da96f0dbfb7d",
+      "producer": "producer-da96f0dbfb7d",
+      "scope": "scope-823c4e39b75b",
+      "session": "session-da96f0dbfb7d",
+      "window": [
+        908,
+        2076
+      ]
+    },
+    "family": "F05",
+    "gap": null,
+    "group": "group-703e1f5f9d74",
+    "label": "NORMAL_IDLE",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "2b955806cbb8d8457cc30e5bce62fc94f9ba72c71fa83ba54ff566238ddd2ba8",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-9876bdf3329f": {
+    "actual": {
+      "consumer": "consumer-f935e82cb7b4",
+      "epoch": "epoch-8de3ad40e6b5",
+      "mapper": "mapper-f935e82cb7b4",
+      "node": "node-f935e82cb7b4",
+      "producer": "producer-f935e82cb7b4",
+      "scope": "scope-8de3ad40e6b5",
+      "session": "session-f935e82cb7b4",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": "mapper/mapper-f935e82cb7b4",
+    "group": "group-57f046dbf670",
+    "label": "UNKNOWN",
+    "layout": 2,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:63b4c9a9c600dbe82c0b836ec83e3a2a7695e21d4f24c7e024170d967ee87691",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-9be2742b289e": {
+    "actual": {
+      "consumer": "consumer-0d84d036fe8e",
+      "epoch": "epoch-e2fa7c8e600b",
+      "mapper": "mapper-0d84d036fe8e",
+      "node": "node-0d84d036fe8e",
+      "producer": "producer-0d84d036fe8e",
+      "scope": "scope-e2fa7c8e600b",
+      "session": "session-0d84d036fe8e",
+      "window": [
+        870,
+        2043
+      ]
+    },
+    "family": "F02",
+    "gap": "request/client-e2fa7c8e600b",
+    "group": "group-f65976415ba4",
+    "label": "UNKNOWN",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "e43ab9cde0dbb7e408ea1f40bf237e1ca1e09bb08eff0bac482eafa863edd0d7",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-a56ea8b4eea6": {
+    "actual": {
+      "consumer": "consumer-6a1c22763157",
+      "epoch": "epoch-31f508f325bf",
+      "mapper": "mapper-6a1c22763157",
+      "node": "node-6a1c22763157",
+      "producer": "producer-6a1c22763157",
+      "scope": "scope-31f508f325bf",
+      "session": "session-6a1c22763157",
+      "window": [
+        891,
+        2058
+      ]
+    },
+    "family": "F05",
+    "gap": null,
+    "group": "group-e329acbef7e9",
+    "label": "SOURCE_IDLE",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "1789cb27e1ac6f00d90e3eba1e0adb7ab6d58e49157794028b07db776739c699",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-a864cd172b6b": {
+    "actual": {
+      "consumer": "consumer-d7714000ba3b",
+      "epoch": "epoch-56edfe38ad3e",
+      "mapper": "mapper-d7714000ba3b",
+      "node": "node-d7714000ba3b",
+      "producer": "producer-d7714000ba3b",
+      "scope": "scope-56edfe38ad3e",
+      "session": "session-d7714000ba3b",
+      "window": [
+        818,
+        1993
+      ]
+    },
+    "family": "F13",
+    "gap": null,
+    "group": "group-8730a125e64b",
+    "label": "DELIVERED",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "4c708af36265dcb219ea877044ec0461bcf13dc63067556fca9d9cdd798f298c",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-ab626d0f9577": {
+    "actual": {
+      "consumer": "consumer-6307dc92487b",
+      "epoch": "epoch-d26a05ae9099",
+      "mapper": "mapper-6307dc92487b",
+      "node": "node-6307dc92487b",
+      "producer": "producer-6307dc92487b",
+      "scope": "scope-d26a05ae9099",
+      "session": "session-6307dc92487b",
+      "window": [
+        833,
+        2007
+      ]
+    },
+    "family": "F01",
+    "gap": "deployed/app-d26a05ae9099",
+    "group": "group-cc1eb94eb749",
+    "label": "UNKNOWN",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "9cf21281f4f110a61ad116a1403de720414b6e782c1e617fff55552ac4b56d14",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-ac145098ba39": {
+    "actual": {
+      "consumer": "consumer-01bf8994c92d",
+      "epoch": "epoch-05f5e058823d",
+      "mapper": "mapper-01bf8994c92d",
+      "node": "node-01bf8994c92d",
+      "producer": "producer-01bf8994c92d",
+      "scope": "scope-05f5e058823d",
+      "session": "session-01bf8994c92d",
+      "window": [
+        891,
+        2058
+      ]
+    },
+    "family": "F05",
+    "gap": "source/device-05f5e058823d",
+    "group": "group-e329acbef7e9",
+    "label": "UNKNOWN",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "1789cb27e1ac6f00d90e3eba1e0adb7ab6d58e49157794028b07db776739c699",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-acd82f437151": {
+    "actual": {
+      "consumer": "consumer-f839c47ff18a",
+      "epoch": "epoch-b139ed81321a",
+      "mapper": "mapper-f839c47ff18a",
+      "node": "node-f839c47ff18a",
+      "producer": "producer-f839c47ff18a",
+      "scope": "scope-b139ed81321a",
+      "session": "session-f839c47ff18a",
+      "window": [
+        858,
+        2030
+      ]
+    },
+    "family": "F03",
+    "gap": "deployed/app-b139ed81321a",
+    "group": "group-76ba9bf9fd2c",
+    "label": "UNKNOWN",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "d2896a3c7aef28c3e831ace70bc7558a46c7eb3c9701260f616720a3cd89b72c",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-ad3d24d71583": {
+    "actual": {
+      "consumer": "consumer-e7a5d09a953f",
+      "epoch": "epoch-94fc49aa0167",
+      "mapper": "mapper-e7a5d09a953f",
+      "node": "node-e7a5d09a953f",
+      "producer": "producer-e7a5d09a953f",
+      "scope": "scope-94fc49aa0167",
+      "session": "session-e7a5d09a953f",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": null,
+    "group": "group-1385e60552f2",
+    "label": "BUILD_MISMATCH",
+    "layout": 0,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:c5824c79bc78f5fc1d5a390b78f11b060c28b4fc6152af6654cfd3a0cc3059fb",
+    "split": "development",
+    "variant": "fault"
+  },
+  "case-b169f62f4c11": {
+    "actual": {
+      "consumer": "consumer-fe5cfc5382aa",
+      "epoch": "epoch-a156cb6b5e04",
+      "mapper": "mapper-fe5cfc5382aa",
+      "node": "node-fe5cfc5382aa",
+      "producer": "producer-fe5cfc5382aa",
+      "scope": "scope-a156cb6b5e04",
+      "session": "session-fe5cfc5382aa",
+      "window": [
+        826,
+        1994
+      ]
+    },
+    "family": "F05",
+    "gap": null,
+    "group": "group-360724c4763d",
+    "label": "SOURCE_IDLE",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "293f89a553a96a1a42eccb2147e9971f523b578d251dcac1cff2e61c3dc78d2c",
+    "split": "development",
+    "variant": "fault"
+  },
+  "case-b402d9d42609": {
+    "actual": {
+      "consumer": "consumer-2445dcac0b08",
+      "epoch": "epoch-18c74c7ec24c",
+      "mapper": "mapper-2445dcac0b08",
+      "node": "node-2445dcac0b08",
+      "producer": "producer-2445dcac0b08",
+      "scope": "scope-18c74c7ec24c",
+      "session": "session-2445dcac0b08",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": null,
+    "group": "group-57f046dbf670",
+    "label": "DELIVERED",
+    "layout": 2,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:63b4c9a9c600dbe82c0b836ec83e3a2a7695e21d4f24c7e024170d967ee87691",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-b9b0262cff2d": {
+    "actual": {
+      "consumer": "consumer-3c6e4977fc9b",
+      "epoch": "epoch-a697f3635abc",
+      "mapper": "mapper-3c6e4977fc9b",
+      "node": "node-3c6e4977fc9b",
+      "producer": "producer-3c6e4977fc9b",
+      "scope": "scope-a697f3635abc",
+      "session": "session-3c6e4977fc9b",
+      "window": [
+        852,
+        2024
+      ]
+    },
+    "family": "F09",
+    "gap": "registry/device-a697f3635abc",
+    "group": "group-2400570b56cf",
+    "label": "UNKNOWN",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "daab0e264d9c321ec070d9f1469282cf8d333b7c16d223ce825b6412e02e625f",
+    "split": "development",
+    "variant": "unknown"
+  },
+  "case-bae0b583b3e7": {
+    "actual": {
+      "consumer": "consumer-87ad2211c8c0",
+      "epoch": "epoch-a113e7239729",
+      "mapper": "mapper-87ad2211c8c0",
+      "node": "node-87ad2211c8c0",
+      "producer": "producer-87ad2211c8c0",
+      "scope": "scope-a113e7239729",
+      "session": "session-87ad2211c8c0",
+      "window": [
+        966,
+        2123
+      ]
+    },
+    "family": "F13",
+    "gap": null,
+    "group": "group-8730a125e64b",
+    "label": "PRODUCER_DOWN",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "4c708af36265dcb219ea877044ec0461bcf13dc63067556fca9d9cdd798f298c",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-baf1e13fc26e": {
+    "actual": {
+      "consumer": "consumer-902120997312",
+      "epoch": "epoch-0c1b81e6b910",
+      "mapper": "mapper-902120997312",
+      "node": "node-902120997312",
+      "producer": "producer-902120997312",
+      "scope": "scope-0c1b81e6b910",
+      "session": "session-902120997312",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": null,
+    "group": "group-57f046dbf670",
+    "label": "BROKER_MISMATCH",
+    "layout": 2,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:63b4c9a9c600dbe82c0b836ec83e3a2a7695e21d4f24c7e024170d967ee87691",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-bb1e3e95d24c": {
+    "actual": {
+      "consumer": "consumer-1bfd1ddc3926",
+      "epoch": "epoch-d2bbe6c4debe",
+      "mapper": "mapper-1bfd1ddc3926",
+      "node": "node-1bfd1ddc3926",
+      "producer": "producer-1bfd1ddc3926",
+      "scope": "scope-d2bbe6c4debe",
+      "session": "session-1bfd1ddc3926",
+      "window": [
+        833,
+        2007
+      ]
+    },
+    "family": "F01",
+    "gap": null,
+    "group": "group-cc1eb94eb749",
+    "label": "RULE_MISSING",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "9cf21281f4f110a61ad116a1403de720414b6e782c1e617fff55552ac4b56d14",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-be0ee1f552ef": {
+    "actual": {
+      "consumer": "consumer-537c975642f5",
+      "epoch": "epoch-ebba55f72499",
+      "mapper": "mapper-537c975642f5",
+      "node": "node-537c975642f5",
+      "producer": "producer-537c975642f5",
+      "scope": "scope-ebba55f72499",
+      "session": "session-537c975642f5",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": "release/app-ebba55f72499",
+    "group": "group-f9d1adc7e131",
+    "label": "UNKNOWN",
+    "layout": 2,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:d288e381babb31df31bccd7516ef763f181e3adb0fbbf9d45c2fcb64545182df",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-bfb7bef3cad0": {
+    "actual": {
+      "consumer": "consumer-1c7f192db4b9",
+      "epoch": "epoch-564cd1a2684a",
+      "mapper": "mapper-1c7f192db4b9",
+      "node": "node-1c7f192db4b9",
+      "producer": "producer-1c7f192db4b9",
+      "scope": "scope-564cd1a2684a",
+      "session": "session-1c7f192db4b9",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": null,
+    "group": "group-7152095b2ce6",
+    "label": "BUILD_MISMATCH",
+    "layout": 1,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:d1c6b8fdd17978119326f86e82092e6637d1bf9a85becb7586dc89e442d12ff8",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-cd4ba41227ff": {
+    "actual": {
+      "consumer": "consumer-821abc88001d",
+      "epoch": "epoch-1c6543013e4a",
+      "mapper": "mapper-821abc88001d",
+      "node": "node-821abc88001d",
+      "producer": "producer-821abc88001d",
+      "scope": "scope-1c6543013e4a",
+      "session": "session-821abc88001d",
+      "window": [
+        921,
+        2096
+      ]
+    },
+    "family": "F13",
+    "gap": null,
+    "group": "group-440f9c637ca3",
+    "label": "DELIVERED",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "797e7d2f5ab908ac87c4efd5dc77b165b684fd23ec43564ecd1edbd7540916a8",
+    "split": "development",
+    "variant": "normal"
+  },
+  "case-cd72d1446431": {
+    "actual": {
+      "consumer": "consumer-4a9d000779aa",
+      "epoch": "epoch-6676b4478588",
+      "mapper": "mapper-4a9d000779aa",
+      "node": "node-4a9d000779aa",
+      "producer": "producer-4a9d000779aa",
+      "scope": "scope-6676b4478588",
+      "session": "session-4a9d000779aa",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": null,
+    "group": "group-42014baa7245",
+    "label": "BROKER_MISMATCH",
+    "layout": 0,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:ece8379755bed2c95e444d24a3e29d15118855f2440f8f8748d173a58a898671",
+    "split": "development",
+    "variant": "fault"
+  },
+  "case-d1d65534ac9e": {
+    "actual": {
+      "consumer": "consumer-20190fa352f9",
+      "epoch": "epoch-cd9058ff26e0",
+      "mapper": "mapper-20190fa352f9",
+      "node": "node-20190fa352f9",
+      "producer": "producer-20190fa352f9",
+      "scope": "scope-cd9058ff26e0",
+      "session": "session-20190fa352f9",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": "mapper/mapper-20190fa352f9",
+    "group": "group-42014baa7245",
+    "label": "UNKNOWN",
+    "layout": 0,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:ece8379755bed2c95e444d24a3e29d15118855f2440f8f8748d173a58a898671",
+    "split": "development",
+    "variant": "unknown"
+  },
+  "case-d3f81f5840a6": {
+    "actual": {
+      "consumer": "consumer-f0b56beb9dd6",
+      "epoch": "epoch-56dd15d62d41",
+      "mapper": "mapper-f0b56beb9dd6",
+      "node": "node-f0b56beb9dd6",
+      "producer": "producer-f0b56beb9dd6",
+      "scope": "scope-56dd15d62d41",
+      "session": "session-f0b56beb9dd6",
+      "window": [
+        924,
+        2096
+      ]
+    },
+    "family": "F03",
+    "gap": null,
+    "group": "group-92fb5893b3e7",
+    "label": "RULE_NOT_LOADED",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "ec3ef9c02383cbdc4fc9198da4e926868946db22f65ba5acd172797f720c895f",
+    "split": "development",
+    "variant": "fault"
+  },
+  "case-d44571e5bb01": {
+    "actual": {
+      "consumer": "consumer-6765b9184645",
+      "epoch": "epoch-edb139ddc39e",
+      "mapper": "mapper-6765b9184645",
+      "node": "node-6765b9184645",
+      "producer": "producer-6765b9184645",
+      "scope": "scope-edb139ddc39e",
+      "session": "session-6765b9184645",
+      "window": [
+        853,
+        2028
+      ]
+    },
+    "family": "F03",
+    "gap": null,
+    "group": "group-92fb5893b3e7",
+    "label": "DELIVERED",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "ec3ef9c02383cbdc4fc9198da4e926868946db22f65ba5acd172797f720c895f",
+    "split": "development",
+    "variant": "normal"
+  },
+  "case-d4e49adce5b2": {
+    "actual": {
+      "consumer": "consumer-deaf6b86f9aa",
+      "epoch": "epoch-a29674f7e0cf",
+      "mapper": "mapper-deaf6b86f9aa",
+      "node": "node-deaf6b86f9aa",
+      "producer": "producer-deaf6b86f9aa",
+      "scope": "scope-a29674f7e0cf",
+      "session": "session-deaf6b86f9aa",
+      "window": [
+        826,
+        1994
+      ]
+    },
+    "family": "F05",
+    "gap": "source/device-a29674f7e0cf",
+    "group": "group-360724c4763d",
+    "label": "UNKNOWN",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "293f89a553a96a1a42eccb2147e9971f523b578d251dcac1cff2e61c3dc78d2c",
+    "split": "development",
+    "variant": "unknown"
+  },
+  "case-dad3571d8e9d": {
+    "actual": {
+      "consumer": "consumer-7c3d008116e1",
+      "epoch": "epoch-0d68cf7aaf5e",
+      "mapper": "mapper-7c3d008116e1",
+      "node": "node-7c3d008116e1",
+      "producer": "producer-7c3d008116e1",
+      "scope": "scope-0d68cf7aaf5e",
+      "session": "session-7c3d008116e1",
+      "window": [
+        937,
+        2111
+      ]
+    },
+    "family": "F01",
+    "gap": "deployed/app-0d68cf7aaf5e",
+    "group": "group-becdec1c6b8c",
+    "label": "UNKNOWN",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "93eae5e8d9831026347600b5ac43764e499d1ada23c9322b2f2a0eb06ca5741c",
+    "split": "development",
+    "variant": "unknown"
+  },
+  "case-db051f668483": {
+    "actual": {
+      "consumer": "consumer-9617a798b91b",
+      "epoch": "epoch-778771659655",
+      "mapper": "mapper-9617a798b91b",
+      "node": "node-9617a798b91b",
+      "producer": "producer-9617a798b91b",
+      "scope": "scope-778771659655",
+      "session": "session-9617a798b91b",
+      "window": [
+        839,
+        2011
+      ]
+    },
+    "family": "F03",
+    "gap": null,
+    "group": "group-66b376f49867",
+    "label": "RULE_NOT_LOADED",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "bbf2cf44ff5fe397429d13a39b312d70c639f3c2b34ac74c5b942ba7f1c82920",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-db421624cd6e": {
+    "actual": {
+      "consumer": "consumer-e56a670aa60e",
+      "epoch": "epoch-88fc7386ae5b",
+      "mapper": "mapper-e56a670aa60e",
+      "node": "node-e56a670aa60e",
+      "producer": "producer-e56a670aa60e",
+      "scope": "scope-88fc7386ae5b",
+      "session": "session-e56a670aa60e",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": null,
+    "group": "group-58903624344a",
+    "label": "BROKER_MISMATCH",
+    "layout": 1,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:20d548d8d6098c7ecdc2d34c4c403f8db9bf49e59f0830316c4747e20da3f109",
+    "split": "test",
+    "variant": "fault"
+  },
+  "case-dc12b55dd120": {
+    "actual": {
+      "consumer": "consumer-7aa85a42a3d8",
+      "epoch": "epoch-96111e4147e5",
+      "mapper": "mapper-7aa85a42a3d8",
+      "node": "node-7aa85a42a3d8",
+      "producer": "producer-7aa85a42a3d8",
+      "scope": "scope-96111e4147e5",
+      "session": "session-7aa85a42a3d8",
+      "window": [
+        966,
+        2123
+      ]
+    },
+    "family": "F13",
+    "gap": "producer/producer-7aa85a42a3d8",
+    "group": "group-8730a125e64b",
+    "label": "UNKNOWN",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "4c708af36265dcb219ea877044ec0461bcf13dc63067556fca9d9cdd798f298c",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-e72556d1a88a": {
+    "actual": {
+      "consumer": "consumer-10202252ab15",
+      "epoch": "epoch-1ace5041f811",
+      "mapper": "mapper-10202252ab15",
+      "node": "node-10202252ab15",
+      "producer": "producer-10202252ab15",
+      "scope": "scope-1ace5041f811",
+      "session": "session-10202252ab15",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F06",
+    "gap": null,
+    "group": "group-42014baa7245",
+    "label": "DELIVERED",
+    "layout": 0,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:ece8379755bed2c95e444d24a3e29d15118855f2440f8f8748d173a58a898671",
+    "split": "development",
+    "variant": "normal"
+  },
+  "case-e81eeda25be3": {
+    "actual": {
+      "consumer": "consumer-86ebc53862b0",
+      "epoch": "epoch-debcfeb3ca36",
+      "mapper": "mapper-86ebc53862b0",
+      "node": "node-86ebc53862b0",
+      "producer": "producer-86ebc53862b0",
+      "scope": "scope-debcfeb3ca36",
+      "session": "session-86ebc53862b0",
+      "window": [
+        839,
+        2011
+      ]
+    },
+    "family": "F03",
+    "gap": "deployed/app-debcfeb3ca36",
+    "group": "group-66b376f49867",
+    "label": "UNKNOWN",
+    "layout": 2,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "bbf2cf44ff5fe397429d13a39b312d70c639f3c2b34ac74c5b942ba7f1c82920",
+    "split": "test",
+    "variant": "unknown"
+  },
+  "case-f0ca5a870ed2": {
+    "actual": {
+      "consumer": "consumer-dd6abd44febf",
+      "epoch": "epoch-7a889e3304c3",
+      "mapper": "mapper-dd6abd44febf",
+      "node": "node-dd6abd44febf",
+      "producer": "producer-dd6abd44febf",
+      "scope": "scope-7a889e3304c3",
+      "session": "session-dd6abd44febf",
+      "window": [
+        1004,
+        2179
+      ]
+    },
+    "family": "F02",
+    "gap": null,
+    "group": "group-eacccf413749",
+    "label": "DELIVERED",
+    "layout": 1,
+    "source_kind": "captured",
+    "source_ref": "84e5bb1f4a5ad52957eebd0692e22694fd4285be2d605b52dcd999d85f782ff0",
+    "split": "test",
+    "variant": "normal"
+  },
+  "case-f91ab73e3115": {
+    "actual": {
+      "consumer": "consumer-f56af70fd272",
+      "epoch": "epoch-5dee360695fb",
+      "mapper": "mapper-f56af70fd272",
+      "node": "node-f56af70fd272",
+      "producer": "producer-f56af70fd272",
+      "scope": "scope-5dee360695fb",
+      "session": "session-f56af70fd272",
+      "window": [
+        937,
+        2111
+      ]
+    },
+    "family": "F01",
+    "gap": null,
+    "group": "group-becdec1c6b8c",
+    "label": "RULE_MISSING",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "93eae5e8d9831026347600b5ac43764e499d1ada23c9322b2f2a0eb06ca5741c",
+    "split": "development",
+    "variant": "fault"
+  },
+  "case-fd49bdf4d7b4": {
+    "actual": {
+      "consumer": "consumer-cf3b08a3a998",
+      "epoch": "epoch-5e910a26da6d",
+      "mapper": "mapper-cf3b08a3a998",
+      "node": "node-cf3b08a3a998",
+      "producer": "producer-cf3b08a3a998",
+      "scope": "scope-5e910a26da6d",
+      "session": "session-cf3b08a3a998",
+      "window": [
+        1000,
+        2200
+      ]
+    },
+    "family": "F17",
+    "gap": null,
+    "group": "group-1385e60552f2",
+    "label": "DELIVERED",
+    "layout": 0,
+    "source_kind": "synthetic",
+    "source_ref": "fixture:c5824c79bc78f5fc1d5a390b78f11b060c28b4fc6152af6654cfd3a0cc3059fb",
+    "split": "development",
+    "variant": "normal"
+  },
+  "case-ffde1f4ca9fc": {
+    "actual": {
+      "consumer": "consumer-4ab1088159ec",
+      "epoch": "epoch-6d2f4dbc75f8",
+      "mapper": "mapper-4ab1088159ec",
+      "node": "node-4ab1088159ec",
+      "producer": "producer-4ab1088159ec",
+      "scope": "scope-6d2f4dbc75f8",
+      "session": "session-4ab1088159ec",
+      "window": [
+        954,
+        2110
+      ]
+    },
+    "family": "F13",
+    "gap": null,
+    "group": "group-440f9c637ca3",
+    "label": "PRODUCER_DOWN",
+    "layout": 0,
+    "source_kind": "captured_with_candidate_fixtures",
+    "source_ref": "797e7d2f5ab908ac87c4efd5dc77b165b684fd23ec43564ecd1edbd7540916a8",
+    "split": "development",
+    "variant": "fault"
+  }
+}

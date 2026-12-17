@@ -1,0 +1,67 @@
+{
+  "id": "combined_mode",
+  "title": "filtered+raw 模式内容核对",
+  "order": 12,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "content",
+  "condition": {
+    "path": "session.mode",
+    "equals": "filtered+raw"
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule",
+      "ws",
+      "source"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": []
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": [
+        "session"
+      ]
+    },
+    {
+      "id": "ws",
+      "tool": "ws",
+      "requires": [
+        "session"
+      ]
+    },
+    {
+      "id": "source",
+      "tool": "source",
+      "requires": [
+        "session"
+      ]
+    },
+    {
+      "id": "policy",
+      "tool": "field_policy",
+      "requires": [
+        "rule"
+      ],
+      "when": {
+        "path": "rule.has_exclusions",
+        "equals": true
+      }
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "original_file": "/home/buwan/oncall-paper/experiments/evidence_organization_e3/fixtures/cases.json",
+  "original_sha256": "e4798ecdee85cb39b9799c92f726a889e020505df52e8b9e5410a9f5ebb1d1ae",
+  "origins": [
+    {
+      "id": "A01",
+      "source_kind": "historical_controlled_sender_replay"
+    },
+    {
+      "id": "A02",
+      "source_kind": "historical_projected_witnesses"
+    },
+    {
+      "id": "A03",
+      "source_kind": "historical_projected_witnesses"
+    },
+    {
+      "id": "A04",
+      "source_kind": "historical_controlled_sender_replay"
+    },
+    {
+      "id": "A05",
+      "source_kind": "synthetic_complete_zero_window"
+    },
+    {
+      "id": "A06",
+      "source_kind": "synthetic_incomplete_zero_window"
+    },
+    {
+      "id": "A07",
+      "source_kind": "synthetic_wrong_observation_point"
+    },
+    {
+      "id": "A08",
+      "source_kind": "synthetic_wrong_device"
+    },
+    {
+      "id": "A09",
+      "source_kind": "synthetic_stale_window"
+    },
+    {
+      "id": "A10",
+      "source_kind": "synthetic_partial_window_coverage"
+    },
+    {
+      "id": "A11",
+      "source_kind": "historical_projected_ws_sample"
+    },
+    {
+      "id": "A12",
+      "source_kind": "synthetic_unavailable_ws"
+    },
+    {
+      "id": "A13",
+      "source_kind": "synthetic_complete_no_reception"
+    },
+    {
+      "id": "A14",
+      "source_kind": "historical_control_error_cannot_prove_reception"
+    },
+    {
+      "id": "A15",
+      "source_kind": "historical_field_counterexample_conditional_static_contract"
+    },
+    {
+      "id": "A16",
+      "source_kind": "synthetic_unknown_effective_contract"
+    },
+    {
+      "id": "A17",
+      "source_kind": "synthetic_matching_message"
+    },
+    {
+      "id": "A18",
+      "source_kind": "synthetic_other_session_contract"
+    },
+    {
+      "id": "A19",
+      "source_kind": "synthetic_partial_field_projection"
+    },
+    {
+      "id": "A20",
+      "source_kind": "synthetic_conflicting_effective_contracts"
+    },
+    {
+      "id": "B01",
+      "source_kind": "historical_source_two_claims"
+    },
+    {
+      "id": "B02",
+      "source_kind": "historical_source_and_ws"
+    },
+    {
+      "id": "B03",
+      "source_kind": "historical_field_counterexample_conditional_static_contract"
+    },
+    {
+      "id": "B04",
+      "source_kind": "synthetic_unknown_effective_contract"
+    },
+    {
+      "id": "B05",
+      "source_kind": "synthetic_conflicting_effective_contracts"
+    },
+    {
+      "id": "B06",
+      "source_kind": "synthetic_zero_source"
+    },
+    {
+      "id": "B07",
+      "source_kind": "projected_history_without_complete_coverage"
+    },
+    {
+      "id": "B08",
+      "source_kind": "historical_narrow_window_requires_exact_aggregate"
+    },
+    {
+      "id": "B09",
+      "source_kind": "synthetic_wrong_object"
+    },
+    {
+      "id": "B10",
+      "source_kind": "synthetic_missing_ws_with_source_activity"
+    },
+    {
+      "id": "B11",
+      "source_kind": "synthetic_regular_source_for_payload_scaling"
+    },
+    {
+      "id": "B12",
+      "source_kind": "synthetic_regular_source_for_payload_scaling"
+    }
+  ],
+  "note": "Coverage attestations are controlled-harness assumptions or explicitly synthetic; not LLM-produced completeness claims."
+}

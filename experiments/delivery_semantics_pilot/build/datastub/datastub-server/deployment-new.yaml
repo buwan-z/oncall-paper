@@ -1,0 +1,75 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: datastub-server-new-sa
+  namespace: kubeedge
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: datastub-server-new
+  namespace: kubeedge
+spec:
+  selector:
+    matchLabels:
+      app: datastub-server-new
+  template:
+    metadata:
+      labels:
+        app: datastub-server-new
+    spec:
+      serviceAccountName: datastub-server-new-sa
+      nodeSelector:
+        node-role.kubernetes.io/control-plane: "true"
+      containers:
+      - name: datastub-server-new
+        image: privreg.com:8443/huajuan6848/fdke-datastub-server:0.3.6
+        imagePullPolicy: Always
+        volumeMounts:
+        - name: config
+          mountPath: /app/config.yaml
+          subPath: config.yaml
+      volumes:
+      - name: config
+        configMap:
+          name: datastub-server-new
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: datastub-server-new
+  namespace: kubeedge
+spec:
+  selector:
+    app: datastub-server-new
+  ports:
+  - protocol: TCP
+    port: 7141
+    targetPort: 7141
+    nodePort: 32142
+  type: NodePort
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: datastub-server-new
+rules:
+  - apiGroups: ["devices.kubeedge.io"]
+    resources: ["devices", "devicemodels"]
+    verbs: ["get", "patch", "list", "watch"]
+  - apiGroups: [""]
+    resources: ["configmaps"]
+    verbs: ["get", "update", "patch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: datastub-server-new-rbac
+subjects:
+- kind: ServiceAccount
+  name: datastub-server-new-sa
+  namespace: kubeedge
+roleRef:
+  kind: ClusterRole
+  name: datastub-server-new
+  apiGroup: rbac.authorization.k8s.io

@@ -1,0 +1,155 @@
+{
+  "origins": [
+    {
+      "scope": "scope-930ab10e5d34",
+      "kind": "historical_real_docker_capture",
+      "source_path": "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run02",
+      "files": {
+        "events.json": "b040896624e928761472cb87d07eb45a5f51ebe193ae243da38e83739defc50e",
+        "source_ledger.json": "b33d260b7f99f49cf80a00e7cb1f9eb5568304437e055e39282e72f4e421441b",
+        "registry_requests.json": "6f071148a47c71784918e327649394521c63edc441fcc1c2ead30ecd67961986",
+        "metadata.json": "46dc970b0724f892bcf2fcdd68122159d00bc77761d7e3d6b6b96700e8c9a9ed"
+      },
+      "observed_at": "2026-11-29T14:53:03.288316631Z"
+    },
+    {
+      "scope": "scope-1d6acecb0e8f",
+      "kind": "historical_real_docker_capture",
+      "source_path": "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run03",
+      "files": {
+        "events.json": "a66596087130ae525c064ffc076417487ccb8a61ba683537297d63251f6d8208",
+        "source_ledger.json": "29d59d44d8f9301c7557abbf203c679444cd5fc85a8b2e6b9b58269c6fe6b176",
+        "registry_requests.json": "f45ba63c5481a8d6573c79a4862af001de4a34e2d45ff6cfa9ab8a705c756075",
+        "metadata.json": "d4bf7b27c3fb2d65cccce818ce0609a945eeb0e1058e594e29f5fc4d1f34e47f"
+      },
+      "observed_at": "2026-11-29T14:54:43.274507481Z"
+    },
+    {
+      "scope": "scope-4bce25e8d9f3",
+      "kind": "historical_real_docker_capture",
+      "source_path": "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run04",
+      "files": {
+        "events.json": "b623057af60094b2257bd37bd9e8b833384f9ade066fac53483c3ab2a4117730",
+        "source_ledger.json": "40eb4f0cace7430c3d872205f677d45e2e47f0f68dec3d560268c19819afa55f",
+        "registry_requests.json": "8c1f20202fbfd5d78110e24dbc38c0641871bc7096596a4e3c35fdfe4178b4d5",
+        "metadata.json": "0cd10ff61d18fcbe8ef2feb1334c9336dfee97c8671216d9ba8c6d0ff7a79b6f"
+      },
+      "observed_at": "2026-11-29T14:55:13.911825423Z"
+    },
+    {
+      "scope": "scope-99009ab4c147",
+      "kind": "frozen_cluster_metadata_not_live",
+      "zip_member": "c1_c2_pilot/inputs/snapshot.json",
+      "sha256": "50f4c9e05ee2c64c1a065e3231c8ed4432214fbfa1947d0e750e09d3ed83d7fe",
+      "frozen_date": "2026-10-26"
+    },
+    {
+      "timeout_parameter_document": "/home/buwan/JN-problem/mapper多通道问题/DataStub_v0.3.6辅助资料/results/0.3.5诊断/原因分析.md",
+      "timeout_parameter_document_sha256": "bbe893d57426e3f58b44b16b054af07e84f9743288310b9e5fc3dbe7e9653adc",
+      "scope": "scope-1045b6faecc5",
+      "kind": "historical_client_experiment_with_reconstructed_graph",
+      "source_path": "/home/buwan/JN-problem/mapper多通道问题/DataStub_v0.3.6辅助资料/results/0.3.5诊断/results/summary.json",
+      "source_sha256": "9d9990d9ae759bfc5a377ba6068d3fa4557aa2ccbada8d47d8a2ed971a555b75",
+      "variant": "original",
+      "mapping_note": "application/rule/session identity reconstructed; source timing, connection/error/sample observations copied"
+    },
+    {
+      "timeout_parameter_document": "/home/buwan/JN-problem/mapper多通道问题/DataStub_v0.3.6辅助资料/results/0.3.5诊断/原因分析.md",
+      "timeout_parameter_document_sha256": "bbe893d57426e3f58b44b16b054af07e84f9743288310b9e5fc3dbe7e9653adc",
+      "scope": "scope-9a6ca0d6f146",
+      "kind": "historical_client_experiment_with_reconstructed_graph",
+      "source_path": "/home/buwan/JN-problem/mapper多通道问题/DataStub_v0.3.6辅助资料/results/0.3.5诊断/results/summary.json",
+      "source_sha256": "9d9990d9ae759bfc5a377ba6068d3fa4557aa2ccbada8d47d8a2ed971a555b75",
+      "variant": "continue_on_idle",
+      "mapping_note": "application/rule/session identity reconstructed; source timing, connection/error/sample observations copied"
+    },
+    {
+      "scope": "scope-543725fa6288",
+      "kind": "synthetic_config_uncertainty",
+      "derived_from_scope": "scope-930ab10e5d34"
+    }
+  ],
+  "task_traceability": [
+    {
+      "id": "M01",
+      "scope": "scope-930ab10e5d34",
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "source_kind": "historical_real_capture_replay"
+    },
+    {
+      "id": "M02",
+      "scope": "scope-1d6acecb0e8f",
+      "window": {
+        "start": 1.295451628,
+        "end": 3.29673607
+      },
+      "source_kind": "historical_real_capture_replay"
+    },
+    {
+      "id": "M03",
+      "scope": "scope-4bce25e8d9f3",
+      "window": {
+        "start": 1.312720009,
+        "end": 3.362509115
+      },
+      "source_kind": "historical_real_capture_replay"
+    },
+    {
+      "id": "M04",
+      "scope": "scope-930ab10e5d34",
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "source_kind": "historical_real_capture_replay"
+    },
+    {
+      "id": "M05",
+      "scope": "scope-930ab10e5d34",
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "source_kind": "historical_real_capture_replay"
+    },
+    {
+      "id": "M06",
+      "scope": "scope-1045b6faecc5",
+      "window": {
+        "start": 0,
+        "end": 11
+      },
+      "source_kind": "historical_controlled_client_observations_with_reconstructed_graph"
+    },
+    {
+      "id": "M07",
+      "scope": "scope-9a6ca0d6f146",
+      "window": {
+        "start": 0,
+        "end": 11
+      },
+      "source_kind": "historical_controlled_client_observations_with_reconstructed_graph"
+    },
+    {
+      "id": "M08",
+      "scope": "scope-543725fa6288",
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "source_kind": "synthetic_config_uncertainty_on_historical_capture"
+    },
+    {
+      "id": "M09",
+      "scope": "scope-99009ab4c147",
+      "window": {
+        "start": 0,
+        "end": 11
+      },
+      "source_kind": "frozen_cluster_metadata_only"
+    }
+  ]
+}

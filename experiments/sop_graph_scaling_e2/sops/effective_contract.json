@@ -1,0 +1,44 @@
+{
+  "id": "effective_contract",
+  "title": "声明与实际生效版本核对",
+  "order": 3,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "contract",
+  "condition": null,
+  "evidence_routes": [
+    [
+      "session",
+      "rule"
+    ],
+    [
+      "discovery",
+      "rule"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": []
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": []
+    },
+    {
+      "id": "discovery",
+      "tool": "discovery",
+      "requires": []
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

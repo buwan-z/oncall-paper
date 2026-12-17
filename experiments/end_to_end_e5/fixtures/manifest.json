@@ -1,0 +1,44 @@
+{
+  "artifacts": {
+    "index.json": "bf00f79b0479dc4290567055117bc0f1b5545209dba8e08b102d2b217a7f40b6",
+    "model_sample.json": "5c05b480b5c6a32afae927e600990555ec0c6c09ff4edd6081bcd6c9a46458d0",
+    "observations.json": "f0c997c34a3b17d389a4b38eecfb3ccf450de7c22535d11176fe3311b016ddbb",
+    "reference.json": "8c2b360d767701a8c2ce24f42c24bb65d047c6f90e9d21adb100c7edede3a14a",
+    "tasks.json": "8110f896c39d73e84fd753dd87daeda73489d426e60d6a4dcd105fb1c4ed8623"
+  },
+  "captures": {
+    "captures/F01-0.json": "93eae5e8d9831026347600b5ac43764e499d1ada23c9322b2f2a0eb06ca5741c",
+    "captures/F01-1.json": "9cf21281f4f110a61ad116a1403de720414b6e782c1e617fff55552ac4b56d14",
+    "captures/F01-2.json": "4af5ee8d7bcdac4f4a1d8c27b883edfc4eacef2055f26d5583c7ecb066cb97ba",
+    "captures/F02-0.json": "e5118dfbb599655a35436a0f9d8c44654bb7bc3ea190e7f579a6a962205e84d1",
+    "captures/F02-1.json": "84e5bb1f4a5ad52957eebd0692e22694fd4285be2d605b52dcd999d85f782ff0",
+    "captures/F02-2.json": "e43ab9cde0dbb7e408ea1f40bf237e1ca1e09bb08eff0bac482eafa863edd0d7",
+    "captures/F03-0.json": "ec3ef9c02383cbdc4fc9198da4e926868946db22f65ba5acd172797f720c895f",
+    "captures/F03-1.json": "d2896a3c7aef28c3e831ace70bc7558a46c7eb3c9701260f616720a3cd89b72c",
+    "captures/F03-2.json": "bbf2cf44ff5fe397429d13a39b312d70c639f3c2b34ac74c5b942ba7f1c82920",
+    "captures/F05-0.json": "293f89a553a96a1a42eccb2147e9971f523b578d251dcac1cff2e61c3dc78d2c",
+    "captures/F05-1.json": "1789cb27e1ac6f00d90e3eba1e0adb7ab6d58e49157794028b07db776739c699",
+    "captures/F05-2.json": "2b955806cbb8d8457cc30e5bce62fc94f9ba72c71fa83ba54ff566238ddd2ba8",
+    "captures/F09-0.json": "daab0e264d9c321ec070d9f1469282cf8d333b7c16d223ce825b6412e02e625f",
+    "captures/F09-1.json": "cd3f6272e92f83f29f0e475c41437ab13ba5c953383fdb07c2e2d4c65d118c9e",
+    "captures/F09-2.json": "8a882355dfb9e9fbd40aa9d0bc74fc9a8174ec52b82bfe1650390e32590a6063",
+    "captures/F13-0.json": "797e7d2f5ab908ac87c4efd5dc77b165b684fd23ec43564ecd1edbd7540916a8",
+    "captures/F13-1.json": "4c708af36265dcb219ea877044ec0461bcf13dc63067556fca9d9cdd798f298c",
+    "captures/F13-2.json": "68668e1b81672c9de2bbb47378181b0fd2d8204e7c17f31de0599b7326d16074"
+  },
+  "cases": 72,
+  "groups": 24,
+  "protocol": {
+    "PROTOCOL.md": "890f5c49ffc35b3334314565c0fb81bb0389b0941fda3c56d221869ca5ad6d35",
+    "build_capture.sh": "f14fc45cbd05ef9826fd9288c6171d37d6991dd7a2cc601f5fe3610284101bc8",
+    "capture.go": "0398628def378566485d18075bd36aca1ecbb123eb8ffda7c90f4714f9997ec8",
+    "capture_matrix.py": "7f0801cee212544b38f8aa0f8ca61845d6674423d93219956616b5ef1dd78ca6",
+    "common.py": "85e58674729527d6b41ffec648fe8144501d280f438a17b9eec5f23c88f508a8",
+    "freeze.py": "aebea8603126701f26995198acf0e3da092efe726aac3d9c42b9a0551e5e61fc",
+    "model_run.py": "5cd1ad4c4963be75da66a4efb71e448c24c4f80ce4b1e01422cb24cf0cbdf0ce",
+    "planner.py": "4714814e39e20810ddafc906811eac7051f052b1ab1f08c683cf8752b77670fb",
+    "run.py": "440f53784bf83ff73ca969fd2a9729b42cef23e23bf21e4c9f9b4238f2c65cee",
+    "score.py": "3291892bda5f0952c88e18664e3a3c35048e8d3bf33d97735e95a441dee8d379",
+    "test_e5.py": "a6bcfd28c81ea00e21f5f301128e17a7b1546913a29291a7213482d83941f76b"
+  }
+}

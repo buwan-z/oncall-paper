@@ -1,0 +1,1172 @@
+{
+  "boundary": "direct gRPC, real Producer and Consumer, simulated registry and declared configuration store, Docker status",
+  "control": {
+    "address_query": {
+      "rows": {
+        "device_address": "tcp://172.30.0.2:20000",
+        "device_name": "sensor-F03-1",
+        "device_topic": "event_tick",
+        "last_registered_time": null
+      },
+      "status": 200
+    },
+    "app": "display-F03-1",
+    "consumer_log": "I1217 08:57:16.954990       1 consumer.go:807] datastub-consumer version: 0.3.6, build time: 2026-10-19T06:56:38Z\nI1217 08:57:16.955126       1 consumer.go:808] Configuration loaded successfully, cloud registry URL: http://172.30.0.1:38781, address: 0.0.0.0, port: 9511\nI1217 08:57:16.955173       1 consumer.go:814] Starting datastub-consumer server at 0.0.0.0:9511",
+    "deployed_fixture": [
+      {
+        "app_id": "display-F03-1",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "temperature"
+        ],
+        "device_name": "peer-F03-1",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "display-F03-1",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "temperature"
+        ],
+        "device_name": "sensor-F03-1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "device": "sensor-F03-1",
+    "frames": [
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 6,
+                "temperature": 26
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 5,
+                "temperature": 25
+              },
+              "device_name": "sensor-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1026
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 10,
+                "temperature": 30
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 9,
+                "temperature": 29
+              },
+              "device_name": "sensor-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1180
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 14,
+                "temperature": 34
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 13,
+                "temperature": 33
+              },
+              "device_name": "sensor-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1334
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 18,
+                "temperature": 38
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 17,
+                "temperature": 37
+              },
+              "device_name": "sensor-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1488
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 22,
+                "temperature": 42
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 21,
+                "temperature": 41
+              },
+              "device_name": "sensor-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1642
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 26,
+                "temperature": 46
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            },
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 25,
+                "temperature": 45
+              },
+              "device_name": "sensor-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1796
+      },
+      {
+        "read_end": "read tcp 127.0.0.1:58202-\u003e127.0.0.1:32785: use of closed network connection",
+        "t": 2098
+      }
+    ],
+    "images": {
+      "consumer": "sha256:7ced7d456d2c6352d0b2ac6bb2b347fb2b480080fed9d90ca1cc1557b6e604ae",
+      "producer": "sha256:8635174f050463f1e1b5c145c7e4414993331bd568ddf66ec2c34768bb4a9442"
+    },
+    "producer_log": "I1217 08:57:16.719180       1 producer.go:24] datastub-producer version: 0.3.6, build time: 2026-10-19\nI1217 08:57:16.719338       1 producer.go:38] Configuration loaded successfully\nI1217 08:57:16.719626       1 producer.go:55] Cloud registry URL: http://172.30.0.1:38781\nI1217 08:57:16.720252       1 producer.go:62] structured PUB worker is listening on tcp://*:20000\nI1217 08:57:16.720279       1 producer.go:62] stream PUB worker is listening on tcp://*:20001\nI1217 08:57:16.720283       1 producer.go:62] lidar PUB worker is listening on tcp://*:20002\nI1217 08:57:16.720289       1 producer.go:64] Starting datastub-producer...\nI1217 08:57:16.720601       1 server.go:64] gRPC server is listening on Unix Socket /etc/kubeedge/datastub/ds.sock",
+    "producer_state": {
+      "Dead": false,
+      "Error": "",
+      "ExitCode": 0,
+      "FinishedAt": "0001-01-01T00:00:00Z",
+      "OOMKilled": false,
+      "Paused": false,
+      "Pid": 3589859,
+      "Restarting": false,
+      "Running": true,
+      "StartedAt": "2026-12-17T08:57:16.506877256Z",
+      "Status": "running"
+    },
+    "registry_requests": [
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "device_name": [
+            "sensor-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F03-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 543
+      },
+      {
+        "path": "/register_producer_address",
+        "query": {},
+        "status": 200,
+        "t": 544
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "device_name": [
+            "peer-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F03-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "auxiliary-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F03-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 544
+      },
+      {
+        "path": "/register_producer_address",
+        "query": {},
+        "status": 200,
+        "t": 544
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "app_id": [
+            "display-F03-1"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F03-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F03-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 546
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "sensor-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 548
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "app_id": [
+            "display-F03-1"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F03-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "sensor-F03-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 574
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "sensor-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 574
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "peer-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 575
+      }
+    ],
+    "requested_app": "display-F03-1",
+    "runtime_query": {
+      "rows": [
+        {
+          "app_id": "display-F03-1",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "temperature"
+          ],
+          "device_name": "peer-F03-1",
+          "device_topic": "event_tick"
+        },
+        {
+          "app_id": "display-F03-1",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "temperature"
+          ],
+          "device_name": "sensor-F03-1",
+          "device_topic": "event_tick"
+        }
+      ],
+      "status": 200
+    },
+    "source_attempts": [
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 1,
+        "t": 542,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 2,
+        "t": 544,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 3,
+        "t": 924,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 4,
+        "t": 925,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 5,
+        "t": 1001,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 6,
+        "t": 1002,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 7,
+        "t": 1079,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 8,
+        "t": 1079,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 9,
+        "t": 1155,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 10,
+        "t": 1156,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 11,
+        "t": 1232,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 12,
+        "t": 1233,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 13,
+        "t": 1309,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 14,
+        "t": 1310,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 15,
+        "t": 1386,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 16,
+        "t": 1387,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 17,
+        "t": 1463,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 18,
+        "t": 1464,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 19,
+        "t": 1540,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 20,
+        "t": 1541,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 21,
+        "t": 1617,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 22,
+        "t": 1618,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 23,
+        "t": 1694,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 24,
+        "t": 1695,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 25,
+        "t": 1771,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 26,
+        "t": 1771,
+        "topic": "event_tick"
+      }
+    ],
+    "topic": "event_tick",
+    "trigger_expected": true,
+    "window": [
+      924,
+      2099
+    ],
+    "ws_open": true
+  },
+  "family": "F03",
+  "fault": {
+    "address_query": {
+      "rows": {
+        "device_address": "tcp://172.30.0.2:20000",
+        "device_name": "sensor-F03-1",
+        "device_topic": "event_tick",
+        "last_registered_time": null
+      },
+      "status": 200
+    },
+    "app": "display-F03-1",
+    "consumer_log": "I1217 08:57:14.438446       1 consumer.go:807] datastub-consumer version: 0.3.6, build time: 2026-10-19T06:56:38Z\nI1217 08:57:14.438598       1 consumer.go:808] Configuration loaded successfully, cloud registry URL: http://172.30.0.1:33973, address: 0.0.0.0, port: 9511\nI1217 08:57:14.438654       1 consumer.go:814] Starting datastub-consumer server at 0.0.0.0:9511",
+    "deployed_fixture": [
+      {
+        "app_id": "display-F03-1",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "temperature"
+        ],
+        "device_name": "peer-F03-1",
+        "device_topic": "event_tick"
+      },
+      {
+        "app_id": "display-F03-1",
+        "data_mode": "filtered",
+        "device_fields": [
+          "sequence",
+          "temperature"
+        ],
+        "device_name": "sensor-F03-1",
+        "device_topic": "event_tick"
+      }
+    ],
+    "device": "sensor-F03-1",
+    "frames": [
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 6,
+                "temperature": 26
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 961
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 10,
+                "temperature": 30
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1113
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 14,
+                "temperature": 34
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1268
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 18,
+                "temperature": 38
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1421
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 22,
+                "temperature": 42
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1574
+      },
+      {
+        "frame": {
+          "app_id": "display-F03-1",
+          "data": [
+            {
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 26,
+                "temperature": 46
+              },
+              "device_name": "peer-F03-1",
+              "device_status": "ok",
+              "device_time": "2026-12-17 00:00:00.000",
+              "device_topic": "event_tick",
+              "device_type": 0
+            }
+          ]
+        },
+        "t": 1728
+      },
+      {
+        "read_end": "read tcp 127.0.0.1:38472-\u003e127.0.0.1:32782: use of closed network connection",
+        "t": 2030
+      }
+    ],
+    "images": {
+      "consumer": "sha256:7ced7d456d2c6352d0b2ac6bb2b347fb2b480080fed9d90ca1cc1557b6e604ae",
+      "producer": "sha256:8635174f050463f1e1b5c145c7e4414993331bd568ddf66ec2c34768bb4a9442"
+    },
+    "producer_log": "I1217 08:57:14.189116       1 producer.go:24] datastub-producer version: 0.3.6, build time: 2026-10-19\nI1217 08:57:14.189272       1 producer.go:38] Configuration loaded successfully\nI1217 08:57:14.189487       1 producer.go:55] Cloud registry URL: http://172.30.0.1:33973\nI1217 08:57:14.190120       1 producer.go:62] structured PUB worker is listening on tcp://*:20000\nI1217 08:57:14.190155       1 producer.go:62] stream PUB worker is listening on tcp://*:20001\nI1217 08:57:14.190160       1 producer.go:62] lidar PUB worker is listening on tcp://*:20002\nI1217 08:57:14.190165       1 producer.go:64] Starting datastub-producer...\nI1217 08:57:14.190461       1 server.go:64] gRPC server is listening on Unix Socket /etc/kubeedge/datastub/ds.sock",
+    "producer_state": {
+      "Dead": false,
+      "Error": "",
+      "ExitCode": 0,
+      "FinishedAt": "0001-01-01T00:00:00Z",
+      "OOMKilled": false,
+      "Paused": false,
+      "Pid": 3588749,
+      "Restarting": false,
+      "Running": true,
+      "StartedAt": "2026-12-17T08:57:14.020528218Z",
+      "Status": "running"
+    },
+    "registry_requests": [
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "device_name": [
+            "sensor-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "rows": [],
+        "status": 200,
+        "t": 475
+      },
+      {
+        "path": "/register_producer_address",
+        "query": {},
+        "status": 200,
+        "t": 475
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "device_name": [
+            "peer-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F03-1",
+            "device_topic": "event_tick"
+          },
+          {
+            "app_id": "auxiliary-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F03-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 476
+      },
+      {
+        "path": "/register_producer_address",
+        "query": {},
+        "status": 200,
+        "t": 476
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "app_id": [
+            "display-F03-1"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F03-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 478
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "sensor-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 480
+      },
+      {
+        "path": "/get_consumer_subscriptions",
+        "query": {
+          "app_id": [
+            "display-F03-1"
+          ]
+        },
+        "rows": [
+          {
+            "app_id": "display-F03-1",
+            "data_mode": "filtered",
+            "device_fields": [
+              "sequence",
+              "temperature"
+            ],
+            "device_name": "peer-F03-1",
+            "device_topic": "event_tick"
+          }
+        ],
+        "status": 200,
+        "t": 508
+      },
+      {
+        "path": "/get_producer_address",
+        "query": {
+          "device_name": [
+            "peer-F03-1"
+          ],
+          "device_topic": [
+            "event_tick"
+          ]
+        },
+        "status": 200,
+        "t": 508
+      }
+    ],
+    "requested_app": "display-F03-1",
+    "runtime_query": {
+      "rows": [
+        {
+          "app_id": "display-F03-1",
+          "data_mode": "filtered",
+          "device_fields": [
+            "sequence",
+            "temperature"
+          ],
+          "device_name": "peer-F03-1",
+          "device_topic": "event_tick"
+        }
+      ],
+      "status": 200
+    },
+    "source_attempts": [
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 1,
+        "t": 473,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 2,
+        "t": 475,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 3,
+        "t": 858,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 4,
+        "t": 859,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 5,
+        "t": 935,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 6,
+        "t": 936,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 7,
+        "t": 1011,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 8,
+        "t": 1012,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 9,
+        "t": 1088,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 10,
+        "t": 1088,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 11,
+        "t": 1165,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 12,
+        "t": 1166,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 13,
+        "t": 1242,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 14,
+        "t": 1242,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 15,
+        "t": 1318,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 16,
+        "t": 1319,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 17,
+        "t": 1395,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 18,
+        "t": 1396,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 19,
+        "t": 1472,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 20,
+        "t": 1472,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 21,
+        "t": 1549,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 22,
+        "t": 1549,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 23,
+        "t": 1625,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 24,
+        "t": 1626,
+        "topic": "event_tick"
+      },
+      {
+        "device": "sensor-F03-1",
+        "ok": true,
+        "sequence": 25,
+        "t": 1702,
+        "topic": "event_tick"
+      },
+      {
+        "device": "peer-F03-1",
+        "ok": true,
+        "sequence": 26,
+        "t": 1703,
+        "topic": "event_tick"
+      }
+    ],
+    "topic": "event_tick",
+    "trigger_expected": true,
+    "window": [
+      858,
+      2030
+    ],
+    "ws_open": true
+  },
+  "layout": 1,
+  "recorded_utc": "2026-12-17T08:57:18.940873166Z"
+}

@@ -1,0 +1,35 @@
+{
+  "historical_interface_references": [
+    {
+      "path": "experiments/delivery_semantics_pilot/captures/run03/source_ledger.json",
+      "sha256": "29d59d44d8f9301c7557abbf203c679444cd5fc85a8b2e6b9b58269c6fe6b176"
+    },
+    {
+      "path": "experiments/delivery_semantics_pilot/captures/run03/events.json",
+      "sha256": "a66596087130ae525c064ffc076417487ccb8a61ba683537297d63251f6d8208"
+    },
+    {
+      "path": "experiments/sop_graph_mvp/SCHEMA.md",
+      "sha256": "72c2091c79dad2bbb2d7f542fe047e24b00ddaed04569a43caf06d3529600991"
+    },
+    {
+      "path": "experiments/claim_contract_pilot/contracts.json",
+      "sha256": "4794d2321e14f32a33747147ba5f2a4f2b32652af3f21c6b995fc1dfcca82921"
+    }
+  ],
+  "historical_example": {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "parsed": {
+      "black": 100,
+      "sequence": 1,
+      "white": 10
+    },
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 1
+    }
+  },
+  "usage": "Historical schema/example only. All 288 deployment/event worlds are synthetic; no new real capture.",
+  "gold_independence": "Labels prescribed before graph projection; builder imports no binding or planner implementation."
+}

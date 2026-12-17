@@ -1,0 +1,11 @@
+{
+  "mechanical_cases": 330,
+  "historical_cases": 9,
+  "historical_inputs": {
+    "sop_graph_mvp/graph/business_graph.json": "5adce2f2a878a230da8be0d10c816c5361c78029570f6b8187f35b2f9a39653e",
+    "sop_graph_mvp/fixtures/tasks.json": "7527e8fc8528c8bf0b9c3653447a114823507984782baa7546cb1cfc3b083609",
+    "sop_graph_mvp/fixtures/source_manifest.json": "5ba3ce3efd739546e4f9556c2827ca97e144c6164322eaf72450bb31cb18f0ee",
+    "sop_graph_mvp/engine.py": "4b92443bf40366e7bdff034afee064c046a0a333f10f3b82932eef7a4afbf7ab"
+  },
+  "note": "Synthetic layout interventions and old capture compatibility only; no new live experiment."
+}

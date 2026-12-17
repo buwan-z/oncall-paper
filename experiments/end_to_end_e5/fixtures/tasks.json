@@ -1,0 +1,3410 @@
+{
+  "case-0365c19a886f": {
+    "application": "app-e9c38cead812",
+    "client": "client-e9c38cead812",
+    "device": "device-e9c38cead812",
+    "epoch": "epoch-e9c38cead812",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-f00faa0d2b27",
+          "epoch": "epoch-e9c38cead812",
+          "mapper": "mapper-f00faa0d2b27",
+          "node": "node-f00faa0d2b27",
+          "producer": "producer-f00faa0d2b27",
+          "scope": "scope-e9c38cead812",
+          "session": "session-f00faa0d2b27",
+          "window": [
+            872,
+            2046
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-e9c38cead812 这个时间段看不到设备 device-e9c38cead812 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-e9c38cead812",
+    "topic": "event_tick",
+    "window": [
+      872,
+      2046
+    ]
+  },
+  "case-041a057c0e90": {
+    "application": "app-1ea9249139b9",
+    "client": "client-1ea9249139b9",
+    "device": "device-1ea9249139b9",
+    "epoch": "epoch-1ea9249139b9",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-3e05a38d93f0",
+          "epoch": "epoch-1ea9249139b9",
+          "mapper": "mapper-3e05a38d93f0",
+          "node": "node-3e05a38d93f0",
+          "producer": "producer-3e05a38d93f0",
+          "scope": "scope-1ea9249139b9",
+          "session": "session-3e05a38d93f0",
+          "window": [
+            877,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-5eda5626cc93",
+          "epoch": "epoch-1ea9249139b9",
+          "mapper": "mapper-5eda5626cc93",
+          "node": "node-5eda5626cc93",
+          "producer": "producer-5eda5626cc93",
+          "scope": "scope-a9b24e4f1cab",
+          "session": "session-5eda5626cc93",
+          "window": [
+            877,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-8c5af877e9e0",
+          "epoch": "epoch-1ea9249139b9",
+          "mapper": "mapper-8c5af877e9e0",
+          "node": "node-8c5af877e9e0",
+          "producer": "producer-8c5af877e9e0",
+          "scope": "scope-1ea9249139b9",
+          "session": "session-8c5af877e9e0",
+          "window": [
+            877,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-f6fcb9e706d6",
+          "epoch": "epoch-1ea9249139b9",
+          "mapper": "mapper-f6fcb9e706d6",
+          "node": "node-f6fcb9e706d6",
+          "producer": "producer-f6fcb9e706d6",
+          "scope": "scope-1ea9249139b9",
+          "session": "session-f6fcb9e706d6",
+          "window": [
+            0,
+            877
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-1ea9249139b9 这个时间段看不到设备 device-1ea9249139b9 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-1ea9249139b9",
+    "topic": "event_tick",
+    "window": [
+      877,
+      2043
+    ]
+  },
+  "case-0543be48e837": {
+    "application": "app-2328cd263419",
+    "client": "client-2328cd263419",
+    "device": "device-2328cd263419",
+    "epoch": "epoch-2328cd263419",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-18241f5bbc5e",
+          "epoch": "epoch-2328cd263419",
+          "mapper": "mapper-18241f5bbc5e",
+          "node": "node-18241f5bbc5e",
+          "producer": "producer-18241f5bbc5e",
+          "scope": "scope-2328cd263419",
+          "session": "session-18241f5bbc5e",
+          "window": [
+            0,
+            899
+          ]
+        },
+        {
+          "consumer": "consumer-816a8f8c1c83",
+          "epoch": "epoch-2328cd263419",
+          "mapper": "mapper-816a8f8c1c83",
+          "node": "node-816a8f8c1c83",
+          "producer": "producer-816a8f8c1c83",
+          "scope": "scope-2328cd263419",
+          "session": "session-816a8f8c1c83",
+          "window": [
+            899,
+            2073
+          ]
+        },
+        {
+          "consumer": "consumer-959e9b7ba7f5",
+          "epoch": "epoch-2328cd263419",
+          "mapper": "mapper-959e9b7ba7f5",
+          "node": "node-959e9b7ba7f5",
+          "producer": "producer-959e9b7ba7f5",
+          "scope": "scope-2328cd263419",
+          "session": "session-959e9b7ba7f5",
+          "window": [
+            899,
+            2073
+          ]
+        },
+        {
+          "consumer": "consumer-c22310c5ba46",
+          "epoch": "epoch-2328cd263419",
+          "mapper": "mapper-c22310c5ba46",
+          "node": "node-c22310c5ba46",
+          "producer": "producer-c22310c5ba46",
+          "scope": "scope-a09ce229e3c6",
+          "session": "session-c22310c5ba46",
+          "window": [
+            899,
+            2073
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-2328cd263419 这个时间段看不到设备 device-2328cd263419 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-2328cd263419",
+    "topic": "event_tick",
+    "window": [
+      899,
+      2073
+    ]
+  },
+  "case-0e07f74977bf": {
+    "application": "app-02bd82da0211",
+    "client": "client-02bd82da0211",
+    "device": "device-02bd82da0211",
+    "epoch": "epoch-02bd82da0211",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-ae2e8b479396",
+          "epoch": "epoch-02bd82da0211",
+          "mapper": "mapper-ae2e8b479396",
+          "node": "node-ae2e8b479396",
+          "producer": "producer-ae2e8b479396",
+          "scope": "scope-02bd82da0211",
+          "session": "session-ae2e8b479396",
+          "window": [
+            872,
+            2046
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-02bd82da0211 这个时间段看不到设备 device-02bd82da0211 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-02bd82da0211",
+    "topic": "event_tick",
+    "window": [
+      872,
+      2046
+    ]
+  },
+  "case-131e7c4204b1": {
+    "application": "app-43583f3c3204",
+    "client": "client-43583f3c3204",
+    "device": "device-43583f3c3204",
+    "epoch": "epoch-43583f3c3204",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-18c1506170bb",
+          "epoch": "epoch-43583f3c3204",
+          "mapper": "mapper-18c1506170bb",
+          "node": "node-18c1506170bb",
+          "producer": "producer-18c1506170bb",
+          "scope": "scope-43583f3c3204",
+          "session": "session-18c1506170bb",
+          "window": [
+            0,
+            837
+          ]
+        },
+        {
+          "consumer": "consumer-284a161517a2",
+          "epoch": "epoch-43583f3c3204",
+          "mapper": "mapper-284a161517a2",
+          "node": "node-284a161517a2",
+          "producer": "producer-284a161517a2",
+          "scope": "scope-d79d48eb5470",
+          "session": "session-284a161517a2",
+          "window": [
+            837,
+            2012
+          ]
+        },
+        {
+          "consumer": "consumer-375a3fe0d10b",
+          "epoch": "epoch-43583f3c3204",
+          "mapper": "mapper-375a3fe0d10b",
+          "node": "node-375a3fe0d10b",
+          "producer": "producer-375a3fe0d10b",
+          "scope": "scope-43583f3c3204",
+          "session": "session-375a3fe0d10b",
+          "window": [
+            837,
+            2012
+          ]
+        },
+        {
+          "consumer": "consumer-a71c4a66e132",
+          "epoch": "epoch-43583f3c3204",
+          "mapper": "mapper-a71c4a66e132",
+          "node": "node-a71c4a66e132",
+          "producer": "producer-a71c4a66e132",
+          "scope": "scope-43583f3c3204",
+          "session": "session-a71c4a66e132",
+          "window": [
+            837,
+            2012
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-43583f3c3204 这个时间段看不到设备 device-43583f3c3204 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-43583f3c3204",
+    "topic": "event_tick",
+    "window": [
+      837,
+      2012
+    ]
+  },
+  "case-16ca5a64e128": {
+    "application": "app-3018b346870a",
+    "client": "client-3018b346870a",
+    "device": "device-3018b346870a",
+    "epoch": "epoch-3018b346870a",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-1783ecfb2042",
+          "epoch": "epoch-3018b346870a",
+          "mapper": "mapper-1783ecfb2042",
+          "node": "node-1783ecfb2042",
+          "producer": "producer-1783ecfb2042",
+          "scope": "scope-54b6a803cbc5",
+          "session": "session-1783ecfb2042",
+          "window": [
+            988,
+            2145
+          ]
+        },
+        {
+          "consumer": "consumer-2f911b61d07d",
+          "epoch": "epoch-3018b346870a",
+          "mapper": "mapper-2f911b61d07d",
+          "node": "node-2f911b61d07d",
+          "producer": "producer-2f911b61d07d",
+          "scope": "scope-3018b346870a",
+          "session": "session-2f911b61d07d",
+          "window": [
+            988,
+            2145
+          ]
+        },
+        {
+          "consumer": "consumer-53a900a3a9b9",
+          "epoch": "epoch-3018b346870a",
+          "mapper": "mapper-53a900a3a9b9",
+          "node": "node-53a900a3a9b9",
+          "producer": "producer-53a900a3a9b9",
+          "scope": "scope-3018b346870a",
+          "session": "session-53a900a3a9b9",
+          "window": [
+            988,
+            2145
+          ]
+        },
+        {
+          "consumer": "consumer-aed27b328d24",
+          "epoch": "epoch-3018b346870a",
+          "mapper": "mapper-aed27b328d24",
+          "node": "node-aed27b328d24",
+          "producer": "producer-aed27b328d24",
+          "scope": "scope-3018b346870a",
+          "session": "session-aed27b328d24",
+          "window": [
+            0,
+            988
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-3018b346870a 这个时间段看不到设备 device-3018b346870a 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-3018b346870a",
+    "topic": "event_tick",
+    "window": [
+      988,
+      2145
+    ]
+  },
+  "case-18d5ddd946e3": {
+    "application": "app-be5baa323c75",
+    "client": "client-be5baa323c75",
+    "device": "device-be5baa323c75",
+    "epoch": "epoch-be5baa323c75",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-7b36a717485e",
+          "epoch": "epoch-be5baa323c75",
+          "mapper": "mapper-7b36a717485e",
+          "node": "node-7b36a717485e",
+          "producer": "producer-7b36a717485e",
+          "scope": "scope-be5baa323c75",
+          "session": "session-7b36a717485e",
+          "window": [
+            834,
+            2008
+          ]
+        },
+        {
+          "consumer": "consumer-ed42e8273295",
+          "epoch": "epoch-be5baa323c75",
+          "mapper": "mapper-ed42e8273295",
+          "node": "node-ed42e8273295",
+          "producer": "producer-ed42e8273295",
+          "scope": "scope-be5baa323c75",
+          "session": "session-ed42e8273295",
+          "window": [
+            0,
+            834
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-be5baa323c75 这个时间段看不到设备 device-be5baa323c75 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-be5baa323c75",
+    "topic": "event_tick",
+    "window": [
+      834,
+      2008
+    ]
+  },
+  "case-1a0d79d04acc": {
+    "application": "app-088af7e713fb",
+    "client": "client-088af7e713fb",
+    "device": "device-088af7e713fb",
+    "epoch": "epoch-088af7e713fb",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-51fcbe9d9fef",
+          "epoch": "epoch-088af7e713fb",
+          "mapper": "mapper-51fcbe9d9fef",
+          "node": "node-51fcbe9d9fef",
+          "producer": "producer-51fcbe9d9fef",
+          "scope": "scope-088af7e713fb",
+          "session": "session-51fcbe9d9fef",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-088af7e713fb 这个时间段看不到设备 device-088af7e713fb 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-088af7e713fb",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-1d0517411107": {
+    "application": "app-b38e1bddd728",
+    "client": "client-b38e1bddd728",
+    "device": "device-b38e1bddd728",
+    "epoch": "epoch-b38e1bddd728",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-960031080703",
+          "epoch": "epoch-b38e1bddd728",
+          "mapper": "mapper-960031080703",
+          "node": "node-960031080703",
+          "producer": "producer-960031080703",
+          "scope": "scope-b38e1bddd728",
+          "session": "session-960031080703",
+          "window": [
+            895,
+            2068
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-b38e1bddd728 这个时间段看不到设备 device-b38e1bddd728 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-b38e1bddd728",
+    "topic": "event_tick",
+    "window": [
+      895,
+      2068
+    ]
+  },
+  "case-221659f230d3": {
+    "application": "app-3e72085174ed",
+    "client": "client-3e72085174ed",
+    "device": "device-3e72085174ed",
+    "epoch": "epoch-3e72085174ed",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-4c314cc83a5c",
+          "epoch": "epoch-3e72085174ed",
+          "mapper": "mapper-4c314cc83a5c",
+          "node": "node-4c314cc83a5c",
+          "producer": "producer-4c314cc83a5c",
+          "scope": "scope-3e72085174ed",
+          "session": "session-4c314cc83a5c",
+          "window": [
+            0,
+            846
+          ]
+        },
+        {
+          "consumer": "consumer-81fdd9851cd5",
+          "epoch": "epoch-3e72085174ed",
+          "mapper": "mapper-81fdd9851cd5",
+          "node": "node-81fdd9851cd5",
+          "producer": "producer-81fdd9851cd5",
+          "scope": "scope-3e72085174ed",
+          "session": "session-81fdd9851cd5",
+          "window": [
+            846,
+            2019
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-3e72085174ed 这个时间段看不到设备 device-3e72085174ed 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-3e72085174ed",
+    "topic": "event_tick",
+    "window": [
+      846,
+      2019
+    ]
+  },
+  "case-2c40c993b933": {
+    "application": "app-baa2e9c20ab6",
+    "client": "client-baa2e9c20ab6",
+    "device": "device-baa2e9c20ab6",
+    "epoch": "epoch-baa2e9c20ab6",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-e3f8b9ac0d28",
+          "epoch": "epoch-baa2e9c20ab6",
+          "mapper": "mapper-e3f8b9ac0d28",
+          "node": "node-e3f8b9ac0d28",
+          "producer": "producer-e3f8b9ac0d28",
+          "scope": "scope-baa2e9c20ab6",
+          "session": "session-e3f8b9ac0d28",
+          "window": [
+            883,
+            2058
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-baa2e9c20ab6 这个时间段看不到设备 device-baa2e9c20ab6 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-baa2e9c20ab6",
+    "topic": "event_tick",
+    "window": [
+      883,
+      2058
+    ]
+  },
+  "case-3094330432b0": {
+    "application": "app-de46b4ee4f29",
+    "client": "client-de46b4ee4f29",
+    "device": "device-de46b4ee4f29",
+    "epoch": "epoch-de46b4ee4f29",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-425b7c3cd16c",
+          "epoch": "epoch-de46b4ee4f29",
+          "mapper": "mapper-425b7c3cd16c",
+          "node": "node-425b7c3cd16c",
+          "producer": "producer-425b7c3cd16c",
+          "scope": "scope-de46b4ee4f29",
+          "session": "session-425b7c3cd16c",
+          "window": [
+            0,
+            874
+          ]
+        },
+        {
+          "consumer": "consumer-c56bf5ee6980",
+          "epoch": "epoch-de46b4ee4f29",
+          "mapper": "mapper-c56bf5ee6980",
+          "node": "node-c56bf5ee6980",
+          "producer": "producer-c56bf5ee6980",
+          "scope": "scope-de46b4ee4f29",
+          "session": "session-c56bf5ee6980",
+          "window": [
+            874,
+            2047
+          ]
+        },
+        {
+          "consumer": "consumer-d856e619d38b",
+          "epoch": "epoch-de46b4ee4f29",
+          "mapper": "mapper-d856e619d38b",
+          "node": "node-d856e619d38b",
+          "producer": "producer-d856e619d38b",
+          "scope": "scope-de46b4ee4f29",
+          "session": "session-d856e619d38b",
+          "window": [
+            874,
+            2047
+          ]
+        },
+        {
+          "consumer": "consumer-f1705cee2040",
+          "epoch": "epoch-de46b4ee4f29",
+          "mapper": "mapper-f1705cee2040",
+          "node": "node-f1705cee2040",
+          "producer": "producer-f1705cee2040",
+          "scope": "scope-3daebf4dab61",
+          "session": "session-f1705cee2040",
+          "window": [
+            874,
+            2047
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-de46b4ee4f29 这个时间段看不到设备 device-de46b4ee4f29 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-de46b4ee4f29",
+    "topic": "event_tick",
+    "window": [
+      874,
+      2047
+    ]
+  },
+  "case-320a5a0f1f64": {
+    "application": "app-3a9f474313d5",
+    "client": "client-3a9f474313d5",
+    "device": "device-3a9f474313d5",
+    "epoch": "epoch-3a9f474313d5",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-54645c6829d8",
+          "epoch": "epoch-3a9f474313d5",
+          "mapper": "mapper-54645c6829d8",
+          "node": "node-54645c6829d8",
+          "producer": "producer-54645c6829d8",
+          "scope": "scope-3a9f474313d5",
+          "session": "session-54645c6829d8",
+          "window": [
+            870,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-6de1f5032244",
+          "epoch": "epoch-3a9f474313d5",
+          "mapper": "mapper-6de1f5032244",
+          "node": "node-6de1f5032244",
+          "producer": "producer-6de1f5032244",
+          "scope": "scope-3a9f474313d5",
+          "session": "session-6de1f5032244",
+          "window": [
+            0,
+            870
+          ]
+        },
+        {
+          "consumer": "consumer-da587af9f676",
+          "epoch": "epoch-3a9f474313d5",
+          "mapper": "mapper-da587af9f676",
+          "node": "node-da587af9f676",
+          "producer": "producer-da587af9f676",
+          "scope": "scope-3a9f474313d5",
+          "session": "session-da587af9f676",
+          "window": [
+            870,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-e938e7cd787b",
+          "epoch": "epoch-3a9f474313d5",
+          "mapper": "mapper-e938e7cd787b",
+          "node": "node-e938e7cd787b",
+          "producer": "producer-e938e7cd787b",
+          "scope": "scope-a1e6e6731c83",
+          "session": "session-e938e7cd787b",
+          "window": [
+            870,
+            2043
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-3a9f474313d5 这个时间段看不到设备 device-3a9f474313d5 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-3a9f474313d5",
+    "topic": "event_tick",
+    "window": [
+      870,
+      2043
+    ]
+  },
+  "case-349072c40c98": {
+    "application": "app-7da4c239e1f8",
+    "client": "client-7da4c239e1f8",
+    "device": "device-7da4c239e1f8",
+    "epoch": "epoch-7da4c239e1f8",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-2ee127912604",
+          "epoch": "epoch-7da4c239e1f8",
+          "mapper": "mapper-2ee127912604",
+          "node": "node-2ee127912604",
+          "producer": "producer-2ee127912604",
+          "scope": "scope-890729213d69",
+          "session": "session-2ee127912604",
+          "window": [
+            857,
+            2029
+          ]
+        },
+        {
+          "consumer": "consumer-79c376851c9b",
+          "epoch": "epoch-7da4c239e1f8",
+          "mapper": "mapper-79c376851c9b",
+          "node": "node-79c376851c9b",
+          "producer": "producer-79c376851c9b",
+          "scope": "scope-7da4c239e1f8",
+          "session": "session-79c376851c9b",
+          "window": [
+            857,
+            2029
+          ]
+        },
+        {
+          "consumer": "consumer-7d4eff2e2753",
+          "epoch": "epoch-7da4c239e1f8",
+          "mapper": "mapper-7d4eff2e2753",
+          "node": "node-7d4eff2e2753",
+          "producer": "producer-7d4eff2e2753",
+          "scope": "scope-7da4c239e1f8",
+          "session": "session-7d4eff2e2753",
+          "window": [
+            857,
+            2029
+          ]
+        },
+        {
+          "consumer": "consumer-c07afca44e6f",
+          "epoch": "epoch-7da4c239e1f8",
+          "mapper": "mapper-c07afca44e6f",
+          "node": "node-c07afca44e6f",
+          "producer": "producer-c07afca44e6f",
+          "scope": "scope-7da4c239e1f8",
+          "session": "session-c07afca44e6f",
+          "window": [
+            0,
+            857
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-7da4c239e1f8 这个时间段看不到设备 device-7da4c239e1f8 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-7da4c239e1f8",
+    "topic": "event_tick",
+    "window": [
+      857,
+      2029
+    ]
+  },
+  "case-375e95fb49d0": {
+    "application": "app-957cb4755356",
+    "client": "client-957cb4755356",
+    "device": "device-957cb4755356",
+    "epoch": "epoch-957cb4755356",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-4bde3354e8d1",
+          "epoch": "epoch-957cb4755356",
+          "mapper": "mapper-4bde3354e8d1",
+          "node": "node-4bde3354e8d1",
+          "producer": "producer-4bde3354e8d1",
+          "scope": "scope-957cb4755356",
+          "session": "session-4bde3354e8d1",
+          "window": [
+            880,
+            2056
+          ]
+        },
+        {
+          "consumer": "consumer-f216564f3ef2",
+          "epoch": "epoch-957cb4755356",
+          "mapper": "mapper-f216564f3ef2",
+          "node": "node-f216564f3ef2",
+          "producer": "producer-f216564f3ef2",
+          "scope": "scope-957cb4755356",
+          "session": "session-f216564f3ef2",
+          "window": [
+            0,
+            880
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-957cb4755356 这个时间段看不到设备 device-957cb4755356 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-957cb4755356",
+    "topic": "event_tick",
+    "window": [
+      880,
+      2056
+    ]
+  },
+  "case-37e70749de09": {
+    "application": "app-ccee739d651d",
+    "client": "client-ccee739d651d",
+    "device": "device-ccee739d651d",
+    "epoch": "epoch-ccee739d651d",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-30c6c13a42a8",
+          "epoch": "epoch-ccee739d651d",
+          "mapper": "mapper-30c6c13a42a8",
+          "node": "node-30c6c13a42a8",
+          "producer": "producer-30c6c13a42a8",
+          "scope": "scope-ccee739d651d",
+          "session": "session-30c6c13a42a8",
+          "window": [
+            895,
+            2069
+          ]
+        },
+        {
+          "consumer": "consumer-6dd00f2d82e4",
+          "epoch": "epoch-ccee739d651d",
+          "mapper": "mapper-6dd00f2d82e4",
+          "node": "node-6dd00f2d82e4",
+          "producer": "producer-6dd00f2d82e4",
+          "scope": "scope-ccee739d651d",
+          "session": "session-6dd00f2d82e4",
+          "window": [
+            0,
+            895
+          ]
+        },
+        {
+          "consumer": "consumer-9c1c7e1bb8b9",
+          "epoch": "epoch-ccee739d651d",
+          "mapper": "mapper-9c1c7e1bb8b9",
+          "node": "node-9c1c7e1bb8b9",
+          "producer": "producer-9c1c7e1bb8b9",
+          "scope": "scope-2453d47d281a",
+          "session": "session-9c1c7e1bb8b9",
+          "window": [
+            895,
+            2069
+          ]
+        },
+        {
+          "consumer": "consumer-fc807f090c5d",
+          "epoch": "epoch-ccee739d651d",
+          "mapper": "mapper-fc807f090c5d",
+          "node": "node-fc807f090c5d",
+          "producer": "producer-fc807f090c5d",
+          "scope": "scope-ccee739d651d",
+          "session": "session-fc807f090c5d",
+          "window": [
+            895,
+            2069
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-ccee739d651d 这个时间段看不到设备 device-ccee739d651d 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-ccee739d651d",
+    "topic": "event_tick",
+    "window": [
+      895,
+      2069
+    ]
+  },
+  "case-38763500ce46": {
+    "application": "app-455184a9dd92",
+    "client": "client-455184a9dd92",
+    "device": "device-455184a9dd92",
+    "epoch": "epoch-455184a9dd92",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-00b23d6bfd45",
+          "epoch": "epoch-455184a9dd92",
+          "mapper": "mapper-00b23d6bfd45",
+          "node": "node-00b23d6bfd45",
+          "producer": "producer-00b23d6bfd45",
+          "scope": "scope-3908a907770b",
+          "session": "session-00b23d6bfd45",
+          "window": [
+            857,
+            2029
+          ]
+        },
+        {
+          "consumer": "consumer-3de3a73ac323",
+          "epoch": "epoch-455184a9dd92",
+          "mapper": "mapper-3de3a73ac323",
+          "node": "node-3de3a73ac323",
+          "producer": "producer-3de3a73ac323",
+          "scope": "scope-455184a9dd92",
+          "session": "session-3de3a73ac323",
+          "window": [
+            857,
+            2029
+          ]
+        },
+        {
+          "consumer": "consumer-8866831a431f",
+          "epoch": "epoch-455184a9dd92",
+          "mapper": "mapper-8866831a431f",
+          "node": "node-8866831a431f",
+          "producer": "producer-8866831a431f",
+          "scope": "scope-455184a9dd92",
+          "session": "session-8866831a431f",
+          "window": [
+            0,
+            857
+          ]
+        },
+        {
+          "consumer": "consumer-e404af51d3dd",
+          "epoch": "epoch-455184a9dd92",
+          "mapper": "mapper-e404af51d3dd",
+          "node": "node-e404af51d3dd",
+          "producer": "producer-e404af51d3dd",
+          "scope": "scope-455184a9dd92",
+          "session": "session-e404af51d3dd",
+          "window": [
+            857,
+            2029
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-455184a9dd92 这个时间段看不到设备 device-455184a9dd92 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-455184a9dd92",
+    "topic": "event_tick",
+    "window": [
+      857,
+      2029
+    ]
+  },
+  "case-42fb70893463": {
+    "application": "app-5af180a5bb45",
+    "client": "client-5af180a5bb45",
+    "device": "device-5af180a5bb45",
+    "epoch": "epoch-5af180a5bb45",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-01b580ed4ccf",
+          "epoch": "epoch-5af180a5bb45",
+          "mapper": "mapper-01b580ed4ccf",
+          "node": "node-01b580ed4ccf",
+          "producer": "producer-01b580ed4ccf",
+          "scope": "scope-5af180a5bb45",
+          "session": "session-01b580ed4ccf",
+          "window": [
+            988,
+            2145
+          ]
+        },
+        {
+          "consumer": "consumer-09bc7fc65dcf",
+          "epoch": "epoch-5af180a5bb45",
+          "mapper": "mapper-09bc7fc65dcf",
+          "node": "node-09bc7fc65dcf",
+          "producer": "producer-09bc7fc65dcf",
+          "scope": "scope-675ec07e54ef",
+          "session": "session-09bc7fc65dcf",
+          "window": [
+            988,
+            2145
+          ]
+        },
+        {
+          "consumer": "consumer-bca7347757e8",
+          "epoch": "epoch-5af180a5bb45",
+          "mapper": "mapper-bca7347757e8",
+          "node": "node-bca7347757e8",
+          "producer": "producer-bca7347757e8",
+          "scope": "scope-5af180a5bb45",
+          "session": "session-bca7347757e8",
+          "window": [
+            0,
+            988
+          ]
+        },
+        {
+          "consumer": "consumer-f1da7ebcfd1f",
+          "epoch": "epoch-5af180a5bb45",
+          "mapper": "mapper-f1da7ebcfd1f",
+          "node": "node-f1da7ebcfd1f",
+          "producer": "producer-f1da7ebcfd1f",
+          "scope": "scope-5af180a5bb45",
+          "session": "session-f1da7ebcfd1f",
+          "window": [
+            988,
+            2145
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-5af180a5bb45 这个时间段看不到设备 device-5af180a5bb45 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-5af180a5bb45",
+    "topic": "event_tick",
+    "window": [
+      988,
+      2145
+    ]
+  },
+  "case-546c3946af0c": {
+    "application": "app-694d3a37cba3",
+    "client": "client-694d3a37cba3",
+    "device": "device-694d3a37cba3",
+    "epoch": "epoch-694d3a37cba3",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-09d0c867e3db",
+          "epoch": "epoch-694d3a37cba3",
+          "mapper": "mapper-09d0c867e3db",
+          "node": "node-09d0c867e3db",
+          "producer": "producer-09d0c867e3db",
+          "scope": "scope-d23020fe8321",
+          "session": "session-09d0c867e3db",
+          "window": [
+            874,
+            2047
+          ]
+        },
+        {
+          "consumer": "consumer-70b3555adfe7",
+          "epoch": "epoch-694d3a37cba3",
+          "mapper": "mapper-70b3555adfe7",
+          "node": "node-70b3555adfe7",
+          "producer": "producer-70b3555adfe7",
+          "scope": "scope-694d3a37cba3",
+          "session": "session-70b3555adfe7",
+          "window": [
+            0,
+            874
+          ]
+        },
+        {
+          "consumer": "consumer-a1ed6cba71ad",
+          "epoch": "epoch-694d3a37cba3",
+          "mapper": "mapper-a1ed6cba71ad",
+          "node": "node-a1ed6cba71ad",
+          "producer": "producer-a1ed6cba71ad",
+          "scope": "scope-694d3a37cba3",
+          "session": "session-a1ed6cba71ad",
+          "window": [
+            874,
+            2047
+          ]
+        },
+        {
+          "consumer": "consumer-e652dbe531e7",
+          "epoch": "epoch-694d3a37cba3",
+          "mapper": "mapper-e652dbe531e7",
+          "node": "node-e652dbe531e7",
+          "producer": "producer-e652dbe531e7",
+          "scope": "scope-694d3a37cba3",
+          "session": "session-e652dbe531e7",
+          "window": [
+            874,
+            2047
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-694d3a37cba3 这个时间段看不到设备 device-694d3a37cba3 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-694d3a37cba3",
+    "topic": "event_tick",
+    "window": [
+      874,
+      2047
+    ]
+  },
+  "case-552adb59f9b6": {
+    "application": "app-fc4a2429ffee",
+    "client": "client-fc4a2429ffee",
+    "device": "device-fc4a2429ffee",
+    "epoch": "epoch-fc4a2429ffee",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-0285e16293d5",
+          "epoch": "epoch-fc4a2429ffee",
+          "mapper": "mapper-0285e16293d5",
+          "node": "node-0285e16293d5",
+          "producer": "producer-0285e16293d5",
+          "scope": "scope-fc4a2429ffee",
+          "session": "session-0285e16293d5",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-28aad9b64ba1",
+          "epoch": "epoch-fc4a2429ffee",
+          "mapper": "mapper-28aad9b64ba1",
+          "node": "node-28aad9b64ba1",
+          "producer": "producer-28aad9b64ba1",
+          "scope": "scope-fc4a2429ffee",
+          "session": "session-28aad9b64ba1",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-34f747a11f39",
+          "epoch": "epoch-fc4a2429ffee",
+          "mapper": "mapper-34f747a11f39",
+          "node": "node-34f747a11f39",
+          "producer": "producer-34f747a11f39",
+          "scope": "scope-fc4a2429ffee",
+          "session": "session-34f747a11f39",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-d94a4f5a8105",
+          "epoch": "epoch-fc4a2429ffee",
+          "mapper": "mapper-d94a4f5a8105",
+          "node": "node-d94a4f5a8105",
+          "producer": "producer-d94a4f5a8105",
+          "scope": "scope-34a15a6c8b1f",
+          "session": "session-d94a4f5a8105",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-fc4a2429ffee 这个时间段看不到设备 device-fc4a2429ffee 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-fc4a2429ffee",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-57626a4e9e2a": {
+    "application": "app-62dbcc5670c8",
+    "client": "client-62dbcc5670c8",
+    "device": "device-62dbcc5670c8",
+    "epoch": "epoch-62dbcc5670c8",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-90e06ce45672",
+          "epoch": "epoch-62dbcc5670c8",
+          "mapper": "mapper-90e06ce45672",
+          "node": "node-90e06ce45672",
+          "producer": "producer-90e06ce45672",
+          "scope": "scope-62dbcc5670c8",
+          "session": "session-90e06ce45672",
+          "window": [
+            0,
+            954
+          ]
+        },
+        {
+          "consumer": "consumer-a497095a2485",
+          "epoch": "epoch-62dbcc5670c8",
+          "mapper": "mapper-a497095a2485",
+          "node": "node-a497095a2485",
+          "producer": "producer-a497095a2485",
+          "scope": "scope-62dbcc5670c8",
+          "session": "session-a497095a2485",
+          "window": [
+            954,
+            2110
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-62dbcc5670c8 这个时间段看不到设备 device-62dbcc5670c8 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-62dbcc5670c8",
+    "topic": "event_tick",
+    "window": [
+      954,
+      2110
+    ]
+  },
+  "case-62bdfba09b92": {
+    "application": "app-0adc68ec4db2",
+    "client": "client-0adc68ec4db2",
+    "device": "device-0adc68ec4db2",
+    "epoch": "epoch-0adc68ec4db2",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-b8d36d329438",
+          "epoch": "epoch-0adc68ec4db2",
+          "mapper": "mapper-b8d36d329438",
+          "node": "node-b8d36d329438",
+          "producer": "producer-b8d36d329438",
+          "scope": "scope-0adc68ec4db2",
+          "session": "session-b8d36d329438",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-ec2370a898c0",
+          "epoch": "epoch-0adc68ec4db2",
+          "mapper": "mapper-ec2370a898c0",
+          "node": "node-ec2370a898c0",
+          "producer": "producer-ec2370a898c0",
+          "scope": "scope-0adc68ec4db2",
+          "session": "session-ec2370a898c0",
+          "window": [
+            0,
+            1000
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-0adc68ec4db2 这个时间段看不到设备 device-0adc68ec4db2 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-0adc68ec4db2",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-6577343638db": {
+    "application": "app-0d0585938594",
+    "client": "client-0d0585938594",
+    "device": "device-0d0585938594",
+    "epoch": "epoch-0d0585938594",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-5cd8363d8f49",
+          "epoch": "epoch-0d0585938594",
+          "mapper": "mapper-5cd8363d8f49",
+          "node": "node-5cd8363d8f49",
+          "producer": "producer-5cd8363d8f49",
+          "scope": "scope-0d0585938594",
+          "session": "session-5cd8363d8f49",
+          "window": [
+            0,
+            846
+          ]
+        },
+        {
+          "consumer": "consumer-63b73c967e3d",
+          "epoch": "epoch-0d0585938594",
+          "mapper": "mapper-63b73c967e3d",
+          "node": "node-63b73c967e3d",
+          "producer": "producer-63b73c967e3d",
+          "scope": "scope-0d0585938594",
+          "session": "session-63b73c967e3d",
+          "window": [
+            846,
+            2019
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-0d0585938594 这个时间段看不到设备 device-0d0585938594 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-0d0585938594",
+    "topic": "event_tick",
+    "window": [
+      846,
+      2019
+    ]
+  },
+  "case-659c475859fa": {
+    "application": "app-c6ac241361b2",
+    "client": "client-c6ac241361b2",
+    "device": "device-c6ac241361b2",
+    "epoch": "epoch-c6ac241361b2",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-86e8ac007374",
+          "epoch": "epoch-c6ac241361b2",
+          "mapper": "mapper-86e8ac007374",
+          "node": "node-86e8ac007374",
+          "producer": "producer-86e8ac007374",
+          "scope": "scope-c6ac241361b2",
+          "session": "session-86e8ac007374",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-c6ac241361b2 这个时间段看不到设备 device-c6ac241361b2 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-c6ac241361b2",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-696922fa895c": {
+    "application": "app-b55591ba2c75",
+    "client": "client-b55591ba2c75",
+    "device": "device-b55591ba2c75",
+    "epoch": "epoch-b55591ba2c75",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-21b29e4e2c72",
+          "epoch": "epoch-b55591ba2c75",
+          "mapper": "mapper-21b29e4e2c72",
+          "node": "node-21b29e4e2c72",
+          "producer": "producer-21b29e4e2c72",
+          "scope": "scope-b55591ba2c75",
+          "session": "session-21b29e4e2c72",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-3a74137e2863",
+          "epoch": "epoch-b55591ba2c75",
+          "mapper": "mapper-3a74137e2863",
+          "node": "node-3a74137e2863",
+          "producer": "producer-3a74137e2863",
+          "scope": "scope-b55591ba2c75",
+          "session": "session-3a74137e2863",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-69eeb09cb5d0",
+          "epoch": "epoch-b55591ba2c75",
+          "mapper": "mapper-69eeb09cb5d0",
+          "node": "node-69eeb09cb5d0",
+          "producer": "producer-69eeb09cb5d0",
+          "scope": "scope-f8012ed390ee",
+          "session": "session-69eeb09cb5d0",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-6be70281d456",
+          "epoch": "epoch-b55591ba2c75",
+          "mapper": "mapper-6be70281d456",
+          "node": "node-6be70281d456",
+          "producer": "producer-6be70281d456",
+          "scope": "scope-b55591ba2c75",
+          "session": "session-6be70281d456",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-b55591ba2c75 这个时间段看不到设备 device-b55591ba2c75 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-b55591ba2c75",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-6d6393a0de92": {
+    "application": "app-0af9acbfa537",
+    "client": "client-0af9acbfa537",
+    "device": "device-0af9acbfa537",
+    "epoch": "epoch-0af9acbfa537",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-433585be19e5",
+          "epoch": "epoch-0af9acbfa537",
+          "mapper": "mapper-433585be19e5",
+          "node": "node-433585be19e5",
+          "producer": "producer-433585be19e5",
+          "scope": "scope-0af9acbfa537",
+          "session": "session-433585be19e5",
+          "window": [
+            873,
+            2042
+          ]
+        },
+        {
+          "consumer": "consumer-6240440a23e5",
+          "epoch": "epoch-0af9acbfa537",
+          "mapper": "mapper-6240440a23e5",
+          "node": "node-6240440a23e5",
+          "producer": "producer-6240440a23e5",
+          "scope": "scope-0af9acbfa537",
+          "session": "session-6240440a23e5",
+          "window": [
+            0,
+            873
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-0af9acbfa537 这个时间段看不到设备 device-0af9acbfa537 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-0af9acbfa537",
+    "topic": "event_tick",
+    "window": [
+      873,
+      2042
+    ]
+  },
+  "case-714cf3785c89": {
+    "application": "app-c41f3830470e",
+    "client": "client-c41f3830470e",
+    "device": "device-c41f3830470e",
+    "epoch": "epoch-c41f3830470e",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-a65db14944b7",
+          "epoch": "epoch-c41f3830470e",
+          "mapper": "mapper-a65db14944b7",
+          "node": "node-a65db14944b7",
+          "producer": "producer-a65db14944b7",
+          "scope": "scope-c41f3830470e",
+          "session": "session-a65db14944b7",
+          "window": [
+            858,
+            2030
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-c41f3830470e 这个时间段看不到设备 device-c41f3830470e 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-c41f3830470e",
+    "topic": "event_tick",
+    "window": [
+      858,
+      2030
+    ]
+  },
+  "case-772f548fe838": {
+    "application": "app-ed46bf214b9c",
+    "client": "client-ed46bf214b9c",
+    "device": "device-ed46bf214b9c",
+    "epoch": "epoch-ed46bf214b9c",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-2a7037063831",
+          "epoch": "epoch-ed46bf214b9c",
+          "mapper": "mapper-2a7037063831",
+          "node": "node-2a7037063831",
+          "producer": "producer-2a7037063831",
+          "scope": "scope-ed46bf214b9c",
+          "session": "session-2a7037063831",
+          "window": [
+            923,
+            2098
+          ]
+        },
+        {
+          "consumer": "consumer-5dc0801cbc99",
+          "epoch": "epoch-ed46bf214b9c",
+          "mapper": "mapper-5dc0801cbc99",
+          "node": "node-5dc0801cbc99",
+          "producer": "producer-5dc0801cbc99",
+          "scope": "scope-e869045e3373",
+          "session": "session-5dc0801cbc99",
+          "window": [
+            923,
+            2098
+          ]
+        },
+        {
+          "consumer": "consumer-66a4c17ead41",
+          "epoch": "epoch-ed46bf214b9c",
+          "mapper": "mapper-66a4c17ead41",
+          "node": "node-66a4c17ead41",
+          "producer": "producer-66a4c17ead41",
+          "scope": "scope-ed46bf214b9c",
+          "session": "session-66a4c17ead41",
+          "window": [
+            923,
+            2098
+          ]
+        },
+        {
+          "consumer": "consumer-82c14e399342",
+          "epoch": "epoch-ed46bf214b9c",
+          "mapper": "mapper-82c14e399342",
+          "node": "node-82c14e399342",
+          "producer": "producer-82c14e399342",
+          "scope": "scope-ed46bf214b9c",
+          "session": "session-82c14e399342",
+          "window": [
+            0,
+            923
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-ed46bf214b9c 这个时间段看不到设备 device-ed46bf214b9c 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-ed46bf214b9c",
+    "topic": "event_tick",
+    "window": [
+      923,
+      2098
+    ]
+  },
+  "case-79e3eeb3bdaa": {
+    "application": "app-4d581e11809b",
+    "client": "client-4d581e11809b",
+    "device": "device-4d581e11809b",
+    "epoch": "epoch-4d581e11809b",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-0a32c876c32e",
+          "epoch": "epoch-4d581e11809b",
+          "mapper": "mapper-0a32c876c32e",
+          "node": "node-0a32c876c32e",
+          "producer": "producer-0a32c876c32e",
+          "scope": "scope-ca42873c3ee7",
+          "session": "session-0a32c876c32e",
+          "window": [
+            902,
+            2078
+          ]
+        },
+        {
+          "consumer": "consumer-bae5dd2beff3",
+          "epoch": "epoch-4d581e11809b",
+          "mapper": "mapper-bae5dd2beff3",
+          "node": "node-bae5dd2beff3",
+          "producer": "producer-bae5dd2beff3",
+          "scope": "scope-4d581e11809b",
+          "session": "session-bae5dd2beff3",
+          "window": [
+            0,
+            902
+          ]
+        },
+        {
+          "consumer": "consumer-d0b9f7a21582",
+          "epoch": "epoch-4d581e11809b",
+          "mapper": "mapper-d0b9f7a21582",
+          "node": "node-d0b9f7a21582",
+          "producer": "producer-d0b9f7a21582",
+          "scope": "scope-4d581e11809b",
+          "session": "session-d0b9f7a21582",
+          "window": [
+            902,
+            2078
+          ]
+        },
+        {
+          "consumer": "consumer-fbc289f85cbd",
+          "epoch": "epoch-4d581e11809b",
+          "mapper": "mapper-fbc289f85cbd",
+          "node": "node-fbc289f85cbd",
+          "producer": "producer-fbc289f85cbd",
+          "scope": "scope-4d581e11809b",
+          "session": "session-fbc289f85cbd",
+          "window": [
+            902,
+            2078
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-4d581e11809b 这个时间段看不到设备 device-4d581e11809b 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-4d581e11809b",
+    "topic": "event_tick",
+    "window": [
+      902,
+      2078
+    ]
+  },
+  "case-7b81cd120d70": {
+    "application": "app-c320b771da2e",
+    "client": "client-c320b771da2e",
+    "device": "device-c320b771da2e",
+    "epoch": "epoch-c320b771da2e",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-32cb6ab6c3e0",
+          "epoch": "epoch-c320b771da2e",
+          "mapper": "mapper-32cb6ab6c3e0",
+          "node": "node-32cb6ab6c3e0",
+          "producer": "producer-32cb6ab6c3e0",
+          "scope": "scope-c320b771da2e",
+          "session": "session-32cb6ab6c3e0",
+          "window": [
+            0,
+            909
+          ]
+        },
+        {
+          "consumer": "consumer-e34722f9230a",
+          "epoch": "epoch-c320b771da2e",
+          "mapper": "mapper-e34722f9230a",
+          "node": "node-e34722f9230a",
+          "producer": "producer-e34722f9230a",
+          "scope": "scope-c320b771da2e",
+          "session": "session-e34722f9230a",
+          "window": [
+            909,
+            2085
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-c320b771da2e 这个时间段看不到设备 device-c320b771da2e 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-c320b771da2e",
+    "topic": "event_tick",
+    "window": [
+      909,
+      2085
+    ]
+  },
+  "case-7ceb0d1a0362": {
+    "application": "app-9391bb6b3c15",
+    "client": "client-9391bb6b3c15",
+    "device": "device-9391bb6b3c15",
+    "epoch": "epoch-9391bb6b3c15",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-7cf68550109e",
+          "epoch": "epoch-9391bb6b3c15",
+          "mapper": "mapper-7cf68550109e",
+          "node": "node-7cf68550109e",
+          "producer": "producer-7cf68550109e",
+          "scope": "scope-9391bb6b3c15",
+          "session": "session-7cf68550109e",
+          "window": [
+            852,
+            2024
+          ]
+        },
+        {
+          "consumer": "consumer-a62e52469068",
+          "epoch": "epoch-9391bb6b3c15",
+          "mapper": "mapper-a62e52469068",
+          "node": "node-a62e52469068",
+          "producer": "producer-a62e52469068",
+          "scope": "scope-9391bb6b3c15",
+          "session": "session-a62e52469068",
+          "window": [
+            0,
+            852
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-9391bb6b3c15 这个时间段看不到设备 device-9391bb6b3c15 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-9391bb6b3c15",
+    "topic": "event_tick",
+    "window": [
+      852,
+      2024
+    ]
+  },
+  "case-818718788d22": {
+    "application": "app-0a1912877450",
+    "client": "client-0a1912877450",
+    "device": "device-0a1912877450",
+    "epoch": "epoch-0a1912877450",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-376d9d07f16d",
+          "epoch": "epoch-0a1912877450",
+          "mapper": "mapper-376d9d07f16d",
+          "node": "node-376d9d07f16d",
+          "producer": "producer-376d9d07f16d",
+          "scope": "scope-0a1912877450",
+          "session": "session-376d9d07f16d",
+          "window": [
+            895,
+            2068
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-0a1912877450 这个时间段看不到设备 device-0a1912877450 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-0a1912877450",
+    "topic": "event_tick",
+    "window": [
+      895,
+      2068
+    ]
+  },
+  "case-820da7fed3d0": {
+    "application": "app-4b30b2055323",
+    "client": "client-4b30b2055323",
+    "device": "device-4b30b2055323",
+    "epoch": "epoch-4b30b2055323",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-da8ab2e35651",
+          "epoch": "epoch-4b30b2055323",
+          "mapper": "mapper-da8ab2e35651",
+          "node": "node-da8ab2e35651",
+          "producer": "producer-da8ab2e35651",
+          "scope": "scope-4b30b2055323",
+          "session": "session-da8ab2e35651",
+          "window": [
+            924,
+            2099
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-4b30b2055323 这个时间段看不到设备 device-4b30b2055323 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-4b30b2055323",
+    "topic": "event_tick",
+    "window": [
+      924,
+      2099
+    ]
+  },
+  "case-83b82375fe67": {
+    "application": "app-10d2266bc5a1",
+    "client": "client-10d2266bc5a1",
+    "device": "device-10d2266bc5a1",
+    "epoch": "epoch-10d2266bc5a1",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-88def2c9a6f4",
+          "epoch": "epoch-10d2266bc5a1",
+          "mapper": "mapper-88def2c9a6f4",
+          "node": "node-88def2c9a6f4",
+          "producer": "producer-88def2c9a6f4",
+          "scope": "scope-10d2266bc5a1",
+          "session": "session-88def2c9a6f4",
+          "window": [
+            958,
+            2126
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-10d2266bc5a1 这个时间段看不到设备 device-10d2266bc5a1 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-10d2266bc5a1",
+    "topic": "event_tick",
+    "window": [
+      958,
+      2126
+    ]
+  },
+  "case-83c11221c986": {
+    "application": "app-fed632c75ac5",
+    "client": "client-fed632c75ac5",
+    "device": "device-fed632c75ac5",
+    "epoch": "epoch-fed632c75ac5",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-7fbb195a29c6",
+          "epoch": "epoch-fed632c75ac5",
+          "mapper": "mapper-7fbb195a29c6",
+          "node": "node-7fbb195a29c6",
+          "producer": "producer-7fbb195a29c6",
+          "scope": "scope-fed632c75ac5",
+          "session": "session-7fbb195a29c6",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-fed632c75ac5 这个时间段看不到设备 device-fed632c75ac5 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-fed632c75ac5",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-841dd1d6c795": {
+    "application": "app-0def2aa4d95a",
+    "client": "client-0def2aa4d95a",
+    "device": "device-0def2aa4d95a",
+    "epoch": "epoch-0def2aa4d95a",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-8adc980019bf",
+          "epoch": "epoch-0def2aa4d95a",
+          "mapper": "mapper-8adc980019bf",
+          "node": "node-8adc980019bf",
+          "producer": "producer-8adc980019bf",
+          "scope": "scope-0def2aa4d95a",
+          "session": "session-8adc980019bf",
+          "window": [
+            877,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-90fb7a47531b",
+          "epoch": "epoch-0def2aa4d95a",
+          "mapper": "mapper-90fb7a47531b",
+          "node": "node-90fb7a47531b",
+          "producer": "producer-90fb7a47531b",
+          "scope": "scope-42e89a715e6e",
+          "session": "session-90fb7a47531b",
+          "window": [
+            877,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-a4fc5d2b92da",
+          "epoch": "epoch-0def2aa4d95a",
+          "mapper": "mapper-a4fc5d2b92da",
+          "node": "node-a4fc5d2b92da",
+          "producer": "producer-a4fc5d2b92da",
+          "scope": "scope-0def2aa4d95a",
+          "session": "session-a4fc5d2b92da",
+          "window": [
+            0,
+            877
+          ]
+        },
+        {
+          "consumer": "consumer-eb8c88bfed68",
+          "epoch": "epoch-0def2aa4d95a",
+          "mapper": "mapper-eb8c88bfed68",
+          "node": "node-eb8c88bfed68",
+          "producer": "producer-eb8c88bfed68",
+          "scope": "scope-0def2aa4d95a",
+          "session": "session-eb8c88bfed68",
+          "window": [
+            877,
+            2043
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-0def2aa4d95a 这个时间段看不到设备 device-0def2aa4d95a 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-0def2aa4d95a",
+    "topic": "event_tick",
+    "window": [
+      877,
+      2043
+    ]
+  },
+  "case-8b4fa44cc5de": {
+    "application": "app-2d8b839b7f7b",
+    "client": "client-2d8b839b7f7b",
+    "device": "device-2d8b839b7f7b",
+    "epoch": "epoch-2d8b839b7f7b",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-76f121e1c47e",
+          "epoch": "epoch-2d8b839b7f7b",
+          "mapper": "mapper-76f121e1c47e",
+          "node": "node-76f121e1c47e",
+          "producer": "producer-76f121e1c47e",
+          "scope": "scope-2d8b839b7f7b",
+          "session": "session-76f121e1c47e",
+          "window": [
+            924,
+            2096
+          ]
+        },
+        {
+          "consumer": "consumer-ab52a35779fd",
+          "epoch": "epoch-2d8b839b7f7b",
+          "mapper": "mapper-ab52a35779fd",
+          "node": "node-ab52a35779fd",
+          "producer": "producer-ab52a35779fd",
+          "scope": "scope-2d8b839b7f7b",
+          "session": "session-ab52a35779fd",
+          "window": [
+            0,
+            924
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-2d8b839b7f7b 这个时间段看不到设备 device-2d8b839b7f7b 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-2d8b839b7f7b",
+    "topic": "event_tick",
+    "window": [
+      924,
+      2096
+    ]
+  },
+  "case-953cfaa21d57": {
+    "application": "app-c9ceea70c845",
+    "client": "client-c9ceea70c845",
+    "device": "device-c9ceea70c845",
+    "epoch": "epoch-c9ceea70c845",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-5a9e9c03dd50",
+          "epoch": "epoch-c9ceea70c845",
+          "mapper": "mapper-5a9e9c03dd50",
+          "node": "node-5a9e9c03dd50",
+          "producer": "producer-5a9e9c03dd50",
+          "scope": "scope-c9ceea70c845",
+          "session": "session-5a9e9c03dd50",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-c9ceea70c845 这个时间段看不到设备 device-c9ceea70c845 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-c9ceea70c845",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-95e7bf488ec7": {
+    "application": "app-e9ec4defa8be",
+    "client": "client-e9ec4defa8be",
+    "device": "device-e9ec4defa8be",
+    "epoch": "epoch-e9ec4defa8be",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-f9c0065c131f",
+          "epoch": "epoch-e9ec4defa8be",
+          "mapper": "mapper-f9c0065c131f",
+          "node": "node-f9c0065c131f",
+          "producer": "producer-f9c0065c131f",
+          "scope": "scope-e9ec4defa8be",
+          "session": "session-f9c0065c131f",
+          "window": [
+            991,
+            2166
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-e9ec4defa8be 这个时间段看不到设备 device-e9ec4defa8be 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-e9ec4defa8be",
+    "topic": "event_tick",
+    "window": [
+      991,
+      2166
+    ]
+  },
+  "case-98037bb79d05": {
+    "application": "app-823c4e39b75b",
+    "client": "client-823c4e39b75b",
+    "device": "device-823c4e39b75b",
+    "epoch": "epoch-823c4e39b75b",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-06b227396bb5",
+          "epoch": "epoch-823c4e39b75b",
+          "mapper": "mapper-06b227396bb5",
+          "node": "node-06b227396bb5",
+          "producer": "producer-06b227396bb5",
+          "scope": "scope-823c4e39b75b",
+          "session": "session-06b227396bb5",
+          "window": [
+            0,
+            908
+          ]
+        },
+        {
+          "consumer": "consumer-0b33073333ba",
+          "epoch": "epoch-823c4e39b75b",
+          "mapper": "mapper-0b33073333ba",
+          "node": "node-0b33073333ba",
+          "producer": "producer-0b33073333ba",
+          "scope": "scope-823c4e39b75b",
+          "session": "session-0b33073333ba",
+          "window": [
+            908,
+            2076
+          ]
+        },
+        {
+          "consumer": "consumer-81a986e77be9",
+          "epoch": "epoch-823c4e39b75b",
+          "mapper": "mapper-81a986e77be9",
+          "node": "node-81a986e77be9",
+          "producer": "producer-81a986e77be9",
+          "scope": "scope-1c7d405f62a5",
+          "session": "session-81a986e77be9",
+          "window": [
+            908,
+            2076
+          ]
+        },
+        {
+          "consumer": "consumer-da96f0dbfb7d",
+          "epoch": "epoch-823c4e39b75b",
+          "mapper": "mapper-da96f0dbfb7d",
+          "node": "node-da96f0dbfb7d",
+          "producer": "producer-da96f0dbfb7d",
+          "scope": "scope-823c4e39b75b",
+          "session": "session-da96f0dbfb7d",
+          "window": [
+            908,
+            2076
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-823c4e39b75b 这个时间段看不到设备 device-823c4e39b75b 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-823c4e39b75b",
+    "topic": "event_tick",
+    "window": [
+      908,
+      2076
+    ]
+  },
+  "case-9876bdf3329f": {
+    "application": "app-8de3ad40e6b5",
+    "client": "client-8de3ad40e6b5",
+    "device": "device-8de3ad40e6b5",
+    "epoch": "epoch-8de3ad40e6b5",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-30844426e236",
+          "epoch": "epoch-8de3ad40e6b5",
+          "mapper": "mapper-30844426e236",
+          "node": "node-30844426e236",
+          "producer": "producer-30844426e236",
+          "scope": "scope-8de3ad40e6b5",
+          "session": "session-30844426e236",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-74f0ca9baf42",
+          "epoch": "epoch-8de3ad40e6b5",
+          "mapper": "mapper-74f0ca9baf42",
+          "node": "node-74f0ca9baf42",
+          "producer": "producer-74f0ca9baf42",
+          "scope": "scope-8de3ad40e6b5",
+          "session": "session-74f0ca9baf42",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-a4c75cfbf8ed",
+          "epoch": "epoch-8de3ad40e6b5",
+          "mapper": "mapper-a4c75cfbf8ed",
+          "node": "node-a4c75cfbf8ed",
+          "producer": "producer-a4c75cfbf8ed",
+          "scope": "scope-b3d8cb4fd53d",
+          "session": "session-a4c75cfbf8ed",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-f935e82cb7b4",
+          "epoch": "epoch-8de3ad40e6b5",
+          "mapper": "mapper-f935e82cb7b4",
+          "node": "node-f935e82cb7b4",
+          "producer": "producer-f935e82cb7b4",
+          "scope": "scope-8de3ad40e6b5",
+          "session": "session-f935e82cb7b4",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-8de3ad40e6b5 这个时间段看不到设备 device-8de3ad40e6b5 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-8de3ad40e6b5",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-9be2742b289e": {
+    "application": "app-e2fa7c8e600b",
+    "client": "client-e2fa7c8e600b",
+    "device": "device-e2fa7c8e600b",
+    "epoch": "epoch-e2fa7c8e600b",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-0d84d036fe8e",
+          "epoch": "epoch-e2fa7c8e600b",
+          "mapper": "mapper-0d84d036fe8e",
+          "node": "node-0d84d036fe8e",
+          "producer": "producer-0d84d036fe8e",
+          "scope": "scope-e2fa7c8e600b",
+          "session": "session-0d84d036fe8e",
+          "window": [
+            870,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-20bfb03e9f8e",
+          "epoch": "epoch-e2fa7c8e600b",
+          "mapper": "mapper-20bfb03e9f8e",
+          "node": "node-20bfb03e9f8e",
+          "producer": "producer-20bfb03e9f8e",
+          "scope": "scope-62e89efb2762",
+          "session": "session-20bfb03e9f8e",
+          "window": [
+            870,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-55a3b4ad09b3",
+          "epoch": "epoch-e2fa7c8e600b",
+          "mapper": "mapper-55a3b4ad09b3",
+          "node": "node-55a3b4ad09b3",
+          "producer": "producer-55a3b4ad09b3",
+          "scope": "scope-e2fa7c8e600b",
+          "session": "session-55a3b4ad09b3",
+          "window": [
+            870,
+            2043
+          ]
+        },
+        {
+          "consumer": "consumer-e88425fbc22e",
+          "epoch": "epoch-e2fa7c8e600b",
+          "mapper": "mapper-e88425fbc22e",
+          "node": "node-e88425fbc22e",
+          "producer": "producer-e88425fbc22e",
+          "scope": "scope-e2fa7c8e600b",
+          "session": "session-e88425fbc22e",
+          "window": [
+            0,
+            870
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-e2fa7c8e600b 这个时间段看不到设备 device-e2fa7c8e600b 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-e2fa7c8e600b",
+    "topic": "event_tick",
+    "window": [
+      870,
+      2043
+    ]
+  },
+  "case-a56ea8b4eea6": {
+    "application": "app-31f508f325bf",
+    "client": "client-31f508f325bf",
+    "device": "device-31f508f325bf",
+    "epoch": "epoch-31f508f325bf",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-6a1c22763157",
+          "epoch": "epoch-31f508f325bf",
+          "mapper": "mapper-6a1c22763157",
+          "node": "node-6a1c22763157",
+          "producer": "producer-6a1c22763157",
+          "scope": "scope-31f508f325bf",
+          "session": "session-6a1c22763157",
+          "window": [
+            891,
+            2058
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-31f508f325bf 这个时间段看不到设备 device-31f508f325bf 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-31f508f325bf",
+    "topic": "event_tick",
+    "window": [
+      891,
+      2058
+    ]
+  },
+  "case-a864cd172b6b": {
+    "application": "app-56edfe38ad3e",
+    "client": "client-56edfe38ad3e",
+    "device": "device-56edfe38ad3e",
+    "epoch": "epoch-56edfe38ad3e",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-d7714000ba3b",
+          "epoch": "epoch-56edfe38ad3e",
+          "mapper": "mapper-d7714000ba3b",
+          "node": "node-d7714000ba3b",
+          "producer": "producer-d7714000ba3b",
+          "scope": "scope-56edfe38ad3e",
+          "session": "session-d7714000ba3b",
+          "window": [
+            818,
+            1993
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-56edfe38ad3e 这个时间段看不到设备 device-56edfe38ad3e 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-56edfe38ad3e",
+    "topic": "event_tick",
+    "window": [
+      818,
+      1993
+    ]
+  },
+  "case-ab626d0f9577": {
+    "application": "app-d26a05ae9099",
+    "client": "client-d26a05ae9099",
+    "device": "device-d26a05ae9099",
+    "epoch": "epoch-d26a05ae9099",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-6307dc92487b",
+          "epoch": "epoch-d26a05ae9099",
+          "mapper": "mapper-6307dc92487b",
+          "node": "node-6307dc92487b",
+          "producer": "producer-6307dc92487b",
+          "scope": "scope-d26a05ae9099",
+          "session": "session-6307dc92487b",
+          "window": [
+            833,
+            2007
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-d26a05ae9099 这个时间段看不到设备 device-d26a05ae9099 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-d26a05ae9099",
+    "topic": "event_tick",
+    "window": [
+      833,
+      2007
+    ]
+  },
+  "case-ac145098ba39": {
+    "application": "app-05f5e058823d",
+    "client": "client-05f5e058823d",
+    "device": "device-05f5e058823d",
+    "epoch": "epoch-05f5e058823d",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-01bf8994c92d",
+          "epoch": "epoch-05f5e058823d",
+          "mapper": "mapper-01bf8994c92d",
+          "node": "node-01bf8994c92d",
+          "producer": "producer-01bf8994c92d",
+          "scope": "scope-05f5e058823d",
+          "session": "session-01bf8994c92d",
+          "window": [
+            891,
+            2058
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-05f5e058823d 这个时间段看不到设备 device-05f5e058823d 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-05f5e058823d",
+    "topic": "event_tick",
+    "window": [
+      891,
+      2058
+    ]
+  },
+  "case-acd82f437151": {
+    "application": "app-b139ed81321a",
+    "client": "client-b139ed81321a",
+    "device": "device-b139ed81321a",
+    "epoch": "epoch-b139ed81321a",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-f839c47ff18a",
+          "epoch": "epoch-b139ed81321a",
+          "mapper": "mapper-f839c47ff18a",
+          "node": "node-f839c47ff18a",
+          "producer": "producer-f839c47ff18a",
+          "scope": "scope-b139ed81321a",
+          "session": "session-f839c47ff18a",
+          "window": [
+            858,
+            2030
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-b139ed81321a 这个时间段看不到设备 device-b139ed81321a 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-b139ed81321a",
+    "topic": "event_tick",
+    "window": [
+      858,
+      2030
+    ]
+  },
+  "case-ad3d24d71583": {
+    "application": "app-94fc49aa0167",
+    "client": "client-94fc49aa0167",
+    "device": "device-94fc49aa0167",
+    "epoch": "epoch-94fc49aa0167",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-8f63a9305dd9",
+          "epoch": "epoch-94fc49aa0167",
+          "mapper": "mapper-8f63a9305dd9",
+          "node": "node-8f63a9305dd9",
+          "producer": "producer-8f63a9305dd9",
+          "scope": "scope-94fc49aa0167",
+          "session": "session-8f63a9305dd9",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-e7a5d09a953f",
+          "epoch": "epoch-94fc49aa0167",
+          "mapper": "mapper-e7a5d09a953f",
+          "node": "node-e7a5d09a953f",
+          "producer": "producer-e7a5d09a953f",
+          "scope": "scope-94fc49aa0167",
+          "session": "session-e7a5d09a953f",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-94fc49aa0167 这个时间段看不到设备 device-94fc49aa0167 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-94fc49aa0167",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-b169f62f4c11": {
+    "application": "app-a156cb6b5e04",
+    "client": "client-a156cb6b5e04",
+    "device": "device-a156cb6b5e04",
+    "epoch": "epoch-a156cb6b5e04",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-9a7077ebe6da",
+          "epoch": "epoch-a156cb6b5e04",
+          "mapper": "mapper-9a7077ebe6da",
+          "node": "node-9a7077ebe6da",
+          "producer": "producer-9a7077ebe6da",
+          "scope": "scope-a156cb6b5e04",
+          "session": "session-9a7077ebe6da",
+          "window": [
+            0,
+            826
+          ]
+        },
+        {
+          "consumer": "consumer-fe5cfc5382aa",
+          "epoch": "epoch-a156cb6b5e04",
+          "mapper": "mapper-fe5cfc5382aa",
+          "node": "node-fe5cfc5382aa",
+          "producer": "producer-fe5cfc5382aa",
+          "scope": "scope-a156cb6b5e04",
+          "session": "session-fe5cfc5382aa",
+          "window": [
+            826,
+            1994
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-a156cb6b5e04 这个时间段看不到设备 device-a156cb6b5e04 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-a156cb6b5e04",
+    "topic": "event_tick",
+    "window": [
+      826,
+      1994
+    ]
+  },
+  "case-b402d9d42609": {
+    "application": "app-18c74c7ec24c",
+    "client": "client-18c74c7ec24c",
+    "device": "device-18c74c7ec24c",
+    "epoch": "epoch-18c74c7ec24c",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-2445dcac0b08",
+          "epoch": "epoch-18c74c7ec24c",
+          "mapper": "mapper-2445dcac0b08",
+          "node": "node-2445dcac0b08",
+          "producer": "producer-2445dcac0b08",
+          "scope": "scope-18c74c7ec24c",
+          "session": "session-2445dcac0b08",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-497857472c83",
+          "epoch": "epoch-18c74c7ec24c",
+          "mapper": "mapper-497857472c83",
+          "node": "node-497857472c83",
+          "producer": "producer-497857472c83",
+          "scope": "scope-18c74c7ec24c",
+          "session": "session-497857472c83",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-8e6d1d9c364c",
+          "epoch": "epoch-18c74c7ec24c",
+          "mapper": "mapper-8e6d1d9c364c",
+          "node": "node-8e6d1d9c364c",
+          "producer": "producer-8e6d1d9c364c",
+          "scope": "scope-6f215f491d50",
+          "session": "session-8e6d1d9c364c",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-b77e143c456e",
+          "epoch": "epoch-18c74c7ec24c",
+          "mapper": "mapper-b77e143c456e",
+          "node": "node-b77e143c456e",
+          "producer": "producer-b77e143c456e",
+          "scope": "scope-18c74c7ec24c",
+          "session": "session-b77e143c456e",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-18c74c7ec24c 这个时间段看不到设备 device-18c74c7ec24c 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-18c74c7ec24c",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-b9b0262cff2d": {
+    "application": "app-a697f3635abc",
+    "client": "client-a697f3635abc",
+    "device": "device-a697f3635abc",
+    "epoch": "epoch-a697f3635abc",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-299c3bd67054",
+          "epoch": "epoch-a697f3635abc",
+          "mapper": "mapper-299c3bd67054",
+          "node": "node-299c3bd67054",
+          "producer": "producer-299c3bd67054",
+          "scope": "scope-a697f3635abc",
+          "session": "session-299c3bd67054",
+          "window": [
+            0,
+            852
+          ]
+        },
+        {
+          "consumer": "consumer-3c6e4977fc9b",
+          "epoch": "epoch-a697f3635abc",
+          "mapper": "mapper-3c6e4977fc9b",
+          "node": "node-3c6e4977fc9b",
+          "producer": "producer-3c6e4977fc9b",
+          "scope": "scope-a697f3635abc",
+          "session": "session-3c6e4977fc9b",
+          "window": [
+            852,
+            2024
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-a697f3635abc 这个时间段看不到设备 device-a697f3635abc 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-a697f3635abc",
+    "topic": "event_tick",
+    "window": [
+      852,
+      2024
+    ]
+  },
+  "case-bae0b583b3e7": {
+    "application": "app-a113e7239729",
+    "client": "client-a113e7239729",
+    "device": "device-a113e7239729",
+    "epoch": "epoch-a113e7239729",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-87ad2211c8c0",
+          "epoch": "epoch-a113e7239729",
+          "mapper": "mapper-87ad2211c8c0",
+          "node": "node-87ad2211c8c0",
+          "producer": "producer-87ad2211c8c0",
+          "scope": "scope-a113e7239729",
+          "session": "session-87ad2211c8c0",
+          "window": [
+            966,
+            2123
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-a113e7239729 这个时间段看不到设备 device-a113e7239729 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-a113e7239729",
+    "topic": "event_tick",
+    "window": [
+      966,
+      2123
+    ]
+  },
+  "case-baf1e13fc26e": {
+    "application": "app-0c1b81e6b910",
+    "client": "client-0c1b81e6b910",
+    "device": "device-0c1b81e6b910",
+    "epoch": "epoch-0c1b81e6b910",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-902120997312",
+          "epoch": "epoch-0c1b81e6b910",
+          "mapper": "mapper-902120997312",
+          "node": "node-902120997312",
+          "producer": "producer-902120997312",
+          "scope": "scope-0c1b81e6b910",
+          "session": "session-902120997312",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-b3756618bda6",
+          "epoch": "epoch-0c1b81e6b910",
+          "mapper": "mapper-b3756618bda6",
+          "node": "node-b3756618bda6",
+          "producer": "producer-b3756618bda6",
+          "scope": "scope-0c1b81e6b910",
+          "session": "session-b3756618bda6",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-c12f8572e2a6",
+          "epoch": "epoch-0c1b81e6b910",
+          "mapper": "mapper-c12f8572e2a6",
+          "node": "node-c12f8572e2a6",
+          "producer": "producer-c12f8572e2a6",
+          "scope": "scope-3b3ab1f14f6a",
+          "session": "session-c12f8572e2a6",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-e2451d641e62",
+          "epoch": "epoch-0c1b81e6b910",
+          "mapper": "mapper-e2451d641e62",
+          "node": "node-e2451d641e62",
+          "producer": "producer-e2451d641e62",
+          "scope": "scope-0c1b81e6b910",
+          "session": "session-e2451d641e62",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-0c1b81e6b910 这个时间段看不到设备 device-0c1b81e6b910 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-0c1b81e6b910",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-bb1e3e95d24c": {
+    "application": "app-d2bbe6c4debe",
+    "client": "client-d2bbe6c4debe",
+    "device": "device-d2bbe6c4debe",
+    "epoch": "epoch-d2bbe6c4debe",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-1bfd1ddc3926",
+          "epoch": "epoch-d2bbe6c4debe",
+          "mapper": "mapper-1bfd1ddc3926",
+          "node": "node-1bfd1ddc3926",
+          "producer": "producer-1bfd1ddc3926",
+          "scope": "scope-d2bbe6c4debe",
+          "session": "session-1bfd1ddc3926",
+          "window": [
+            833,
+            2007
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-d2bbe6c4debe 这个时间段看不到设备 device-d2bbe6c4debe 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-d2bbe6c4debe",
+    "topic": "event_tick",
+    "window": [
+      833,
+      2007
+    ]
+  },
+  "case-be0ee1f552ef": {
+    "application": "app-ebba55f72499",
+    "client": "client-ebba55f72499",
+    "device": "device-ebba55f72499",
+    "epoch": "epoch-ebba55f72499",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-19baf13a208e",
+          "epoch": "epoch-ebba55f72499",
+          "mapper": "mapper-19baf13a208e",
+          "node": "node-19baf13a208e",
+          "producer": "producer-19baf13a208e",
+          "scope": "scope-ebba55f72499",
+          "session": "session-19baf13a208e",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-537c975642f5",
+          "epoch": "epoch-ebba55f72499",
+          "mapper": "mapper-537c975642f5",
+          "node": "node-537c975642f5",
+          "producer": "producer-537c975642f5",
+          "scope": "scope-ebba55f72499",
+          "session": "session-537c975642f5",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-c615260e3c14",
+          "epoch": "epoch-ebba55f72499",
+          "mapper": "mapper-c615260e3c14",
+          "node": "node-c615260e3c14",
+          "producer": "producer-c615260e3c14",
+          "scope": "scope-ebba55f72499",
+          "session": "session-c615260e3c14",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-ddd834e4e097",
+          "epoch": "epoch-ebba55f72499",
+          "mapper": "mapper-ddd834e4e097",
+          "node": "node-ddd834e4e097",
+          "producer": "producer-ddd834e4e097",
+          "scope": "scope-e7de7316d8a7",
+          "session": "session-ddd834e4e097",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-ebba55f72499 这个时间段看不到设备 device-ebba55f72499 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-ebba55f72499",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-bfb7bef3cad0": {
+    "application": "app-564cd1a2684a",
+    "client": "client-564cd1a2684a",
+    "device": "device-564cd1a2684a",
+    "epoch": "epoch-564cd1a2684a",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-1c7f192db4b9",
+          "epoch": "epoch-564cd1a2684a",
+          "mapper": "mapper-1c7f192db4b9",
+          "node": "node-1c7f192db4b9",
+          "producer": "producer-1c7f192db4b9",
+          "scope": "scope-564cd1a2684a",
+          "session": "session-1c7f192db4b9",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-564cd1a2684a 这个时间段看不到设备 device-564cd1a2684a 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-564cd1a2684a",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-cd4ba41227ff": {
+    "application": "app-1c6543013e4a",
+    "client": "client-1c6543013e4a",
+    "device": "device-1c6543013e4a",
+    "epoch": "epoch-1c6543013e4a",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-821abc88001d",
+          "epoch": "epoch-1c6543013e4a",
+          "mapper": "mapper-821abc88001d",
+          "node": "node-821abc88001d",
+          "producer": "producer-821abc88001d",
+          "scope": "scope-1c6543013e4a",
+          "session": "session-821abc88001d",
+          "window": [
+            921,
+            2096
+          ]
+        },
+        {
+          "consumer": "consumer-b6a5c25aa09c",
+          "epoch": "epoch-1c6543013e4a",
+          "mapper": "mapper-b6a5c25aa09c",
+          "node": "node-b6a5c25aa09c",
+          "producer": "producer-b6a5c25aa09c",
+          "scope": "scope-1c6543013e4a",
+          "session": "session-b6a5c25aa09c",
+          "window": [
+            0,
+            921
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-1c6543013e4a 这个时间段看不到设备 device-1c6543013e4a 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-1c6543013e4a",
+    "topic": "event_tick",
+    "window": [
+      921,
+      2096
+    ]
+  },
+  "case-cd72d1446431": {
+    "application": "app-6676b4478588",
+    "client": "client-6676b4478588",
+    "device": "device-6676b4478588",
+    "epoch": "epoch-6676b4478588",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-4a9d000779aa",
+          "epoch": "epoch-6676b4478588",
+          "mapper": "mapper-4a9d000779aa",
+          "node": "node-4a9d000779aa",
+          "producer": "producer-4a9d000779aa",
+          "scope": "scope-6676b4478588",
+          "session": "session-4a9d000779aa",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-647fbccbed07",
+          "epoch": "epoch-6676b4478588",
+          "mapper": "mapper-647fbccbed07",
+          "node": "node-647fbccbed07",
+          "producer": "producer-647fbccbed07",
+          "scope": "scope-6676b4478588",
+          "session": "session-647fbccbed07",
+          "window": [
+            0,
+            1000
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-6676b4478588 这个时间段看不到设备 device-6676b4478588 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-6676b4478588",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-d1d65534ac9e": {
+    "application": "app-cd9058ff26e0",
+    "client": "client-cd9058ff26e0",
+    "device": "device-cd9058ff26e0",
+    "epoch": "epoch-cd9058ff26e0",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-084c4094c950",
+          "epoch": "epoch-cd9058ff26e0",
+          "mapper": "mapper-084c4094c950",
+          "node": "node-084c4094c950",
+          "producer": "producer-084c4094c950",
+          "scope": "scope-cd9058ff26e0",
+          "session": "session-084c4094c950",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-20190fa352f9",
+          "epoch": "epoch-cd9058ff26e0",
+          "mapper": "mapper-20190fa352f9",
+          "node": "node-20190fa352f9",
+          "producer": "producer-20190fa352f9",
+          "scope": "scope-cd9058ff26e0",
+          "session": "session-20190fa352f9",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-cd9058ff26e0 这个时间段看不到设备 device-cd9058ff26e0 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-cd9058ff26e0",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-d3f81f5840a6": {
+    "application": "app-56dd15d62d41",
+    "client": "client-56dd15d62d41",
+    "device": "device-56dd15d62d41",
+    "epoch": "epoch-56dd15d62d41",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-e418209fd0d3",
+          "epoch": "epoch-56dd15d62d41",
+          "mapper": "mapper-e418209fd0d3",
+          "node": "node-e418209fd0d3",
+          "producer": "producer-e418209fd0d3",
+          "scope": "scope-56dd15d62d41",
+          "session": "session-e418209fd0d3",
+          "window": [
+            0,
+            924
+          ]
+        },
+        {
+          "consumer": "consumer-f0b56beb9dd6",
+          "epoch": "epoch-56dd15d62d41",
+          "mapper": "mapper-f0b56beb9dd6",
+          "node": "node-f0b56beb9dd6",
+          "producer": "producer-f0b56beb9dd6",
+          "scope": "scope-56dd15d62d41",
+          "session": "session-f0b56beb9dd6",
+          "window": [
+            924,
+            2096
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-56dd15d62d41 这个时间段看不到设备 device-56dd15d62d41 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-56dd15d62d41",
+    "topic": "event_tick",
+    "window": [
+      924,
+      2096
+    ]
+  },
+  "case-d44571e5bb01": {
+    "application": "app-edb139ddc39e",
+    "client": "client-edb139ddc39e",
+    "device": "device-edb139ddc39e",
+    "epoch": "epoch-edb139ddc39e",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-11bcd827c94b",
+          "epoch": "epoch-edb139ddc39e",
+          "mapper": "mapper-11bcd827c94b",
+          "node": "node-11bcd827c94b",
+          "producer": "producer-11bcd827c94b",
+          "scope": "scope-edb139ddc39e",
+          "session": "session-11bcd827c94b",
+          "window": [
+            0,
+            853
+          ]
+        },
+        {
+          "consumer": "consumer-6765b9184645",
+          "epoch": "epoch-edb139ddc39e",
+          "mapper": "mapper-6765b9184645",
+          "node": "node-6765b9184645",
+          "producer": "producer-6765b9184645",
+          "scope": "scope-edb139ddc39e",
+          "session": "session-6765b9184645",
+          "window": [
+            853,
+            2028
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-edb139ddc39e 这个时间段看不到设备 device-edb139ddc39e 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-edb139ddc39e",
+    "topic": "event_tick",
+    "window": [
+      853,
+      2028
+    ]
+  },
+  "case-d4e49adce5b2": {
+    "application": "app-a29674f7e0cf",
+    "client": "client-a29674f7e0cf",
+    "device": "device-a29674f7e0cf",
+    "epoch": "epoch-a29674f7e0cf",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-7f0195362d84",
+          "epoch": "epoch-a29674f7e0cf",
+          "mapper": "mapper-7f0195362d84",
+          "node": "node-7f0195362d84",
+          "producer": "producer-7f0195362d84",
+          "scope": "scope-a29674f7e0cf",
+          "session": "session-7f0195362d84",
+          "window": [
+            0,
+            826
+          ]
+        },
+        {
+          "consumer": "consumer-deaf6b86f9aa",
+          "epoch": "epoch-a29674f7e0cf",
+          "mapper": "mapper-deaf6b86f9aa",
+          "node": "node-deaf6b86f9aa",
+          "producer": "producer-deaf6b86f9aa",
+          "scope": "scope-a29674f7e0cf",
+          "session": "session-deaf6b86f9aa",
+          "window": [
+            826,
+            1994
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-a29674f7e0cf 这个时间段看不到设备 device-a29674f7e0cf 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-a29674f7e0cf",
+    "topic": "event_tick",
+    "window": [
+      826,
+      1994
+    ]
+  },
+  "case-dad3571d8e9d": {
+    "application": "app-0d68cf7aaf5e",
+    "client": "client-0d68cf7aaf5e",
+    "device": "device-0d68cf7aaf5e",
+    "epoch": "epoch-0d68cf7aaf5e",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-6300705da7c5",
+          "epoch": "epoch-0d68cf7aaf5e",
+          "mapper": "mapper-6300705da7c5",
+          "node": "node-6300705da7c5",
+          "producer": "producer-6300705da7c5",
+          "scope": "scope-0d68cf7aaf5e",
+          "session": "session-6300705da7c5",
+          "window": [
+            0,
+            937
+          ]
+        },
+        {
+          "consumer": "consumer-7c3d008116e1",
+          "epoch": "epoch-0d68cf7aaf5e",
+          "mapper": "mapper-7c3d008116e1",
+          "node": "node-7c3d008116e1",
+          "producer": "producer-7c3d008116e1",
+          "scope": "scope-0d68cf7aaf5e",
+          "session": "session-7c3d008116e1",
+          "window": [
+            937,
+            2111
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-0d68cf7aaf5e 这个时间段看不到设备 device-0d68cf7aaf5e 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-0d68cf7aaf5e",
+    "topic": "event_tick",
+    "window": [
+      937,
+      2111
+    ]
+  },
+  "case-db051f668483": {
+    "application": "app-778771659655",
+    "client": "client-778771659655",
+    "device": "device-778771659655",
+    "epoch": "epoch-778771659655",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-0ae36150c891",
+          "epoch": "epoch-778771659655",
+          "mapper": "mapper-0ae36150c891",
+          "node": "node-0ae36150c891",
+          "producer": "producer-0ae36150c891",
+          "scope": "scope-778771659655",
+          "session": "session-0ae36150c891",
+          "window": [
+            0,
+            839
+          ]
+        },
+        {
+          "consumer": "consumer-588227a3fcfe",
+          "epoch": "epoch-778771659655",
+          "mapper": "mapper-588227a3fcfe",
+          "node": "node-588227a3fcfe",
+          "producer": "producer-588227a3fcfe",
+          "scope": "scope-778771659655",
+          "session": "session-588227a3fcfe",
+          "window": [
+            839,
+            2011
+          ]
+        },
+        {
+          "consumer": "consumer-63980c829392",
+          "epoch": "epoch-778771659655",
+          "mapper": "mapper-63980c829392",
+          "node": "node-63980c829392",
+          "producer": "producer-63980c829392",
+          "scope": "scope-cd525adf1016",
+          "session": "session-63980c829392",
+          "window": [
+            839,
+            2011
+          ]
+        },
+        {
+          "consumer": "consumer-9617a798b91b",
+          "epoch": "epoch-778771659655",
+          "mapper": "mapper-9617a798b91b",
+          "node": "node-9617a798b91b",
+          "producer": "producer-9617a798b91b",
+          "scope": "scope-778771659655",
+          "session": "session-9617a798b91b",
+          "window": [
+            839,
+            2011
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-778771659655 这个时间段看不到设备 device-778771659655 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-778771659655",
+    "topic": "event_tick",
+    "window": [
+      839,
+      2011
+    ]
+  },
+  "case-db421624cd6e": {
+    "application": "app-88fc7386ae5b",
+    "client": "client-88fc7386ae5b",
+    "device": "device-88fc7386ae5b",
+    "epoch": "epoch-88fc7386ae5b",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-e56a670aa60e",
+          "epoch": "epoch-88fc7386ae5b",
+          "mapper": "mapper-e56a670aa60e",
+          "node": "node-e56a670aa60e",
+          "producer": "producer-e56a670aa60e",
+          "scope": "scope-88fc7386ae5b",
+          "session": "session-e56a670aa60e",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-88fc7386ae5b 这个时间段看不到设备 device-88fc7386ae5b 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-88fc7386ae5b",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-dc12b55dd120": {
+    "application": "app-96111e4147e5",
+    "client": "client-96111e4147e5",
+    "device": "device-96111e4147e5",
+    "epoch": "epoch-96111e4147e5",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-7aa85a42a3d8",
+          "epoch": "epoch-96111e4147e5",
+          "mapper": "mapper-7aa85a42a3d8",
+          "node": "node-7aa85a42a3d8",
+          "producer": "producer-7aa85a42a3d8",
+          "scope": "scope-96111e4147e5",
+          "session": "session-7aa85a42a3d8",
+          "window": [
+            966,
+            2123
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-96111e4147e5 这个时间段看不到设备 device-96111e4147e5 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-96111e4147e5",
+    "topic": "event_tick",
+    "window": [
+      966,
+      2123
+    ]
+  },
+  "case-e72556d1a88a": {
+    "application": "app-1ace5041f811",
+    "client": "client-1ace5041f811",
+    "device": "device-1ace5041f811",
+    "epoch": "epoch-1ace5041f811",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-10202252ab15",
+          "epoch": "epoch-1ace5041f811",
+          "mapper": "mapper-10202252ab15",
+          "node": "node-10202252ab15",
+          "producer": "producer-10202252ab15",
+          "scope": "scope-1ace5041f811",
+          "session": "session-10202252ab15",
+          "window": [
+            1000,
+            2200
+          ]
+        },
+        {
+          "consumer": "consumer-35d47d3a654a",
+          "epoch": "epoch-1ace5041f811",
+          "mapper": "mapper-35d47d3a654a",
+          "node": "node-35d47d3a654a",
+          "producer": "producer-35d47d3a654a",
+          "scope": "scope-1ace5041f811",
+          "session": "session-35d47d3a654a",
+          "window": [
+            0,
+            1000
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-1ace5041f811 这个时间段看不到设备 device-1ace5041f811 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-1ace5041f811",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-e81eeda25be3": {
+    "application": "app-debcfeb3ca36",
+    "client": "client-debcfeb3ca36",
+    "device": "device-debcfeb3ca36",
+    "epoch": "epoch-debcfeb3ca36",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-86ebc53862b0",
+          "epoch": "epoch-debcfeb3ca36",
+          "mapper": "mapper-86ebc53862b0",
+          "node": "node-86ebc53862b0",
+          "producer": "producer-86ebc53862b0",
+          "scope": "scope-debcfeb3ca36",
+          "session": "session-86ebc53862b0",
+          "window": [
+            839,
+            2011
+          ]
+        },
+        {
+          "consumer": "consumer-d60163d268bf",
+          "epoch": "epoch-debcfeb3ca36",
+          "mapper": "mapper-d60163d268bf",
+          "node": "node-d60163d268bf",
+          "producer": "producer-d60163d268bf",
+          "scope": "scope-f477726a9509",
+          "session": "session-d60163d268bf",
+          "window": [
+            839,
+            2011
+          ]
+        },
+        {
+          "consumer": "consumer-e01a46a1c381",
+          "epoch": "epoch-debcfeb3ca36",
+          "mapper": "mapper-e01a46a1c381",
+          "node": "node-e01a46a1c381",
+          "producer": "producer-e01a46a1c381",
+          "scope": "scope-debcfeb3ca36",
+          "session": "session-e01a46a1c381",
+          "window": [
+            839,
+            2011
+          ]
+        },
+        {
+          "consumer": "consumer-ea1afa10a5f9",
+          "epoch": "epoch-debcfeb3ca36",
+          "mapper": "mapper-ea1afa10a5f9",
+          "node": "node-ea1afa10a5f9",
+          "producer": "producer-ea1afa10a5f9",
+          "scope": "scope-debcfeb3ca36",
+          "session": "session-ea1afa10a5f9",
+          "window": [
+            0,
+            839
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-debcfeb3ca36 这个时间段看不到设备 device-debcfeb3ca36 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-debcfeb3ca36",
+    "topic": "event_tick",
+    "window": [
+      839,
+      2011
+    ]
+  },
+  "case-f0ca5a870ed2": {
+    "application": "app-7a889e3304c3",
+    "client": "client-7a889e3304c3",
+    "device": "device-7a889e3304c3",
+    "epoch": "epoch-7a889e3304c3",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-dd6abd44febf",
+          "epoch": "epoch-7a889e3304c3",
+          "mapper": "mapper-dd6abd44febf",
+          "node": "node-dd6abd44febf",
+          "producer": "producer-dd6abd44febf",
+          "scope": "scope-7a889e3304c3",
+          "session": "session-dd6abd44febf",
+          "window": [
+            1004,
+            2179
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-7a889e3304c3 这个时间段看不到设备 device-7a889e3304c3 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-7a889e3304c3",
+    "topic": "event_tick",
+    "window": [
+      1004,
+      2179
+    ]
+  },
+  "case-f91ab73e3115": {
+    "application": "app-5dee360695fb",
+    "client": "client-5dee360695fb",
+    "device": "device-5dee360695fb",
+    "epoch": "epoch-5dee360695fb",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-170b12b9e441",
+          "epoch": "epoch-5dee360695fb",
+          "mapper": "mapper-170b12b9e441",
+          "node": "node-170b12b9e441",
+          "producer": "producer-170b12b9e441",
+          "scope": "scope-5dee360695fb",
+          "session": "session-170b12b9e441",
+          "window": [
+            0,
+            937
+          ]
+        },
+        {
+          "consumer": "consumer-f56af70fd272",
+          "epoch": "epoch-5dee360695fb",
+          "mapper": "mapper-f56af70fd272",
+          "node": "node-f56af70fd272",
+          "producer": "producer-f56af70fd272",
+          "scope": "scope-5dee360695fb",
+          "session": "session-f56af70fd272",
+          "window": [
+            937,
+            2111
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-5dee360695fb 这个时间段看不到设备 device-5dee360695fb 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-5dee360695fb",
+    "topic": "event_tick",
+    "window": [
+      937,
+      2111
+    ]
+  },
+  "case-fd49bdf4d7b4": {
+    "application": "app-5e910a26da6d",
+    "client": "client-5e910a26da6d",
+    "device": "device-5e910a26da6d",
+    "epoch": "epoch-5e910a26da6d",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-0e65c4e14fcb",
+          "epoch": "epoch-5e910a26da6d",
+          "mapper": "mapper-0e65c4e14fcb",
+          "node": "node-0e65c4e14fcb",
+          "producer": "producer-0e65c4e14fcb",
+          "scope": "scope-5e910a26da6d",
+          "session": "session-0e65c4e14fcb",
+          "window": [
+            0,
+            1000
+          ]
+        },
+        {
+          "consumer": "consumer-cf3b08a3a998",
+          "epoch": "epoch-5e910a26da6d",
+          "mapper": "mapper-cf3b08a3a998",
+          "node": "node-cf3b08a3a998",
+          "producer": "producer-cf3b08a3a998",
+          "scope": "scope-5e910a26da6d",
+          "session": "session-cf3b08a3a998",
+          "window": [
+            1000,
+            2200
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-5e910a26da6d 这个时间段看不到设备 device-5e910a26da6d 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-5e910a26da6d",
+    "topic": "event_tick",
+    "window": [
+      1000,
+      2200
+    ]
+  },
+  "case-ffde1f4ca9fc": {
+    "application": "app-6d2f4dbc75f8",
+    "client": "client-6d2f4dbc75f8",
+    "device": "device-6d2f4dbc75f8",
+    "epoch": "epoch-6d2f4dbc75f8",
+    "graph": {
+      "paths": [
+        {
+          "consumer": "consumer-4ab1088159ec",
+          "epoch": "epoch-6d2f4dbc75f8",
+          "mapper": "mapper-4ab1088159ec",
+          "node": "node-4ab1088159ec",
+          "producer": "producer-4ab1088159ec",
+          "scope": "scope-6d2f4dbc75f8",
+          "session": "session-4ab1088159ec",
+          "window": [
+            954,
+            2110
+          ]
+        },
+        {
+          "consumer": "consumer-f97a0b40aafa",
+          "epoch": "epoch-6d2f4dbc75f8",
+          "mapper": "mapper-f97a0b40aafa",
+          "node": "node-f97a0b40aafa",
+          "producer": "producer-f97a0b40aafa",
+          "scope": "scope-6d2f4dbc75f8",
+          "session": "session-f97a0b40aafa",
+          "window": [
+            0,
+            954
+          ]
+        }
+      ]
+    },
+    "question": "应用 app-6d2f4dbc75f8 这个时间段看不到设备 device-6d2f4dbc75f8 的 event_tick 数据。请定位问题并给出依据。",
+    "scope": "scope-6d2f4dbc75f8",
+    "topic": "event_tick",
+    "window": [
+      954,
+      2110
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "binding",
+  "title": "业务对象与订阅目标核对",
+  "order": 0,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "identity",
+  "condition": null,
+  "evidence_routes": [
+    [
+      "session",
+      "rule"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": []
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": []
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

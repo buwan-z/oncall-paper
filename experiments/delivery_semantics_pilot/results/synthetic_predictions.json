@@ -1,0 +1,369 @@
+{
+  "units": 18,
+  "unit": "target/connection/observation-window; correlated within one run",
+  "elapsed_seconds": 0.002371501177549362,
+  "algorithm_superiority_claim": false,
+  "counts": {
+    "OBSERVED_PASS": 8,
+    "CONTENT_VIOLATION": 4,
+    "UNKNOWN": 5,
+    "LOCAL_ERROR": 1
+  },
+  "baseline_agreement": 18,
+  "results": [
+    {
+      "id": "q01",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "q02",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "q03",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "q04",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "q05",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "q06",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "target has no sample yet"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "q07",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "no qualifying target sample in observation window"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "q08",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "q09",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 2,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "2 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "q10",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "LOCAL_ERROR",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 1,
+        "evidence": [
+          {
+            "observation": 0,
+            "reason": "explicit target error"
+          }
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "LOCAL_ERROR"
+      }
+    },
+    {
+      "id": "q11",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "CONTENT_VIOLATION",
+        "valid_items": 0,
+        "violations": 1,
+        "local_errors": 0,
+        "evidence": [
+          {
+            "observation": 0,
+            "reason": "content not allowed by source and effective rule",
+            "actual": {
+              "device_msg": {
+                "sequence": 1,
+                "white": 10,
+                "black": 100
+              }
+            }
+          }
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "CONTENT_VIOLATION"
+      }
+    },
+    {
+      "id": "q12",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "CONTENT_VIOLATION",
+        "valid_items": 0,
+        "violations": 1,
+        "local_errors": 0,
+        "evidence": [
+          {
+            "observation": 0,
+            "reason": "unsubscribed target",
+            "item": {
+              "device_name": "other",
+              "device_topic": "event_tick",
+              "device_status": "ok",
+              "data_mode": "filtered",
+              "device_msg": {
+                "sequence": 1,
+                "white": 10
+              }
+            }
+          }
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "CONTENT_VIOLATION"
+      }
+    },
+    {
+      "id": "q13",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "CONTENT_VIOLATION",
+        "valid_items": 0,
+        "violations": 1,
+        "local_errors": 0,
+        "evidence": [
+          {
+            "observation": 0,
+            "reason": "wrong mode",
+            "item": {
+              "device_name": "d0",
+              "device_topic": "event_tick",
+              "device_status": "ok",
+              "data_mode": "raw",
+              "device_msg": {
+                "sequence": 1,
+                "white": 10
+              }
+            }
+          }
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "CONTENT_VIOLATION"
+      }
+    },
+    {
+      "id": "q14",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "UNKNOWN",
+        "evidence": [
+          "no audited effective contract"
+        ]
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "q15",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "CONTENT_VIOLATION",
+        "valid_items": 0,
+        "violations": 1,
+        "local_errors": 0,
+        "evidence": [
+          {
+            "observation": 0,
+            "reason": "content not allowed by source and effective rule",
+            "actual": {
+              "device_msg": {
+                "sequence": 1,
+                "white": 10
+              },
+              "device_raw": {
+                "sequence": 1,
+                "raw_value": "d0"
+              }
+            }
+          }
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "CONTENT_VIOLATION"
+      }
+    },
+    {
+      "id": "q16",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "source identity/content ledger unavailable"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "q17",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "source identity/content ledger unavailable"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "q18",
+      "provenance": "synthetic_handwritten_fixture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: datastub-server-new
+  namespace: kubeedge
+data:
+  config.yaml: |
+    address: 0.0.0.0
+    port: 7141
+    producer_ttl: 5m
+    consumer_configmap_namespace: kubeedge
+    consumer_configmap_name: datastub-server-new
+    consumer_configmap_key: config.yaml
+    consumer_device_namespace: default
+    consumer_defaults:
+      version: 2
+      subscriptions:
+      - app_id: app_location1
+        device_name: gnss
+        device_topic: event_on_full_rmc
+        data_mode: filtered
+        device_fields:
+        - "*"
+        config_updated_at: "2026-06-18 00:00:00"
+      - app_id: app_location2
+        device_name: gyro
+        device_topic: event_on_full_hdt
+        data_mode: filtered
+        device_fields:
+        - gyro_hdt_heading
+        - gyro_hdt_true_north
+        config_updated_at: "2026-06-18 00:00:00"
+      - app_id: app_test
+        device_name: device_test
+        device_topic: event_on_full_test
+        data_mode: filtered
+        device_fields:
+        - device_test_field1
+        - device_test_field2
+        config_updated_at: "2026-07-20 00:00:00"

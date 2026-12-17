@@ -1,0 +1,60 @@
+{
+  "id": "content",
+  "title": "实际内容与契约核对",
+  "order": 4,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "content",
+  "condition": null,
+  "evidence_routes": [
+    [
+      "session",
+      "rule",
+      "ws",
+      "source"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": []
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": []
+    },
+    {
+      "id": "ws",
+      "tool": "ws",
+      "requires": [
+        "session"
+      ]
+    },
+    {
+      "id": "source",
+      "tool": "source",
+      "requires": []
+    },
+    {
+      "id": "policy",
+      "tool": "field_policy",
+      "requires": [
+        "rule"
+      ],
+      "when": {
+        "path": "rule.has_exclusions",
+        "equals": true
+      }
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

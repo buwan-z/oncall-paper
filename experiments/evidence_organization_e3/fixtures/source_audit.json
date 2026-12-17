@@ -1,0 +1,50 @@
+{
+  "tasks": [
+    {
+      "task_id": "T01",
+      "original_task": "M06",
+      "source_kind": "historical_controlled_client_observations_with_reconstructed_graph",
+      "mutation": null,
+      "pair_group": "P1"
+    },
+    {
+      "task_id": "T02",
+      "original_task": "M06",
+      "source_kind": "historical_controlled_client_observations_with_reconstructed_graph",
+      "mutation": "client_gap_only",
+      "pair_group": "P1"
+    },
+    {
+      "task_id": "T03",
+      "original_task": "M05",
+      "source_kind": "historical_real_capture_replay",
+      "mutation": null,
+      "pair_group": "P2"
+    },
+    {
+      "task_id": "T04",
+      "original_task": "M05",
+      "source_kind": "historical_real_capture_replay",
+      "mutation": "withheld_ws",
+      "pair_group": "P2"
+    },
+    {
+      "task_id": "T05",
+      "original_task": "M01",
+      "source_kind": "historical_real_capture_replay",
+      "mutation": null,
+      "pair_group": "P3"
+    },
+    {
+      "task_id": "T06",
+      "original_task": "M08",
+      "source_kind": "synthetic_config_uncertainty_on_historical_capture",
+      "mutation": null,
+      "pair_group": "P3"
+    }
+  ],
+  "inputs": {
+    "sop_graph_mvp/fixtures/tasks.json": "7527e8fc8528c8bf0b9c3653447a114823507984782baa7546cb1cfc3b083609",
+    "sop_graph_mvp/results/deterministic.json": "c6fe640f815c6d2b9385ad8545bd904b2ac48318f111dad0d87ac4b7281de13f"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "field_acceptance",
+  "title": "指定客户端的订阅字段验收",
+  "goal": "field_verdict",
+  "variables": {
+    "client": "用户已知客户端身份",
+    "session": "本窗口内该客户端实际连接的唯一会话",
+    "consumer": "实际处理会话的唯一 Consumer 实例",
+    "contract": "该会话本窗口内实际采用的唯一配置版本"
+  },
+  "steps": [
+    {"id": "effective_fields", "provides": "contract", "requires": ["session", "consumer"], "provider": "resolve_contract", "kind": "binding"},
+    {"id": "target_observation", "provides": "samples", "requires": ["session", "consumer"], "provider": "read_samples", "kind": "observation"},
+    {"id": "acceptance", "provides": "field_verdict", "requires": ["contract", "samples"], "kind": "evaluation"}
+  ],
+  "binding_providers": [
+    {"id": "client_connection", "provides": "session", "requires": ["client"], "provider": "resolve_client", "kind": "binding"},
+    {"id": "session_handler", "provides": "consumer", "requires": ["session"], "provider": "resolve_handler", "kind": "binding"}
+  ],
+  "semantics": "Only observed, complete, attested relations in matching scope/window/epoch bind runtime objects. Missing or conflicting versions stay unknown. Evaluate observed complete field sets only; no delivery reliability or code-root-cause claim."
+}

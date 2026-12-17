@@ -1,0 +1,58 @@
+{
+  "id": "registry_cache",
+  "title": "注册缓存与声明差异专项",
+  "order": 13,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "contract",
+  "condition": {
+    "path": "registry.cached",
+    "equals": true
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule"
+    ],
+    [
+      "discovery",
+      "rule"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "registry",
+      "tool": "registry",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "registry"
+      ]
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": [
+        "registry"
+      ]
+    },
+    {
+      "id": "discovery",
+      "tool": "discovery",
+      "requires": [
+        "registry"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

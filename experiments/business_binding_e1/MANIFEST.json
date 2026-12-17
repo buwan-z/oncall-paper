@@ -1,0 +1,105 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "b133088426e91552d63dc001ec077be33fffab008a28fef5ac1058efff0f7d83",
+      "bytes": 4580
+    },
+    {
+      "path": "README.md",
+      "sha256": "7715c51bbbd8068194f9c6c6b1b03b948a9962c638f0df2e22df7b51169f9f48",
+      "bytes": 1672
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "20637a99a250f5e0b93b720506d05b24e5b84c24efb470197c9fd068d93a20ab",
+      "bytes": 8092
+    },
+    {
+      "path": "binders.py",
+      "sha256": "57cba4bd8d82a88b8685088b440d538283a2dafb324de06a0ffedd85328f7f64",
+      "bytes": 11074
+    },
+    {
+      "path": "build_cases.py",
+      "sha256": "956d68d556ccb006338ee35d07f80eba2dd309012dd400b1b19b4a19060636df",
+      "bytes": 10541
+    },
+    {
+      "path": "fixtures/gold.json",
+      "sha256": "16b481be293bf58ae2b60d27ff3147c5ece1fac720fa89af4838fb3c1fae6452",
+      "bytes": 1337646
+    },
+    {
+      "path": "fixtures/index.json",
+      "sha256": "32dd75c116826bdf60e6081b99d4fad26433ae21b62a0d72c0023a43e3f56c20",
+      "bytes": 69450
+    },
+    {
+      "path": "fixtures/probe_backend.json",
+      "sha256": "1ccd23f7858b8111b7afd6ee400bc77fb879bddaed95e21fa2c041af84273513",
+      "bytes": 443144
+    },
+    {
+      "path": "fixtures/provenance.json",
+      "sha256": "0f0c4f72f0b66e037a427787b3fb67c6d6c5a8639089963a6716483852d8caa3",
+      "bytes": 630
+    },
+    {
+      "path": "fixtures/public_cases.json",
+      "sha256": "79112ac7b6eb4414d0894c3c276bd326fc49836e18ce939b8fbaa169a670b44b",
+      "bytes": 5656883
+    },
+    {
+      "path": "results/audit.json",
+      "sha256": "e1cd58048998540dce44c9399bc561912fbdef7e30fbe7985a13027d56e71101",
+      "bytes": 314
+    },
+    {
+      "path": "results/failure_examples.json",
+      "sha256": "920aa3e0ca962577235ea02e28698e73343b7507cc0a7600783dfcd345a8f1a6",
+      "bytes": 78588
+    },
+    {
+      "path": "results/runs.json",
+      "sha256": "a85d190afaa711fc28c632f33cac0244b3008260f8799df5abf78396e1742469",
+      "bytes": 2605482
+    },
+    {
+      "path": "results/score.json",
+      "sha256": "d5a66f02724573dd6b6dcc84384d21177cce4ed61f8df63c4bc5a6ad87753077",
+      "bytes": 795774
+    },
+    {
+      "path": "results/summary.csv",
+      "sha256": "1cd6f628c549cb6a7594b7d115509d9dde21c1b7cc95a7a1772b5a3ad1177dc9",
+      "bytes": 791
+    },
+    {
+      "path": "results/test_output.txt",
+      "sha256": "9e2705a70105d82b7191747567e90ec681cb5c39bcd62bc6eead39399dd52819",
+      "bytes": 1225
+    },
+    {
+      "path": "run.py",
+      "sha256": "92931a0c6f07d60ab7c0747db8e81e6d25b453b30b711a3503281d6cd064681c",
+      "bytes": 2324
+    },
+    {
+      "path": "score.py",
+      "sha256": "7980ed8ad83f5bc8074888293fff0b13c99faf1a2a64b761375f329acde8d6ac",
+      "bytes": 4282
+    },
+    {
+      "path": "summarize.py",
+      "sha256": "76e5478a67f59b9f8f7e310f3dd19a2a4d80df83acde7a447cde3a0d8e2e1fe4",
+      "bytes": 11144
+    },
+    {
+      "path": "test_binding.py",
+      "sha256": "98224730e47e26da2ca60758b42496cef46f5da259053184b54f8d84e46cb8ff",
+      "bytes": 7312
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "T01": {
+    "status": "IDLE_RECONNECT_PATTERN",
+    "facts": {
+      "source_max_gap_seconds": {
+        "value": 2.8,
+        "refs": [
+          "E908#/timing_samples"
+        ]
+      },
+      "client_max_gap_seconds": {
+        "value": 6.2,
+        "refs": [
+          "E406#/policy_and_events/max_message_gap_seconds"
+        ]
+      },
+      "timeout_seconds": {
+        "value": 2,
+        "refs": [
+          "E406#/policy_and_events/receive_timeout_seconds"
+        ]
+      }
+    },
+    "pair_group": "P1"
+  },
+  "T02": {
+    "status": "IDLE_RECONNECT_PATTERN",
+    "facts": {
+      "source_max_gap_seconds": {
+        "value": 2.8,
+        "refs": [
+          "E214#/timing_samples"
+        ]
+      },
+      "client_max_gap_seconds": {
+        "value": 9.4,
+        "refs": [
+          "E507#/policy_and_events/max_message_gap_seconds"
+        ]
+      },
+      "timeout_seconds": {
+        "value": 2,
+        "refs": [
+          "E507#/policy_and_events/receive_timeout_seconds"
+        ]
+      }
+    },
+    "pair_group": "P1"
+  },
+  "T03": {
+    "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+    "facts": {
+      "registry_503_observed": {
+        "value": true,
+        "refs": [
+          "E258#/has_503",
+          "E258#/requests"
+        ]
+      },
+      "target_sample_state": {
+        "value": "ok",
+        "refs": [
+          "E790#/observations"
+        ]
+      },
+      "effective_contract_known": {
+        "value": true,
+        "refs": [
+          "E911#/effective",
+          "E617#/session/static_contract_assumed"
+        ]
+      }
+    },
+    "pair_group": "P2"
+  },
+  "T04": {
+    "status": "UNKNOWN",
+    "facts": {
+      "registry_503_observed": {
+        "value": true,
+        "refs": [
+          "E204#/has_503",
+          "E204#/requests"
+        ]
+      },
+      "target_sample_state": {
+        "value": "unobserved",
+        "refs": [
+          "E791#/unavailable"
+        ]
+      },
+      "effective_contract_known": {
+        "value": true,
+        "refs": [
+          "E166#/effective",
+          "E779#/session/static_contract_assumed"
+        ]
+      }
+    },
+    "pair_group": "P2"
+  },
+  "T05": {
+    "status": "CONTENT_VIOLATION",
+    "facts": {
+      "declared_fields": {
+        "value": [
+          "sequence",
+          "white"
+        ],
+        "refs": [
+          "E244#/rule/device_fields"
+        ]
+      },
+      "observed_fields": {
+        "value": [
+          "black",
+          "sequence"
+        ],
+        "refs": [
+          "E340#/observations"
+        ]
+      },
+      "effective_contract_known": {
+        "value": true,
+        "refs": [
+          "E244#/effective",
+          "E747#/session/static_contract_assumed"
+        ]
+      }
+    },
+    "pair_group": "P3"
+  },
+  "T06": {
+    "status": "UNKNOWN",
+    "facts": {
+      "declared_fields": {
+        "value": [
+          "sequence",
+          "white"
+        ],
+        "refs": [
+          "E643#/rule/device_fields"
+        ]
+      },
+      "observed_fields": {
+        "value": [
+          "black",
+          "sequence"
+        ],
+        "refs": [
+          "E914#/observations"
+        ]
+      },
+      "effective_contract_known": {
+        "value": false,
+        "refs": [
+          "E643#/effective",
+          "E807#/session/static_contract_assumed"
+        ]
+      }
+    },
+    "pair_group": "P3"
+  }
+}

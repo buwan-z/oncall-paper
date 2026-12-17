@@ -1,0 +1,40 @@
+{
+  "id": "prefix_rules",
+  "title": "前缀订阅规则干扰专项",
+  "order": 17,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "identity",
+  "condition": {
+    "path": "rule.prefix_peer",
+    "equals": true
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "rule"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

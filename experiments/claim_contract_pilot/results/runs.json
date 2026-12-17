@@ -1,0 +1,6653 @@
+{
+  "A": [
+    {
+      "case_id": "A01",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 5.906820297241211e-05
+    },
+    {
+      "case_id": "A01",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap"
+      },
+      "seconds": 4.558078944683075e-05
+    },
+    {
+      "case_id": "A01",
+      "method": "declarative_contract",
+      "result": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 3.943219780921936e-05
+    },
+    {
+      "case_id": "A02",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "complete_adjacent_gap",
+        "evidence_ids": [
+          "e-projected"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 1.380033791065216e-05
+    },
+    {
+      "case_id": "A02",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "seconds": 1.0652467608451843e-05
+    },
+    {
+      "case_id": "A02",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-projected"
+        ],
+        "missing_requirement": "complete source timeline or traceable complete aggregate"
+      },
+      "seconds": 1.1572614312171936e-05
+    },
+    {
+      "case_id": "A03",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-projected"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 9.937211871147156e-06
+    },
+    {
+      "case_id": "A03",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "seconds": 9.236857295036316e-06
+    },
+    {
+      "case_id": "A03",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-projected"
+        ],
+        "missing_requirement": "attested complete observation of this window"
+      },
+      "seconds": 9.208917617797852e-06
+    },
+    {
+      "case_id": "A04",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 2.3327767848968506e-05
+    },
+    {
+      "case_id": "A04",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness"
+      },
+      "seconds": 3.05958092212677e-05
+    },
+    {
+      "case_id": "A04",
+      "method": "declarative_contract",
+      "result": {
+        "status": "REFUTED",
+        "reason": "positive_event_witness",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 2.31228768825531e-05
+    },
+    {
+      "case_id": "A05",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-zero"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 7.627531886100769e-06
+    },
+    {
+      "case_id": "A05",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation"
+      },
+      "seconds": 7.800757884979248e-06
+    },
+    {
+      "case_id": "A05",
+      "method": "declarative_contract",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-zero"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 9.680166840553284e-06
+    },
+    {
+      "case_id": "A06",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-zero"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 6.146728992462158e-06
+    },
+    {
+      "case_id": "A06",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "seconds": 5.953013896942139e-06
+    },
+    {
+      "case_id": "A06",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-zero"
+        ],
+        "missing_requirement": "attested complete observation of this window"
+      },
+      "seconds": 7.0035457611083984e-06
+    },
+    {
+      "case_id": "A07",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      },
+      "seconds": 2.4009495973587036e-06
+    },
+    {
+      "case_id": "A07",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "seconds": 1.6521662473678589e-06
+    },
+    {
+      "case_id": "A07",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      },
+      "seconds": 1.6745179891586304e-06
+    },
+    {
+      "case_id": "A08",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      },
+      "seconds": 2.909451723098755e-06
+    },
+    {
+      "case_id": "A08",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "seconds": 2.045184373855591e-06
+    },
+    {
+      "case_id": "A08",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      },
+      "seconds": 2.261251211166382e-06
+    },
+    {
+      "case_id": "A09",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      },
+      "seconds": 3.3993273973464966e-06
+    },
+    {
+      "case_id": "A09",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "seconds": 2.564862370491028e-06
+    },
+    {
+      "case_id": "A09",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      },
+      "seconds": 2.6710331439971924e-06
+    },
+    {
+      "case_id": "A10",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "REFUTED",
+        "reason": "complete_adjacent_gap",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 1.7214566469192505e-05
+    },
+    {
+      "case_id": "A10",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "seconds": 1.547113060951233e-05
+    },
+    {
+      "case_id": "A10",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-source"
+        ],
+        "missing_requirement": "complete source timeline or traceable complete aggregate"
+      },
+      "seconds": 1.5681609511375427e-05
+    },
+    {
+      "case_id": "A11",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness",
+        "evidence_ids": [
+          "e-ws"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 7.059425115585327e-06
+    },
+    {
+      "case_id": "A11",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness"
+      },
+      "seconds": 6.92903995513916e-06
+    },
+    {
+      "case_id": "A11",
+      "method": "declarative_contract",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "positive_event_witness",
+        "evidence_ids": [
+          "e-ws"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 6.6123902797698975e-06
+    },
+    {
+      "case_id": "A12",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-no-ws"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 7.640570402145386e-06
+    },
+    {
+      "case_id": "A12",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete"
+      },
+      "seconds": 6.3534826040267944e-06
+    },
+    {
+      "case_id": "A12",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "coverage_not_complete",
+        "evidence_ids": [
+          "e-no-ws"
+        ],
+        "missing_requirement": "attested complete observation of this window"
+      },
+      "seconds": 7.4319541454315186e-06
+    },
+    {
+      "case_id": "A13",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-no-ws"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 6.055459380149841e-06
+    },
+    {
+      "case_id": "A13",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation"
+      },
+      "seconds": 6.372109055519104e-06
+    },
+    {
+      "case_id": "A13",
+      "method": "declarative_contract",
+      "result": {
+        "status": "REFUTED",
+        "reason": "complete_zero_observation",
+        "evidence_ids": [
+          "e-no-ws"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 8.666887879371643e-06
+    },
+    {
+      "case_id": "A14",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      },
+      "seconds": 1.959502696990967e-06
+    },
+    {
+      "case_id": "A14",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation"
+      },
+      "seconds": 1.2852251529693604e-06
+    },
+    {
+      "case_id": "A14",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "no_matching_observation",
+        "evidence_ids": [],
+        "missing_requirement": "matching object, observation point and window"
+      },
+      "seconds": 1.4398247003555298e-06
+    },
+    {
+      "case_id": "A15",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 1.4280900359153748e-05
+    },
+    {
+      "case_id": "A15",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness"
+      },
+      "seconds": 1.1961907148361206e-05
+    },
+    {
+      "case_id": "A15",
+      "method": "declarative_contract",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 1.2148171663284302e-05
+    },
+    {
+      "case_id": "A16",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "SUPPORTED",
+        "reason": "extra_field_witness",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 8.616596460342407e-06
+    },
+    {
+      "case_id": "A16",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      },
+      "seconds": 6.504356861114502e-06
+    },
+    {
+      "case_id": "A16",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable",
+        "evidence_ids": [
+          "e-field-message"
+        ],
+        "missing_requirement": "effective contract for this session/window"
+      },
+      "seconds": 6.858259439468384e-06
+    },
+    {
+      "case_id": "A17",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 8.072704076766968e-06
+    },
+    {
+      "case_id": "A17",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract"
+      },
+      "seconds": 1.0240823030471802e-05
+    },
+    {
+      "case_id": "A17",
+      "method": "declarative_contract",
+      "result": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 1.0771676898002625e-05
+    },
+    {
+      "case_id": "A18",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable",
+        "evidence_ids": [
+          "e-field-message"
+        ],
+        "missing_requirement": "effective contract for this session/window"
+      },
+      "seconds": 5.6158751249313354e-06
+    },
+    {
+      "case_id": "A18",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable"
+      },
+      "seconds": 4.870817065238953e-06
+    },
+    {
+      "case_id": "A18",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "effective_contract_unavailable",
+        "evidence_ids": [
+          "e-field-message"
+        ],
+        "missing_requirement": "effective contract for this session/window"
+      },
+      "seconds": 5.297362804412842e-06
+    },
+    {
+      "case_id": "A19",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "REFUTED",
+        "reason": "requested_message_fields_within_contract",
+        "evidence_ids": [
+          "e-contract",
+          "e-field-message"
+        ],
+        "missing_requirement": null
+      },
+      "seconds": 7.424503564834595e-06
+    },
+    {
+      "case_id": "A19",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "partial_field_projection"
+      },
+      "seconds": 8.132308721542358e-06
+    },
+    {
+      "case_id": "A19",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "partial_field_projection",
+        "evidence_ids": [
+          "e-field-message"
+        ],
+        "missing_requirement": "complete keys of the requested message"
+      },
+      "seconds": 8.240342140197754e-06
+    },
+    {
+      "case_id": "A20",
+      "method": "typed_only_ablation",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts",
+        "evidence_ids": [
+          "e-conflicting-contract",
+          "e-contract"
+        ],
+        "missing_requirement": "resolve effective-version conflict"
+      },
+      "seconds": 8.800998330116272e-06
+    },
+    {
+      "case_id": "A20",
+      "method": "handwritten_full_rules",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts"
+      },
+      "seconds": 7.456168532371521e-06
+    },
+    {
+      "case_id": "A20",
+      "method": "declarative_contract",
+      "result": {
+        "status": "UNKNOWN",
+        "reason": "conflicting_effective_contracts",
+        "evidence_ids": [
+          "e-conflicting-contract",
+          "e-contract"
+        ],
+        "missing_requirement": "resolve effective-version conflict"
+      },
+      "seconds": 8.838251233100891e-06
+    }
+  ],
+  "B": [
+    {
+      "case_id": "B01",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                13.627466486,
+                13.678731959,
+                13.729802183,
+                13.780872598,
+                13.831862635,
+                13.882913893,
+                13.934560698,
+                13.985915613,
+                14.037101642,
+                14.087998066,
+                14.140002383,
+                14.192114765,
+                14.243453935,
+                14.294611841,
+                14.345560171,
+                14.396494888,
+                14.447417982,
+                14.498384652,
+                14.549538505,
+                14.601320157,
+                14.652681264,
+                14.703846192,
+                14.755212016,
+                14.806647178,
+                14.858092796,
+                14.909396295,
+                14.960559405,
+                15.011561332,
+                15.062684587,
+                15.113720571,
+                15.164829405,
+                15.216326839,
+                15.267549018,
+                15.318559609,
+                15.369591533,
+                15.420575073,
+                15.473051165,
+                15.524387708999999,
+                15.575416224,
+                15.626202727999999,
+                15.677269697,
+                15.728925073,
+                15.780179689,
+                15.831847944,
+                15.88300622,
+                15.934177153,
+                15.98526343,
+                16.037018001,
+                16.088651612,
+                16.139685227,
+                16.190503847,
+                16.241475165,
+                16.292688169,
+                16.34410217,
+                16.394968398,
+                16.446329543,
+                16.497564773,
+                16.548659408,
+                16.600710489,
+                16.652086974,
+                16.703286682,
+                16.75443867,
+                16.805630537,
+                16.857080197,
+                16.90835631,
+                16.959487206,
+                17.010711238,
+                17.061490663,
+                17.112361555,
+                17.163608069,
+                17.215214344,
+                17.266392982,
+                17.317737061,
+                17.369186964,
+                17.420367466,
+                17.471174025,
+                17.522315393,
+                17.573510785,
+                17.624570452,
+                17.675410324,
+                17.727796547,
+                17.779091303,
+                17.830193784,
+                17.881317715,
+                17.932460481,
+                17.983426511,
+                18.034807474,
+                18.085701552,
+                18.136724112,
+                18.187564446,
+                18.238584931,
+                18.290098983,
+                18.341675563,
+                18.393012253,
+                18.444237948,
+                18.495257167,
+                18.546228234,
+                18.597307802,
+                18.648509254,
+                18.700118218,
+                18.751367329,
+                18.802444512,
+                18.853584644,
+                18.904384161,
+                18.955472568,
+                19.006649422,
+                19.057785854,
+                19.10848674,
+                19.159579335,
+                19.211196262,
+                19.262358219,
+                19.313469592,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 2292,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.00015030615031719208,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00032454170286655426,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B01",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 843,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.00011715106666088104,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00032454170286655426,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B01",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 118,
+              "max_adjacent_gap": 0.05247609199999914
+            },
+            "lineage": {
+              "source_digest": "cdb19a05ffe3ad5efe139bd728f5b8d2058f54a9505f724c0cc7f5802205274c",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 118
+            }
+          }
+        ],
+        "serialized_bytes": 1433,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 5
+      },
+      "selection_seconds": 0.0010541696101427078,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00032454170286655426,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B01",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 118,
+              "max_adjacent_gap": 0.05247609199999914
+            },
+            "lineage": {
+              "source_digest": "cdb19a05ffe3ad5efe139bd728f5b8d2058f54a9505f724c0cc7f5802205274c",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 118
+            }
+          }
+        ],
+        "serialized_bytes": 979,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 7
+      },
+      "selection_seconds": 0.0011506397277116776,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00032454170286655426,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B01",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 118,
+              "max_adjacent_gap": 0.05247609199999914
+            },
+            "lineage": {
+              "source_digest": "cdb19a05ffe3ad5efe139bd728f5b8d2058f54a9505f724c0cc7f5802205274c",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 118
+            }
+          }
+        ],
+        "serialized_bytes": 979,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 3
+      },
+      "selection_seconds": 0.0006187334656715393,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00032454170286655426,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B02",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                13.627466486,
+                13.678731959,
+                13.729802183,
+                13.780872598,
+                13.831862635,
+                13.882913893,
+                13.934560698,
+                13.985915613,
+                14.037101642,
+                14.087998066,
+                14.140002383,
+                14.192114765,
+                14.243453935,
+                14.294611841,
+                14.345560171,
+                14.396494888,
+                14.447417982,
+                14.498384652,
+                14.549538505,
+                14.601320157,
+                14.652681264,
+                14.703846192,
+                14.755212016,
+                14.806647178,
+                14.858092796,
+                14.909396295,
+                14.960559405,
+                15.011561332,
+                15.062684587,
+                15.113720571,
+                15.164829405,
+                15.216326839,
+                15.267549018,
+                15.318559609,
+                15.369591533,
+                15.420575073,
+                15.473051165,
+                15.524387708999999,
+                15.575416224,
+                15.626202727999999,
+                15.677269697,
+                15.728925073,
+                15.780179689,
+                15.831847944,
+                15.88300622,
+                15.934177153,
+                15.98526343,
+                16.037018001,
+                16.088651612,
+                16.139685227,
+                16.190503847,
+                16.241475165,
+                16.292688169,
+                16.34410217,
+                16.394968398,
+                16.446329543,
+                16.497564773,
+                16.548659408,
+                16.600710489,
+                16.652086974,
+                16.703286682,
+                16.75443867,
+                16.805630537,
+                16.857080197,
+                16.90835631,
+                16.959487206,
+                17.010711238,
+                17.061490663,
+                17.112361555,
+                17.163608069,
+                17.215214344,
+                17.266392982,
+                17.317737061,
+                17.369186964,
+                17.420367466,
+                17.471174025,
+                17.522315393,
+                17.573510785,
+                17.624570452,
+                17.675410324,
+                17.727796547,
+                17.779091303,
+                17.830193784,
+                17.881317715,
+                17.932460481,
+                17.983426511,
+                18.034807474,
+                18.085701552,
+                18.136724112,
+                18.187564446,
+                18.238584931,
+                18.290098983,
+                18.341675563,
+                18.393012253,
+                18.444237948,
+                18.495257167,
+                18.546228234,
+                18.597307802,
+                18.648509254,
+                18.700118218,
+                18.751367329,
+                18.802444512,
+                18.853584644,
+                18.904384161,
+                18.955472568,
+                19.006649422,
+                19.057785854,
+                19.10848674,
+                19.159579335,
+                19.211196262,
+                19.262358219,
+                19.313469592,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-ws",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 13.472046816,
+              "message_id": "msg-1",
+              "fields": [
+                "sequence",
+                "white"
+              ],
+              "fields_complete": true
+            }
+          }
+        ],
+        "serialized_bytes": 2870,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ],
+          [
+            "SUPPORTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.000158676877617836,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0002995561808347702,
+        "raw_input_bytes_read": 2302
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B02",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-ws",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 13.472046816,
+              "message_id": "msg-1",
+              "fields": [
+                "sequence",
+                "white"
+              ],
+              "fields_complete": true
+            }
+          }
+        ],
+        "serialized_bytes": 1421,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "SUPPORTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.0001502111554145813,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0002995561808347702,
+        "raw_input_bytes_read": 2302
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B02",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 118,
+              "max_adjacent_gap": 0.05247609199999914
+            },
+            "lineage": {
+              "source_digest": "cdb19a05ffe3ad5efe139bd728f5b8d2058f54a9505f724c0cc7f5802205274c",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 118
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-ws",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 13.472046816,
+              "message_id": "msg-1",
+              "fields": [
+                "sequence",
+                "white"
+              ],
+              "fields_complete": true
+            }
+          }
+        ],
+        "serialized_bytes": 2011,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ],
+          [
+            "SUPPORTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 9
+      },
+      "selection_seconds": 0.0027853921055793762,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0002995561808347702,
+        "raw_input_bytes_read": 2302
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B02",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 118,
+              "max_adjacent_gap": 0.05247609199999914
+            },
+            "lineage": {
+              "source_digest": "cdb19a05ffe3ad5efe139bd728f5b8d2058f54a9505f724c0cc7f5802205274c",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 118
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-ws",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 13.472046816,
+              "message_id": "msg-1",
+              "fields": [
+                "sequence",
+                "white"
+              ],
+              "fields_complete": true
+            }
+          }
+        ],
+        "serialized_bytes": 1557,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ],
+          [
+            "SUPPORTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 13
+      },
+      "selection_seconds": 0.0029507391154766083,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0002995561808347702,
+        "raw_input_bytes_read": 2302
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B02",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-ws",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 13.472046816,
+              "message_id": "msg-1",
+              "fields": [
+                "sequence",
+                "white"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 118,
+              "max_adjacent_gap": 0.05247609199999914
+            },
+            "lineage": {
+              "source_digest": "cdb19a05ffe3ad5efe139bd728f5b8d2058f54a9505f724c0cc7f5802205274c",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 118
+            }
+          }
+        ],
+        "serialized_bytes": 1557,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ],
+          [
+            "SUPPORTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 7
+      },
+      "selection_seconds": 0.0013238079845905304,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0002995561808347702,
+        "raw_input_bytes_read": 2302
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B03",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1144,
+        "states": [
+          [
+            "SUPPORTED",
+            "extra_field_witness"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 4.6487897634506226e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 5.527399480342865e-05,
+        "raw_input_bytes_read": 916
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B03",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1144,
+        "states": [
+          [
+            "SUPPORTED",
+            "extra_field_witness"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 8.487515151500702e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 5.527399480342865e-05,
+        "raw_input_bytes_read": 916
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B03",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1144,
+        "states": [
+          [
+            "SUPPORTED",
+            "extra_field_witness"
+          ]
+        ],
+        "candidate_checks": 3
+      },
+      "selection_seconds": 0.00013369321823120117,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 5.527399480342865e-05,
+        "raw_input_bytes_read": 916
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B03",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1144,
+        "states": [
+          [
+            "SUPPORTED",
+            "extra_field_witness"
+          ]
+        ],
+        "candidate_checks": 5
+      },
+      "selection_seconds": 0.0001628398895263672,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 5.527399480342865e-05,
+        "raw_input_bytes_read": 916
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B03",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1144,
+        "states": [
+          [
+            "SUPPORTED",
+            "extra_field_witness"
+          ]
+        ],
+        "candidate_checks": 3
+      },
+      "selection_seconds": 0.00012580491602420807,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 5.527399480342865e-05,
+        "raw_input_bytes_read": 916
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B04",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": false,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1145,
+        "states": [
+          [
+            "UNKNOWN",
+            "effective_contract_unavailable"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 3.71541827917099e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 4.3721869587898254e-05,
+        "raw_input_bytes_read": 917
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B04",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": false,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1145,
+        "states": [
+          [
+            "UNKNOWN",
+            "effective_contract_unavailable"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 7.699057459831238e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 4.3721869587898254e-05,
+        "raw_input_bytes_read": 917
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B04",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          }
+        ],
+        "serialized_bytes": 648,
+        "states": [
+          [
+            "UNKNOWN",
+            "effective_contract_unavailable"
+          ]
+        ],
+        "candidate_checks": 1
+      },
+      "selection_seconds": 0.00010371208190917969,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 4.3721869587898254e-05,
+        "raw_input_bytes_read": 917
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B04",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          }
+        ],
+        "serialized_bytes": 648,
+        "states": [
+          [
+            "UNKNOWN",
+            "effective_contract_unavailable"
+          ]
+        ],
+        "candidate_checks": 1
+      },
+      "selection_seconds": 0.00012245215475559235,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 4.3721869587898254e-05,
+        "raw_input_bytes_read": 917
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B04",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          }
+        ],
+        "serialized_bytes": 648,
+        "states": [
+          [
+            "UNKNOWN",
+            "effective_contract_unavailable"
+          ]
+        ],
+        "candidate_checks": 1
+      },
+      "selection_seconds": 9.823590517044067e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 4.3721869587898254e-05,
+        "raw_input_bytes_read": 917
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B05",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-conflicting-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "black"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1652,
+        "states": [
+          [
+            "UNKNOWN",
+            "conflicting_effective_contracts"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 4.8376619815826416e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 6.015971302986145e-05,
+        "raw_input_bytes_read": 1424
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B05",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-conflicting-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "black"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1652,
+        "states": [
+          [
+            "UNKNOWN",
+            "conflicting_effective_contracts"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.00010836683213710785,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 6.015971302986145e-05,
+        "raw_input_bytes_read": 1424
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B05",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-conflicting-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "black"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1652,
+        "states": [
+          [
+            "UNKNOWN",
+            "conflicting_effective_contracts"
+          ]
+        ],
+        "candidate_checks": 7
+      },
+      "selection_seconds": 0.00025764480233192444,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 6.015971302986145e-05,
+        "raw_input_bytes_read": 1424
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B05",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-conflicting-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "black"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1652,
+        "states": [
+          [
+            "UNKNOWN",
+            "conflicting_effective_contracts"
+          ]
+        ],
+        "candidate_checks": 10
+      },
+      "selection_seconds": 0.00030789710581302643,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 6.015971302986145e-05,
+        "raw_input_bytes_read": 1424
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B05",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "projected received sample"
+            },
+            "id": "e-field-message",
+            "kind": "ws_message",
+            "observation_point": "client_ws",
+            "data": {
+              "t": 1.3944006629999999,
+              "message_id": "msg-2",
+              "fields": [
+                "black",
+                "sequence"
+              ],
+              "fields_complete": true
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "white"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "a-epoch0"
+            },
+            "window": {
+              "start": 1.2919259269999999,
+              "end": 3.339257308
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-conflicting-contract",
+            "kind": "contract",
+            "observation_point": "session_configuration",
+            "data": {
+              "effective": true,
+              "allowed_fields": [
+                "sequence",
+                "black"
+              ],
+              "basis": "controlled static contract assumption; not measured production version"
+            }
+          }
+        ],
+        "serialized_bytes": 1652,
+        "states": [
+          [
+            "UNKNOWN",
+            "conflicting_effective_contracts"
+          ]
+        ],
+        "candidate_checks": 7
+      },
+      "selection_seconds": 0.00028017908334732056,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 6.015971302986145e-05,
+        "raw_input_bytes_read": 1424
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B06",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 751,
+        "states": [
+          [
+            "SUPPORTED",
+            "complete_zero_observation"
+          ],
+          [
+            "UNKNOWN",
+            "fewer_than_two_events"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 4.711374640464783e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 7.775425910949707e-05,
+        "raw_input_bytes_read": 363
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B06",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 751,
+        "states": [
+          [
+            "SUPPORTED",
+            "complete_zero_observation"
+          ],
+          [
+            "UNKNOWN",
+            "fewer_than_two_events"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 6.082281470298767e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 7.775425910949707e-05,
+        "raw_input_bytes_read": 363
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B06",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 751,
+        "states": [
+          [
+            "SUPPORTED",
+            "complete_zero_observation"
+          ],
+          [
+            "UNKNOWN",
+            "fewer_than_two_events"
+          ]
+        ],
+        "candidate_checks": 2
+      },
+      "selection_seconds": 0.0002049468457698822,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 7.775425910949707e-05,
+        "raw_input_bytes_read": 363
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B06",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 751,
+        "states": [
+          [
+            "SUPPORTED",
+            "complete_zero_observation"
+          ],
+          [
+            "UNKNOWN",
+            "fewer_than_two_events"
+          ]
+        ],
+        "candidate_checks": 2
+      },
+      "selection_seconds": 0.00021520256996154785,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 7.775425910949707e-05,
+        "raw_input_bytes_read": 363
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B06",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 751,
+        "states": [
+          [
+            "SUPPORTED",
+            "complete_zero_observation"
+          ],
+          [
+            "UNKNOWN",
+            "fewer_than_two_events"
+          ]
+        ],
+        "candidate_checks": 1
+      },
+      "selection_seconds": 0.00014378875494003296,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 7.775425910949707e-05,
+        "raw_input_bytes_read": 363
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B07",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "content witnesses only; no absence guarantee"
+            },
+            "id": "e-projected",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.420505837,
+                13.523420158,
+                13.627466486,
+                19.262358219,
+                19.364538851,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 803,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 4.692375659942627e-05,
+      "preprocessing": {
+        "raw_events_scanned": 6,
+        "preprocessing_seconds": 5.243904888629913e-05,
+        "raw_input_bytes_read": 431
+      },
+      "candidate_count": 1
+    },
+    {
+      "case_id": "B07",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "content witnesses only; no absence guarantee"
+            },
+            "id": "e-projected",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.420505837,
+                13.523420158,
+                13.627466486,
+                19.262358219,
+                19.364538851,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 803,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 6.51087611913681e-05,
+      "preprocessing": {
+        "raw_events_scanned": 6,
+        "preprocessing_seconds": 5.243904888629913e-05,
+        "raw_input_bytes_read": 431
+      },
+      "candidate_count": 1
+    },
+    {
+      "case_id": "B07",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "content witnesses only; no absence guarantee"
+            },
+            "id": "e-projected",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.420505837,
+                13.523420158,
+                13.627466486,
+                19.262358219,
+                19.364538851,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 803,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 2
+      },
+      "selection_seconds": 0.00012357905507087708,
+      "preprocessing": {
+        "raw_events_scanned": 6,
+        "preprocessing_seconds": 5.243904888629913e-05,
+        "raw_input_bytes_read": 431
+      },
+      "candidate_count": 1
+    },
+    {
+      "case_id": "B07",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "content witnesses only; no absence guarantee"
+            },
+            "id": "e-projected",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.420505837,
+                13.523420158,
+                13.627466486,
+                19.262358219,
+                19.364538851,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 803,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 2
+      },
+      "selection_seconds": 0.0001434478908777237,
+      "preprocessing": {
+        "raw_events_scanned": 6,
+        "preprocessing_seconds": 5.243904888629913e-05,
+        "raw_input_bytes_read": 431
+      },
+      "candidate_count": 1
+    },
+    {
+      "case_id": "B07",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "content witnesses only; no absence guarantee"
+            },
+            "id": "e-projected",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.420505837,
+                13.523420158,
+                13.627466486,
+                19.262358219,
+                19.364538851,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 803,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 1
+      },
+      "selection_seconds": 9.874813258647919e-05,
+      "preprocessing": {
+        "raw_events_scanned": 6,
+        "preprocessing_seconds": 5.243904888629913e-05,
+        "raw_input_bytes_read": 431
+      },
+      "candidate_count": 1
+    },
+    {
+      "case_id": "B08",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                13.627466486,
+                13.678731959,
+                13.729802183,
+                13.780872598,
+                13.831862635,
+                13.882913893,
+                13.934560698,
+                13.985915613,
+                14.037101642,
+                14.087998066,
+                14.140002383,
+                14.192114765,
+                14.243453935,
+                14.294611841,
+                14.345560171,
+                14.396494888,
+                14.447417982,
+                14.498384652,
+                14.549538505,
+                14.601320157,
+                14.652681264,
+                14.703846192,
+                14.755212016,
+                14.806647178,
+                14.858092796,
+                14.909396295,
+                14.960559405,
+                15.011561332,
+                15.062684587,
+                15.113720571,
+                15.164829405,
+                15.216326839,
+                15.267549018,
+                15.318559609,
+                15.369591533,
+                15.420575073,
+                15.473051165,
+                15.524387708999999,
+                15.575416224,
+                15.626202727999999,
+                15.677269697,
+                15.728925073,
+                15.780179689,
+                15.831847944,
+                15.88300622,
+                15.934177153,
+                15.98526343,
+                16.037018001,
+                16.088651612,
+                16.139685227,
+                16.190503847,
+                16.241475165,
+                16.292688169,
+                16.34410217,
+                16.394968398,
+                16.446329543,
+                16.497564773,
+                16.548659408,
+                16.600710489,
+                16.652086974,
+                16.703286682,
+                16.75443867,
+                16.805630537,
+                16.857080197,
+                16.90835631,
+                16.959487206,
+                17.010711238,
+                17.061490663,
+                17.112361555,
+                17.163608069,
+                17.215214344,
+                17.266392982,
+                17.317737061,
+                17.369186964,
+                17.420367466,
+                17.471174025,
+                17.522315393,
+                17.573510785,
+                17.624570452,
+                17.675410324,
+                17.727796547,
+                17.779091303,
+                17.830193784,
+                17.881317715,
+                17.932460481,
+                17.983426511,
+                18.034807474,
+                18.085701552,
+                18.136724112,
+                18.187564446,
+                18.238584931,
+                18.290098983,
+                18.341675563,
+                18.393012253,
+                18.444237948,
+                18.495257167,
+                18.546228234,
+                18.597307802,
+                18.648509254,
+                18.700118218,
+                18.751367329,
+                18.802444512,
+                18.853584644,
+                18.904384161,
+                18.955472568,
+                19.006649422,
+                19.057785854,
+                19.10848674,
+                19.159579335,
+                19.211196262,
+                19.262358219,
+                19.313469592,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 2256,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.0001378171145915985,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00027034245431423187,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B08",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 807,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.00010588951408863068,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00027034245431423187,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B08",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                13.627466486,
+                13.678731959,
+                13.729802183,
+                13.780872598,
+                13.831862635,
+                13.882913893,
+                13.934560698,
+                13.985915613,
+                14.037101642,
+                14.087998066,
+                14.140002383,
+                14.192114765,
+                14.243453935,
+                14.294611841,
+                14.345560171,
+                14.396494888,
+                14.447417982,
+                14.498384652,
+                14.549538505,
+                14.601320157,
+                14.652681264,
+                14.703846192,
+                14.755212016,
+                14.806647178,
+                14.858092796,
+                14.909396295,
+                14.960559405,
+                15.011561332,
+                15.062684587,
+                15.113720571,
+                15.164829405,
+                15.216326839,
+                15.267549018,
+                15.318559609,
+                15.369591533,
+                15.420575073,
+                15.473051165,
+                15.524387708999999,
+                15.575416224,
+                15.626202727999999,
+                15.677269697,
+                15.728925073,
+                15.780179689,
+                15.831847944,
+                15.88300622,
+                15.934177153,
+                15.98526343,
+                16.037018001,
+                16.088651612,
+                16.139685227,
+                16.190503847,
+                16.241475165,
+                16.292688169,
+                16.34410217,
+                16.394968398,
+                16.446329543,
+                16.497564773,
+                16.548659408,
+                16.600710489,
+                16.652086974,
+                16.703286682,
+                16.75443867,
+                16.805630537,
+                16.857080197,
+                16.90835631,
+                16.959487206,
+                17.010711238,
+                17.061490663,
+                17.112361555,
+                17.163608069,
+                17.215214344,
+                17.266392982,
+                17.317737061,
+                17.369186964,
+                17.420367466,
+                17.471174025,
+                17.522315393,
+                17.573510785,
+                17.624570452,
+                17.675410324,
+                17.727796547,
+                17.779091303,
+                17.830193784,
+                17.881317715,
+                17.932460481,
+                17.983426511,
+                18.034807474,
+                18.085701552,
+                18.136724112,
+                18.187564446,
+                18.238584931,
+                18.290098983,
+                18.341675563,
+                18.393012253,
+                18.444237948,
+                18.495257167,
+                18.546228234,
+                18.597307802,
+                18.648509254,
+                18.700118218,
+                18.751367329,
+                18.802444512,
+                18.853584644,
+                18.904384161,
+                18.955472568,
+                19.006649422,
+                19.057785854,
+                19.10848674,
+                19.159579335,
+                19.211196262,
+                19.262358219,
+                19.313469592,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 2256,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 8
+      },
+      "selection_seconds": 0.0011269040405750275,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00027034245431423187,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B08",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                13.627466486,
+                13.678731959,
+                13.729802183,
+                13.780872598,
+                13.831862635,
+                13.882913893,
+                13.934560698,
+                13.985915613,
+                14.037101642,
+                14.087998066,
+                14.140002383,
+                14.192114765,
+                14.243453935,
+                14.294611841,
+                14.345560171,
+                14.396494888,
+                14.447417982,
+                14.498384652,
+                14.549538505,
+                14.601320157,
+                14.652681264,
+                14.703846192,
+                14.755212016,
+                14.806647178,
+                14.858092796,
+                14.909396295,
+                14.960559405,
+                15.011561332,
+                15.062684587,
+                15.113720571,
+                15.164829405,
+                15.216326839,
+                15.267549018,
+                15.318559609,
+                15.369591533,
+                15.420575073,
+                15.473051165,
+                15.524387708999999,
+                15.575416224,
+                15.626202727999999,
+                15.677269697,
+                15.728925073,
+                15.780179689,
+                15.831847944,
+                15.88300622,
+                15.934177153,
+                15.98526343,
+                16.037018001,
+                16.088651612,
+                16.139685227,
+                16.190503847,
+                16.241475165,
+                16.292688169,
+                16.34410217,
+                16.394968398,
+                16.446329543,
+                16.497564773,
+                16.548659408,
+                16.600710489,
+                16.652086974,
+                16.703286682,
+                16.75443867,
+                16.805630537,
+                16.857080197,
+                16.90835631,
+                16.959487206,
+                17.010711238,
+                17.061490663,
+                17.112361555,
+                17.163608069,
+                17.215214344,
+                17.266392982,
+                17.317737061,
+                17.369186964,
+                17.420367466,
+                17.471174025,
+                17.522315393,
+                17.573510785,
+                17.624570452,
+                17.675410324,
+                17.727796547,
+                17.779091303,
+                17.830193784,
+                17.881317715,
+                17.932460481,
+                17.983426511,
+                18.034807474,
+                18.085701552,
+                18.136724112,
+                18.187564446,
+                18.238584931,
+                18.290098983,
+                18.341675563,
+                18.393012253,
+                18.444237948,
+                18.495257167,
+                18.546228234,
+                18.597307802,
+                18.648509254,
+                18.700118218,
+                18.751367329,
+                18.802444512,
+                18.853584644,
+                18.904384161,
+                18.955472568,
+                19.006649422,
+                19.057785854,
+                19.10848674,
+                19.159579335,
+                19.211196262,
+                19.262358219,
+                19.313469592,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 2256,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 8
+      },
+      "selection_seconds": 0.0012303590774536133,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00027034245431423187,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B08",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                13.627466486,
+                13.678731959,
+                13.729802183,
+                13.780872598,
+                13.831862635,
+                13.882913893,
+                13.934560698,
+                13.985915613,
+                14.037101642,
+                14.087998066,
+                14.140002383,
+                14.192114765,
+                14.243453935,
+                14.294611841,
+                14.345560171,
+                14.396494888,
+                14.447417982,
+                14.498384652,
+                14.549538505,
+                14.601320157,
+                14.652681264,
+                14.703846192,
+                14.755212016,
+                14.806647178,
+                14.858092796,
+                14.909396295,
+                14.960559405,
+                15.011561332,
+                15.062684587,
+                15.113720571,
+                15.164829405,
+                15.216326839,
+                15.267549018,
+                15.318559609,
+                15.369591533,
+                15.420575073,
+                15.473051165,
+                15.524387708999999,
+                15.575416224,
+                15.626202727999999,
+                15.677269697,
+                15.728925073,
+                15.780179689,
+                15.831847944,
+                15.88300622,
+                15.934177153,
+                15.98526343,
+                16.037018001,
+                16.088651612,
+                16.139685227,
+                16.190503847,
+                16.241475165,
+                16.292688169,
+                16.34410217,
+                16.394968398,
+                16.446329543,
+                16.497564773,
+                16.548659408,
+                16.600710489,
+                16.652086974,
+                16.703286682,
+                16.75443867,
+                16.805630537,
+                16.857080197,
+                16.90835631,
+                16.959487206,
+                17.010711238,
+                17.061490663,
+                17.112361555,
+                17.163608069,
+                17.215214344,
+                17.266392982,
+                17.317737061,
+                17.369186964,
+                17.420367466,
+                17.471174025,
+                17.522315393,
+                17.573510785,
+                17.624570452,
+                17.675410324,
+                17.727796547,
+                17.779091303,
+                17.830193784,
+                17.881317715,
+                17.932460481,
+                17.983426511,
+                18.034807474,
+                18.085701552,
+                18.136724112,
+                18.187564446,
+                18.238584931,
+                18.290098983,
+                18.341675563,
+                18.393012253,
+                18.444237948,
+                18.495257167,
+                18.546228234,
+                18.597307802,
+                18.648509254,
+                18.700118218,
+                18.751367329,
+                18.802444512,
+                18.853584644,
+                18.904384161,
+                18.955472568,
+                19.006649422,
+                19.057785854,
+                19.10848674,
+                19.159579335,
+                19.211196262,
+                19.262358219,
+                19.313469592,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 2256,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 4
+      },
+      "selection_seconds": 0.0007348209619522095,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.00027034245431423187,
+        "raw_input_bytes_read": 1904
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B09",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "different-device",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 575,
+        "states": [
+          [
+            "UNKNOWN",
+            "no_matching_observation"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 2.4003908038139343e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 8.942931890487671e-05,
+        "raw_input_bytes_read": 377
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B09",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "different-device",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 575,
+        "states": [
+          [
+            "UNKNOWN",
+            "no_matching_observation"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 3.935769200325012e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 8.942931890487671e-05,
+        "raw_input_bytes_read": 377
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B09",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "different-device",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 575,
+        "states": [
+          [
+            "UNKNOWN",
+            "no_matching_observation"
+          ]
+        ],
+        "candidate_checks": 1
+      },
+      "selection_seconds": 9.327568113803864e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 8.942931890487671e-05,
+        "raw_input_bytes_read": 377
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B09",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "different-device",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 575,
+        "states": [
+          [
+            "UNKNOWN",
+            "no_matching_observation"
+          ]
+        ],
+        "candidate_checks": 1
+      },
+      "selection_seconds": 9.880028665065765e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 8.942931890487671e-05,
+        "raw_input_bytes_read": 377
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B09",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "different-device",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-zero",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": []
+            }
+          }
+        ],
+        "serialized_bytes": 575,
+        "states": [
+          [
+            "UNKNOWN",
+            "no_matching_observation"
+          ]
+        ],
+        "candidate_checks": 1
+      },
+      "selection_seconds": 8.402764797210693e-05,
+      "preprocessing": {
+        "raw_events_scanned": 0,
+        "preprocessing_seconds": 8.942931890487671e-05,
+        "raw_input_bytes_read": 377
+      },
+      "candidate_count": 2
+    },
+    {
+      "case_id": "B10",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "unavailable",
+              "attested": false
+            },
+            "id": "e-no-ws",
+            "kind": "ws_timeline",
+            "observation_point": "client_ws",
+            "data": {
+              "times": []
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                13.627466486,
+                13.678731959,
+                13.729802183,
+                13.780872598,
+                13.831862635,
+                13.882913893,
+                13.934560698,
+                13.985915613,
+                14.037101642,
+                14.087998066,
+                14.140002383,
+                14.192114765,
+                14.243453935,
+                14.294611841,
+                14.345560171,
+                14.396494888,
+                14.447417982,
+                14.498384652,
+                14.549538505,
+                14.601320157,
+                14.652681264,
+                14.703846192,
+                14.755212016,
+                14.806647178,
+                14.858092796,
+                14.909396295,
+                14.960559405,
+                15.011561332,
+                15.062684587,
+                15.113720571,
+                15.164829405,
+                15.216326839,
+                15.267549018,
+                15.318559609,
+                15.369591533,
+                15.420575073,
+                15.473051165,
+                15.524387708999999,
+                15.575416224,
+                15.626202727999999,
+                15.677269697,
+                15.728925073,
+                15.780179689,
+                15.831847944,
+                15.88300622,
+                15.934177153,
+                15.98526343,
+                16.037018001,
+                16.088651612,
+                16.139685227,
+                16.190503847,
+                16.241475165,
+                16.292688169,
+                16.34410217,
+                16.394968398,
+                16.446329543,
+                16.497564773,
+                16.548659408,
+                16.600710489,
+                16.652086974,
+                16.703286682,
+                16.75443867,
+                16.805630537,
+                16.857080197,
+                16.90835631,
+                16.959487206,
+                17.010711238,
+                17.061490663,
+                17.112361555,
+                17.163608069,
+                17.215214344,
+                17.266392982,
+                17.317737061,
+                17.369186964,
+                17.420367466,
+                17.471174025,
+                17.522315393,
+                17.573510785,
+                17.624570452,
+                17.675410324,
+                17.727796547,
+                17.779091303,
+                17.830193784,
+                17.881317715,
+                17.932460481,
+                17.983426511,
+                18.034807474,
+                18.085701552,
+                18.136724112,
+                18.187564446,
+                18.238584931,
+                18.290098983,
+                18.341675563,
+                18.393012253,
+                18.444237948,
+                18.495257167,
+                18.546228234,
+                18.597307802,
+                18.648509254,
+                18.700118218,
+                18.751367329,
+                18.802444512,
+                18.853584644,
+                18.904384161,
+                18.955472568,
+                19.006649422,
+                19.057785854,
+                19.10848674,
+                19.159579335,
+                19.211196262,
+                19.262358219,
+                19.313469592,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 2572,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.00012605823576450348,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0003025270998477936,
+        "raw_input_bytes_read": 2194
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B10",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "unavailable",
+              "attested": false
+            },
+            "id": "e-no-ws",
+            "kind": "ws_timeline",
+            "observation_point": "client_ws",
+            "data": {
+              "times": []
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 1123,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.00012754648923873901,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0003025270998477936,
+        "raw_input_bytes_read": 2194
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B10",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "unavailable",
+              "attested": false
+            },
+            "id": "e-no-ws",
+            "kind": "ws_timeline",
+            "observation_point": "client_ws",
+            "data": {
+              "times": []
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 1123,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 4
+      },
+      "selection_seconds": 0.001802287995815277,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0003025270998477936,
+        "raw_input_bytes_read": 2194
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B10",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "unavailable",
+              "attested": false
+            },
+            "id": "e-no-ws",
+            "kind": "ws_timeline",
+            "observation_point": "client_ws",
+            "data": {
+              "times": []
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 1123,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 6
+      },
+      "selection_seconds": 0.002104964107275009,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0003025270998477936,
+        "raw_input_bytes_read": 2194
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B10",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "unavailable",
+              "attested": false
+            },
+            "id": "e-no-ws",
+            "kind": "ws_timeline",
+            "observation_point": "client_ws",
+            "data": {
+              "times": []
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 13.471556054,
+              "end": 19.517561748
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                13.471588617,
+                13.523420158,
+                13.575133094,
+                19.364538851,
+                19.415588236,
+                19.466749204
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 1123,
+        "states": [
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ],
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ]
+        ],
+        "candidate_checks": 6
+      },
+      "selection_seconds": 0.0010905414819717407,
+      "preprocessing": {
+        "raw_events_scanned": 118,
+        "preprocessing_seconds": 0.0003025270998477936,
+        "raw_input_bytes_read": 2194
+      },
+      "candidate_count": 4
+    },
+    {
+      "case_id": "B11",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.25,
+                0.75,
+                1.25,
+                1.75,
+                2.25,
+                2.75,
+                3.25,
+                3.75,
+                4.25,
+                4.75,
+                5.25,
+                5.75,
+                6.25,
+                6.75,
+                7.25,
+                7.75,
+                8.25,
+                8.75,
+                9.25,
+                9.75
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 801,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 5.671195685863495e-05,
+      "preprocessing": {
+        "raw_events_scanned": 20,
+        "preprocessing_seconds": 0.00011632777750492096,
+        "raw_input_bytes_read": 447
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B11",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.25,
+                0.75,
+                1.25,
+                8.75,
+                9.25,
+                9.75
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 744,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 7.382035255432129e-05,
+      "preprocessing": {
+        "raw_events_scanned": 20,
+        "preprocessing_seconds": 0.00011632777750492096,
+        "raw_input_bytes_read": 447
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B11",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.25,
+                0.75,
+                1.25,
+                8.75,
+                9.25,
+                9.75
+              ]
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.25,
+                0.75,
+                1.25,
+                1.75,
+                2.25,
+                2.75,
+                3.25,
+                3.75,
+                4.25,
+                4.75,
+                5.25,
+                5.75,
+                6.25,
+                6.75,
+                7.25,
+                7.75,
+                8.25,
+                8.75,
+                9.25,
+                9.75
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 1190,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 4
+      },
+      "selection_seconds": 0.0004988443106412888,
+      "preprocessing": {
+        "raw_events_scanned": 20,
+        "preprocessing_seconds": 0.00011632777750492096,
+        "raw_input_bytes_read": 447
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B11",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.25,
+                0.75,
+                1.25,
+                1.75,
+                2.25,
+                2.75,
+                3.25,
+                3.75,
+                4.25,
+                4.75,
+                5.25,
+                5.75,
+                6.25,
+                6.75,
+                7.25,
+                7.75,
+                8.25,
+                8.75,
+                9.25,
+                9.75
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 801,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 6
+      },
+      "selection_seconds": 0.00057951919734478,
+      "preprocessing": {
+        "raw_events_scanned": 20,
+        "preprocessing_seconds": 0.00011632777750492096,
+        "raw_input_bytes_read": 447
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B11",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.25,
+                0.75,
+                1.25,
+                1.75,
+                2.25,
+                2.75,
+                3.25,
+                3.75,
+                4.25,
+                4.75,
+                5.25,
+                5.75,
+                6.25,
+                6.75,
+                7.25,
+                7.75,
+                8.25,
+                8.75,
+                9.25,
+                9.75
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 801,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 2
+      },
+      "selection_seconds": 0.0003158729523420334,
+      "preprocessing": {
+        "raw_events_scanned": 20,
+        "preprocessing_seconds": 0.00011632777750492096,
+        "raw_input_bytes_read": 447
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B12",
+      "method": "full_raw",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.005,
+                0.015,
+                0.025,
+                0.035,
+                0.045,
+                0.055,
+                0.065,
+                0.075,
+                0.085,
+                0.095,
+                0.105,
+                0.115,
+                0.125,
+                0.135,
+                0.145,
+                0.155,
+                0.165,
+                0.175,
+                0.185,
+                0.195,
+                0.205,
+                0.215,
+                0.225,
+                0.235,
+                0.245,
+                0.255,
+                0.265,
+                0.275,
+                0.285,
+                0.295,
+                0.305,
+                0.315,
+                0.325,
+                0.335,
+                0.345,
+                0.355,
+                0.365,
+                0.375,
+                0.385,
+                0.395,
+                0.405,
+                0.415,
+                0.425,
+                0.435,
+                0.445,
+                0.455,
+                0.465,
+                0.475,
+                0.485,
+                0.495,
+                0.505,
+                0.515,
+                0.525,
+                0.535,
+                0.545,
+                0.555,
+                0.565,
+                0.575,
+                0.585,
+                0.595,
+                0.605,
+                0.615,
+                0.625,
+                0.635,
+                0.645,
+                0.655,
+                0.665,
+                0.675,
+                0.685,
+                0.695,
+                0.705,
+                0.715,
+                0.725,
+                0.735,
+                0.745,
+                0.755,
+                0.765,
+                0.775,
+                0.785,
+                0.795,
+                0.805,
+                0.815,
+                0.825,
+                0.835,
+                0.845,
+                0.855,
+                0.865,
+                0.875,
+                0.885,
+                0.895,
+                0.905,
+                0.915,
+                0.925,
+                0.935,
+                0.945,
+                0.955,
+                0.965,
+                0.975,
+                0.985,
+                0.995,
+                1.005,
+                1.015,
+                1.025,
+                1.035,
+                1.045,
+                1.055,
+                1.065,
+                1.075,
+                1.085,
+                1.095,
+                1.105,
+                1.115,
+                1.125,
+                1.135,
+                1.145,
+                1.155,
+                1.165,
+                1.175,
+                1.185,
+                1.195,
+                1.205,
+                1.215,
+                1.225,
+                1.235,
+                1.245,
+                1.255,
+                1.265,
+                1.275,
+                1.285,
+                1.295,
+                1.305,
+                1.315,
+                1.325,
+                1.335,
+                1.345,
+                1.355,
+                1.365,
+                1.375,
+                1.385,
+                1.395,
+                1.405,
+                1.415,
+                1.425,
+                1.435,
+                1.445,
+                1.455,
+                1.465,
+                1.475,
+                1.485,
+                1.495,
+                1.505,
+                1.515,
+                1.525,
+                1.535,
+                1.545,
+                1.555,
+                1.565,
+                1.575,
+                1.585,
+                1.595,
+                1.605,
+                1.615,
+                1.625,
+                1.635,
+                1.645,
+                1.655,
+                1.665,
+                1.675,
+                1.685,
+                1.695,
+                1.705,
+                1.715,
+                1.725,
+                1.735,
+                1.745,
+                1.755,
+                1.765,
+                1.775,
+                1.785,
+                1.795,
+                1.805,
+                1.815,
+                1.825,
+                1.835,
+                1.845,
+                1.855,
+                1.865,
+                1.875,
+                1.885,
+                1.895,
+                1.905,
+                1.915,
+                1.925,
+                1.935,
+                1.945,
+                1.955,
+                1.965,
+                1.975,
+                1.985,
+                1.995,
+                2.005,
+                2.015,
+                2.025,
+                2.035,
+                2.045,
+                2.055,
+                2.065,
+                2.075,
+                2.085,
+                2.095,
+                2.105,
+                2.115,
+                2.125,
+                2.135,
+                2.145,
+                2.155,
+                2.165,
+                2.175,
+                2.185,
+                2.195,
+                2.205,
+                2.215,
+                2.225,
+                2.235,
+                2.245,
+                2.255,
+                2.265,
+                2.275,
+                2.285,
+                2.295,
+                2.305,
+                2.315,
+                2.325,
+                2.335,
+                2.345,
+                2.355,
+                2.365,
+                2.375,
+                2.385,
+                2.395,
+                2.405,
+                2.415,
+                2.425,
+                2.435,
+                2.445,
+                2.455,
+                2.465,
+                2.475,
+                2.485,
+                2.495,
+                2.505,
+                2.515,
+                2.525,
+                2.535,
+                2.545,
+                2.555,
+                2.565,
+                2.575,
+                2.585,
+                2.595,
+                2.605,
+                2.615,
+                2.625,
+                2.635,
+                2.645,
+                2.655,
+                2.665,
+                2.675,
+                2.685,
+                2.695,
+                2.705,
+                2.715,
+                2.725,
+                2.735,
+                2.745,
+                2.755,
+                2.765,
+                2.775,
+                2.785,
+                2.795,
+                2.805,
+                2.815,
+                2.825,
+                2.835,
+                2.845,
+                2.855,
+                2.865,
+                2.875,
+                2.885,
+                2.895,
+                2.905,
+                2.915,
+                2.925,
+                2.935,
+                2.945,
+                2.955,
+                2.965,
+                2.975,
+                2.985,
+                2.995,
+                3.005,
+                3.015,
+                3.025,
+                3.035,
+                3.045,
+                3.055,
+                3.065,
+                3.075,
+                3.085,
+                3.095,
+                3.105,
+                3.115,
+                3.125,
+                3.135,
+                3.145,
+                3.155,
+                3.165,
+                3.175,
+                3.185,
+                3.195,
+                3.205,
+                3.215,
+                3.225,
+                3.235,
+                3.245,
+                3.255,
+                3.265,
+                3.275,
+                3.285,
+                3.295,
+                3.305,
+                3.315,
+                3.325,
+                3.335,
+                3.345,
+                3.355,
+                3.365,
+                3.375,
+                3.385,
+                3.395,
+                3.405,
+                3.415,
+                3.425,
+                3.435,
+                3.445,
+                3.455,
+                3.465,
+                3.475,
+                3.485,
+                3.495,
+                3.505,
+                3.515,
+                3.525,
+                3.535,
+                3.545,
+                3.555,
+                3.565,
+                3.575,
+                3.585,
+                3.595,
+                3.605,
+                3.615,
+                3.625,
+                3.635,
+                3.645,
+                3.655,
+                3.665,
+                3.675,
+                3.685,
+                3.695,
+                3.705,
+                3.715,
+                3.725,
+                3.735,
+                3.745,
+                3.755,
+                3.765,
+                3.775,
+                3.785,
+                3.795,
+                3.805,
+                3.815,
+                3.825,
+                3.835,
+                3.845,
+                3.855,
+                3.865,
+                3.875,
+                3.885,
+                3.895,
+                3.905,
+                3.915,
+                3.925,
+                3.935,
+                3.945,
+                3.955,
+                3.965,
+                3.975,
+                3.985,
+                3.995,
+                4.005,
+                4.015,
+                4.025,
+                4.035,
+                4.045,
+                4.055,
+                4.065,
+                4.075,
+                4.085,
+                4.095,
+                4.105,
+                4.115,
+                4.125,
+                4.135,
+                4.145,
+                4.155,
+                4.165,
+                4.175,
+                4.185,
+                4.195,
+                4.205,
+                4.215,
+                4.225,
+                4.235,
+                4.245,
+                4.255,
+                4.265,
+                4.275,
+                4.285,
+                4.295,
+                4.305,
+                4.315,
+                4.325,
+                4.335,
+                4.345,
+                4.355,
+                4.365,
+                4.375,
+                4.385,
+                4.395,
+                4.405,
+                4.415,
+                4.425,
+                4.435,
+                4.445,
+                4.455,
+                4.465,
+                4.475,
+                4.485,
+                4.495,
+                4.505,
+                4.515,
+                4.525,
+                4.535,
+                4.545,
+                4.555,
+                4.565,
+                4.575,
+                4.585,
+                4.595,
+                4.605,
+                4.615,
+                4.625,
+                4.635,
+                4.645,
+                4.655,
+                4.665,
+                4.675,
+                4.685,
+                4.695,
+                4.705,
+                4.715,
+                4.725,
+                4.735,
+                4.745,
+                4.755,
+                4.765,
+                4.775,
+                4.785,
+                4.795,
+                4.805,
+                4.815,
+                4.825,
+                4.835,
+                4.845,
+                4.855,
+                4.865,
+                4.875,
+                4.885,
+                4.895,
+                4.905,
+                4.915,
+                4.925,
+                4.935,
+                4.945,
+                4.955,
+                4.965,
+                4.975,
+                4.985,
+                4.995,
+                5.005,
+                5.015,
+                5.025,
+                5.035,
+                5.045,
+                5.055,
+                5.065,
+                5.075,
+                5.085,
+                5.095,
+                5.105,
+                5.115,
+                5.125,
+                5.135,
+                5.145,
+                5.155,
+                5.165,
+                5.175,
+                5.185,
+                5.195,
+                5.205,
+                5.215,
+                5.225,
+                5.235,
+                5.245,
+                5.255,
+                5.265,
+                5.275,
+                5.285,
+                5.295,
+                5.305,
+                5.315,
+                5.325,
+                5.335,
+                5.345,
+                5.355,
+                5.365,
+                5.375,
+                5.385,
+                5.395,
+                5.405,
+                5.415,
+                5.425,
+                5.435,
+                5.445,
+                5.455,
+                5.465,
+                5.475,
+                5.485,
+                5.495,
+                5.505,
+                5.515,
+                5.525,
+                5.535,
+                5.545,
+                5.555,
+                5.565,
+                5.575,
+                5.585,
+                5.595,
+                5.605,
+                5.615,
+                5.625,
+                5.635,
+                5.645,
+                5.655,
+                5.665,
+                5.675,
+                5.685,
+                5.695,
+                5.705,
+                5.715,
+                5.725,
+                5.735,
+                5.745,
+                5.755,
+                5.765,
+                5.775,
+                5.785,
+                5.795,
+                5.805,
+                5.815,
+                5.825,
+                5.835,
+                5.845,
+                5.855,
+                5.865,
+                5.875,
+                5.885,
+                5.895,
+                5.905,
+                5.915,
+                5.925,
+                5.935,
+                5.945,
+                5.955,
+                5.965,
+                5.975,
+                5.985,
+                5.995,
+                6.005,
+                6.015,
+                6.025,
+                6.035,
+                6.045,
+                6.055,
+                6.065,
+                6.075,
+                6.085,
+                6.095,
+                6.105,
+                6.115,
+                6.125,
+                6.135,
+                6.145,
+                6.155,
+                6.165,
+                6.175,
+                6.185,
+                6.195,
+                6.205,
+                6.215,
+                6.225,
+                6.235,
+                6.245,
+                6.255,
+                6.265,
+                6.275,
+                6.285,
+                6.295,
+                6.305,
+                6.315,
+                6.325,
+                6.335,
+                6.345,
+                6.355,
+                6.365,
+                6.375,
+                6.385,
+                6.395,
+                6.405,
+                6.415,
+                6.425,
+                6.435,
+                6.445,
+                6.455,
+                6.465,
+                6.475,
+                6.485,
+                6.495,
+                6.505,
+                6.515,
+                6.525,
+                6.535,
+                6.545,
+                6.555,
+                6.565,
+                6.575,
+                6.585,
+                6.595,
+                6.605,
+                6.615,
+                6.625,
+                6.635,
+                6.645,
+                6.655,
+                6.665,
+                6.675,
+                6.685,
+                6.695,
+                6.705,
+                6.715,
+                6.725,
+                6.735,
+                6.745,
+                6.755,
+                6.765,
+                6.775,
+                6.785,
+                6.795,
+                6.805,
+                6.815,
+                6.825,
+                6.835,
+                6.845,
+                6.855,
+                6.865,
+                6.875,
+                6.885,
+                6.895,
+                6.905,
+                6.915,
+                6.925,
+                6.935,
+                6.945,
+                6.955,
+                6.965,
+                6.975,
+                6.985,
+                6.995,
+                7.005,
+                7.015,
+                7.025,
+                7.035,
+                7.045,
+                7.055,
+                7.065,
+                7.075,
+                7.085,
+                7.095,
+                7.105,
+                7.115,
+                7.125,
+                7.135,
+                7.145,
+                7.155,
+                7.165,
+                7.175,
+                7.185,
+                7.195,
+                7.205,
+                7.215,
+                7.225,
+                7.235,
+                7.245,
+                7.255,
+                7.265,
+                7.275,
+                7.285,
+                7.295,
+                7.305,
+                7.315,
+                7.325,
+                7.335,
+                7.345,
+                7.355,
+                7.365,
+                7.375,
+                7.385,
+                7.395,
+                7.405,
+                7.415,
+                7.425,
+                7.435,
+                7.445,
+                7.455,
+                7.465,
+                7.475,
+                7.485,
+                7.495,
+                7.505,
+                7.515,
+                7.525,
+                7.535,
+                7.545,
+                7.555,
+                7.565,
+                7.575,
+                7.585,
+                7.595,
+                7.605,
+                7.615,
+                7.625,
+                7.635,
+                7.645,
+                7.655,
+                7.665,
+                7.675,
+                7.685,
+                7.695,
+                7.705,
+                7.715,
+                7.725,
+                7.735,
+                7.745,
+                7.755,
+                7.765,
+                7.775,
+                7.785,
+                7.795,
+                7.805,
+                7.815,
+                7.825,
+                7.835,
+                7.845,
+                7.855,
+                7.865,
+                7.875,
+                7.885,
+                7.895,
+                7.905,
+                7.915,
+                7.925,
+                7.935,
+                7.945,
+                7.955,
+                7.965,
+                7.975,
+                7.985,
+                7.995,
+                8.005,
+                8.015,
+                8.025,
+                8.035,
+                8.045,
+                8.055,
+                8.065,
+                8.075,
+                8.085,
+                8.095,
+                8.105,
+                8.115,
+                8.125,
+                8.135,
+                8.145,
+                8.155,
+                8.165,
+                8.175,
+                8.185,
+                8.195,
+                8.205,
+                8.215,
+                8.225,
+                8.235,
+                8.245,
+                8.255,
+                8.265,
+                8.275,
+                8.285,
+                8.295,
+                8.305,
+                8.315,
+                8.325,
+                8.335,
+                8.345,
+                8.355,
+                8.365,
+                8.375,
+                8.385,
+                8.395,
+                8.405,
+                8.415,
+                8.425,
+                8.435,
+                8.445,
+                8.455,
+                8.465,
+                8.475,
+                8.485,
+                8.495,
+                8.505,
+                8.515,
+                8.525,
+                8.535,
+                8.545,
+                8.555,
+                8.565,
+                8.575,
+                8.585,
+                8.595,
+                8.605,
+                8.615,
+                8.625,
+                8.635,
+                8.645,
+                8.655,
+                8.665,
+                8.675,
+                8.685,
+                8.695,
+                8.705,
+                8.715,
+                8.725,
+                8.735,
+                8.745,
+                8.755,
+                8.765,
+                8.775,
+                8.785,
+                8.795,
+                8.805,
+                8.815,
+                8.825,
+                8.835,
+                8.845,
+                8.855,
+                8.865,
+                8.875,
+                8.885,
+                8.895,
+                8.905,
+                8.915,
+                8.925,
+                8.935,
+                8.945,
+                8.955,
+                8.965,
+                8.975,
+                8.985,
+                8.995,
+                9.005,
+                9.015,
+                9.025,
+                9.035,
+                9.045,
+                9.055,
+                9.065,
+                9.075,
+                9.085,
+                9.095,
+                9.105,
+                9.115,
+                9.125,
+                9.135,
+                9.145,
+                9.155,
+                9.165,
+                9.175,
+                9.185,
+                9.195,
+                9.205,
+                9.215,
+                9.225,
+                9.235,
+                9.245,
+                9.255,
+                9.265,
+                9.275,
+                9.285,
+                9.295,
+                9.305,
+                9.315,
+                9.325,
+                9.335,
+                9.345,
+                9.355,
+                9.365,
+                9.375,
+                9.385,
+                9.395,
+                9.405,
+                9.415,
+                9.425,
+                9.435,
+                9.445,
+                9.455,
+                9.465,
+                9.475,
+                9.485,
+                9.495,
+                9.505,
+                9.515,
+                9.525,
+                9.535,
+                9.545,
+                9.555,
+                9.565,
+                9.575,
+                9.585,
+                9.595,
+                9.605,
+                9.615,
+                9.625,
+                9.635,
+                9.645,
+                9.655,
+                9.665,
+                9.675,
+                9.685,
+                9.695,
+                9.705,
+                9.715,
+                9.725,
+                9.735,
+                9.745,
+                9.755,
+                9.765,
+                9.775,
+                9.785,
+                9.795,
+                9.805,
+                9.815,
+                9.825,
+                9.835,
+                9.845,
+                9.855,
+                9.865,
+                9.875,
+                9.885,
+                9.895,
+                9.905,
+                9.915,
+                9.925,
+                9.935,
+                9.945,
+                9.955,
+                9.965,
+                9.975,
+                9.985,
+                9.995
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 6701,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.0006416626274585724,
+      "preprocessing": {
+        "raw_events_scanned": 1000,
+        "preprocessing_seconds": 0.001432301476597786,
+        "raw_input_bytes_read": 6347
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B12",
+      "method": "generic_projection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.005,
+                0.015,
+                0.025,
+                9.975,
+                9.985,
+                9.995
+              ]
+            }
+          }
+        ],
+        "serialized_bytes": 750,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "UNKNOWN",
+            "coverage_not_complete"
+          ]
+        ],
+        "candidate_checks": 0
+      },
+      "selection_seconds": 0.0003516189754009247,
+      "preprocessing": {
+        "raw_events_scanned": 1000,
+        "preprocessing_seconds": 0.001432301476597786,
+        "raw_input_bytes_read": 6347
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B12",
+      "method": "per_claim_rule",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "partial",
+              "attested": false,
+              "basis": "first/last three; absence and max-gap coverage not preserved"
+            },
+            "id": "e-source-projection",
+            "kind": "source_timeline",
+            "observation_point": "source_sender",
+            "data": {
+              "times": [
+                0.005,
+                0.015,
+                0.025,
+                9.975,
+                9.985,
+                9.995
+              ]
+            }
+          },
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 1000,
+              "max_adjacent_gap": 0.010000000000001563
+            },
+            "lineage": {
+              "source_digest": "9edd2e3b1a2221d3438a0f9d5c019b08cf49c1c44ce6f623aa83d4f3573c9875",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 1000
+            }
+          }
+        ],
+        "serialized_bytes": 1326,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 5
+      },
+      "selection_seconds": 0.0035104136914014816,
+      "preprocessing": {
+        "raw_events_scanned": 1000,
+        "preprocessing_seconds": 0.001432301476597786,
+        "raw_input_bytes_read": 6347
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B12",
+      "method": "rule_union_prune",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 1000,
+              "max_adjacent_gap": 0.010000000000001563
+            },
+            "lineage": {
+              "source_digest": "9edd2e3b1a2221d3438a0f9d5c019b08cf49c1c44ce6f623aa83d4f3573c9875",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 1000
+            }
+          }
+        ],
+        "serialized_bytes": 931,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 7
+      },
+      "selection_seconds": 0.003970395773649216,
+      "preprocessing": {
+        "raw_events_scanned": 1000,
+        "preprocessing_seconds": 0.001432301476597786,
+        "raw_input_bytes_read": 6347
+      },
+      "candidate_count": 3
+    },
+    {
+      "case_id": "B12",
+      "method": "joint_contract_selection",
+      "result": {
+        "selected_evidence": [
+          {
+            "scope": "scope-930ab10e5d34",
+            "subject": {
+              "device": "d0",
+              "topic": "event_tick",
+              "session": "nf-epoch0"
+            },
+            "window": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "coverage": {
+              "mode": "complete",
+              "attested": true,
+              "basis": "controlled sender ledger, not physical-device completeness"
+            },
+            "id": "e-source-stats",
+            "kind": "source_stats",
+            "observation_point": "source_sender",
+            "data": {
+              "count": 1000,
+              "max_adjacent_gap": 0.010000000000001563
+            },
+            "lineage": {
+              "source_digest": "9edd2e3b1a2221d3438a0f9d5c019b08cf49c1c44ce6f623aa83d4f3573c9875",
+              "operation": "count and max adjacent difference in declared window",
+              "scanned_events": 1000
+            }
+          }
+        ],
+        "serialized_bytes": 931,
+        "states": [
+          [
+            "REFUTED",
+            "positive_event_witness"
+          ],
+          [
+            "REFUTED",
+            "complete_adjacent_gap"
+          ]
+        ],
+        "candidate_checks": 3
+      },
+      "selection_seconds": 0.0020473655313253403,
+      "preprocessing": {
+        "raw_events_scanned": 1000,
+        "preprocessing_seconds": 0.001432301476597786,
+        "raw_input_bytes_read": 6347
+      },
+      "candidate_count": 3
+    }
+  ],
+  "wall_seconds": 0.03919311612844467,
+  "network_calls": 0,
+  "model_calls": 0,
+  "note": "local typed claims and payload selection; bytes are not tokens"
+}

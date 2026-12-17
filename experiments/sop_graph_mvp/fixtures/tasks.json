@@ -1,0 +1,270 @@
+[
+  {
+    "id": "M01",
+    "llm_safe": true,
+    "source_kind": "historical_real_capture_replay",
+    "public": {
+      "scope": "scope-930ab10e5d34",
+      "symptoms": [
+        "fields_mode"
+      ],
+      "anchors": {
+        "app": "a",
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "rule",
+        "session",
+        "ws",
+        "source",
+        "registry",
+        "related_rules"
+      ]
+    }
+  },
+  {
+    "id": "M02",
+    "llm_safe": true,
+    "source_kind": "historical_real_capture_replay",
+    "public": {
+      "scope": "scope-1d6acecb0e8f",
+      "symptoms": [
+        "fields_mode"
+      ],
+      "anchors": {
+        "app": "left",
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "left-epoch0"
+      },
+      "window": {
+        "start": 1.295451628,
+        "end": 3.29673607
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "rule",
+        "session",
+        "ws",
+        "source",
+        "registry",
+        "related_rules"
+      ]
+    }
+  },
+  {
+    "id": "M03",
+    "llm_safe": true,
+    "source_kind": "historical_real_capture_replay",
+    "public": {
+      "scope": "scope-4bce25e8d9f3",
+      "symptoms": [
+        "fields_mode"
+      ],
+      "anchors": {
+        "app": "a",
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.312720009,
+        "end": 3.362509115
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "rule",
+        "session",
+        "ws",
+        "source",
+        "registry",
+        "related_rules"
+      ]
+    }
+  },
+  {
+    "id": "M04",
+    "llm_safe": true,
+    "source_kind": "historical_real_capture_replay",
+    "public": {
+      "scope": "scope-930ab10e5d34",
+      "symptoms": [
+        "no_update"
+      ],
+      "anchors": {
+        "app": "nf",
+        "device": "d1",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "rule",
+        "session",
+        "ws",
+        "source",
+        "registry",
+        "related_rules"
+      ]
+    }
+  },
+  {
+    "id": "M05",
+    "llm_safe": true,
+    "source_kind": "historical_real_capture_replay",
+    "public": {
+      "scope": "scope-930ab10e5d34",
+      "symptoms": [
+        "no_update"
+      ],
+      "anchors": {
+        "app": "nf",
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "nf-epoch0"
+      },
+      "window": {
+        "start": 13.471556054,
+        "end": 19.517561748
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "rule",
+        "session",
+        "ws",
+        "source",
+        "registry",
+        "related_rules"
+      ]
+    }
+  },
+  {
+    "id": "M06",
+    "llm_safe": true,
+    "source_kind": "historical_controlled_client_observations_with_reconstructed_graph",
+    "public": {
+      "scope": "scope-1045b6faecc5",
+      "symptoms": [
+        "intermittent"
+      ],
+      "anchors": {
+        "app": "demo_client",
+        "device": "sensor0",
+        "topic": "event_tick",
+        "session": "client-session"
+      },
+      "window": {
+        "start": 0,
+        "end": 11
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "session",
+        "source",
+        "client"
+      ]
+    }
+  },
+  {
+    "id": "M07",
+    "llm_safe": true,
+    "source_kind": "historical_controlled_client_observations_with_reconstructed_graph",
+    "public": {
+      "scope": "scope-9a6ca0d6f146",
+      "symptoms": [
+        "intermittent"
+      ],
+      "anchors": {
+        "app": "demo_client",
+        "device": "sensor0",
+        "topic": "event_tick",
+        "session": "client-session"
+      },
+      "window": {
+        "start": 0,
+        "end": 11
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "session",
+        "source",
+        "client"
+      ]
+    }
+  },
+  {
+    "id": "M08",
+    "llm_safe": true,
+    "source_kind": "synthetic_config_uncertainty_on_historical_capture",
+    "public": {
+      "scope": "scope-543725fa6288",
+      "symptoms": [
+        "fields_mode"
+      ],
+      "anchors": {
+        "app": "a",
+        "device": "d0",
+        "topic": "event_tick",
+        "session": "a-epoch0"
+      },
+      "window": {
+        "start": 1.2919259269999999,
+        "end": 3.339257308
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "rule",
+        "session",
+        "ws",
+        "source",
+        "registry",
+        "related_rules"
+      ]
+    }
+  },
+  {
+    "id": "M09",
+    "llm_safe": false,
+    "source_kind": "frozen_cluster_metadata_only",
+    "public": {
+      "scope": "scope-99009ab4c147",
+      "symptoms": [
+        "no_update"
+      ],
+      "anchors": {
+        "app": "app_location",
+        "device": "gnss",
+        "topic": "event_on_full_rmc"
+      },
+      "window": {
+        "start": 0,
+        "end": 11
+      },
+      "tool_budget": 10,
+      "available_tools": [
+        "ground",
+        "rule",
+        "related_rules"
+      ]
+    }
+  }
+]

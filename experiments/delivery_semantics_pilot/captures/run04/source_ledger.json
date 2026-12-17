@@ -1,0 +1,6292 @@
+[
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 0.592430188,
+    "parsed": {
+      "black": 100,
+      "sequence": 1,
+      "white": 10
+    },
+    "phase": "setup",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 1
+    },
+    "rpc_ok": true,
+    "send_started": 0.590049699
+  },
+  {
+    "device_name": "d1",
+    "device_topic": "event_tick",
+    "elapsed": 0.592979987,
+    "parsed": {
+      "black": 200,
+      "sequence": 2,
+      "white": 20
+    },
+    "phase": "setup",
+    "raw": {
+      "raw_value": "d1",
+      "sequence": 2
+    },
+    "rpc_ok": true,
+    "send_started": 0.592450842
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.313819038,
+    "parsed": {
+      "black": 300,
+      "sequence": 3,
+      "white": 30
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 3
+    },
+    "rpc_ok": true,
+    "send_started": 1.312763076
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.364715002,
+    "parsed": {
+      "black": 400,
+      "sequence": 4,
+      "white": 40
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 4
+    },
+    "rpc_ok": true,
+    "send_started": 1.364077695
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.415433526,
+    "parsed": {
+      "black": 500,
+      "sequence": 5,
+      "white": 50
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 5
+    },
+    "rpc_ok": true,
+    "send_started": 1.4149413100000001
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.466230039,
+    "parsed": {
+      "black": 600,
+      "sequence": 6,
+      "white": 60
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 6
+    },
+    "rpc_ok": true,
+    "send_started": 1.465610512
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.5175579940000001,
+    "parsed": {
+      "black": 700,
+      "sequence": 7,
+      "white": 70
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 7
+    },
+    "rpc_ok": true,
+    "send_started": 1.517044455
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.568580736,
+    "parsed": {
+      "black": 800,
+      "sequence": 8,
+      "white": 80
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 8
+    },
+    "rpc_ok": true,
+    "send_started": 1.5677615679999999
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.61953089,
+    "parsed": {
+      "black": 900,
+      "sequence": 9,
+      "white": 90
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 9
+    },
+    "rpc_ok": true,
+    "send_started": 1.618665428
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.6707467889999998,
+    "parsed": {
+      "black": 1000,
+      "sequence": 10,
+      "white": 100
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 10
+    },
+    "rpc_ok": true,
+    "send_started": 1.6698742279999998
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.722179617,
+    "parsed": {
+      "black": 1100,
+      "sequence": 11,
+      "white": 110
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 11
+    },
+    "rpc_ok": true,
+    "send_started": 1.721467644
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.7732072410000002,
+    "parsed": {
+      "black": 1200,
+      "sequence": 12,
+      "white": 120
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 12
+    },
+    "rpc_ok": true,
+    "send_started": 1.772413072
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.8241894410000001,
+    "parsed": {
+      "black": 1300,
+      "sequence": 13,
+      "white": 130
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 13
+    },
+    "rpc_ok": true,
+    "send_started": 1.8233751470000001
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.875327948,
+    "parsed": {
+      "black": 1400,
+      "sequence": 14,
+      "white": 140
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 14
+    },
+    "rpc_ok": true,
+    "send_started": 1.8746102869999999
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.9266763,
+    "parsed": {
+      "black": 1500,
+      "sequence": 15,
+      "white": 150
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 15
+    },
+    "rpc_ok": true,
+    "send_started": 1.925821265
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 1.977771541,
+    "parsed": {
+      "black": 1600,
+      "sequence": 16,
+      "white": 160
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 16
+    },
+    "rpc_ok": true,
+    "send_started": 1.977031454
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.029523598,
+    "parsed": {
+      "black": 1700,
+      "sequence": 17,
+      "white": 170
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 17
+    },
+    "rpc_ok": true,
+    "send_started": 2.028614299
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.080630616,
+    "parsed": {
+      "black": 1800,
+      "sequence": 18,
+      "white": 180
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 18
+    },
+    "rpc_ok": true,
+    "send_started": 2.079837889
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.131703415,
+    "parsed": {
+      "black": 1900,
+      "sequence": 19,
+      "white": 190
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 19
+    },
+    "rpc_ok": true,
+    "send_started": 2.130960886
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.182639146,
+    "parsed": {
+      "black": 2000,
+      "sequence": 20,
+      "white": 200
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 20
+    },
+    "rpc_ok": true,
+    "send_started": 2.18193164
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.233440631,
+    "parsed": {
+      "black": 2100,
+      "sequence": 21,
+      "white": 210
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 21
+    },
+    "rpc_ok": true,
+    "send_started": 2.232719394
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.284550767,
+    "parsed": {
+      "black": 2200,
+      "sequence": 22,
+      "white": 220
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 22
+    },
+    "rpc_ok": true,
+    "send_started": 2.283772085
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.3362296860000002,
+    "parsed": {
+      "black": 2300,
+      "sequence": 23,
+      "white": 230
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 23
+    },
+    "rpc_ok": true,
+    "send_started": 2.335584942
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.387378466,
+    "parsed": {
+      "black": 2400,
+      "sequence": 24,
+      "white": 240
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 24
+    },
+    "rpc_ok": true,
+    "send_started": 2.386492993
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.438862515,
+    "parsed": {
+      "black": 2500,
+      "sequence": 25,
+      "white": 250
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 25
+    },
+    "rpc_ok": true,
+    "send_started": 2.438059948
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.48993629,
+    "parsed": {
+      "black": 2600,
+      "sequence": 26,
+      "white": 260
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 26
+    },
+    "rpc_ok": true,
+    "send_started": 2.489168868
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.541731825,
+    "parsed": {
+      "black": 2700,
+      "sequence": 27,
+      "white": 270
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 27
+    },
+    "rpc_ok": true,
+    "send_started": 2.540947886
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.592878432,
+    "parsed": {
+      "black": 2800,
+      "sequence": 28,
+      "white": 280
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 28
+    },
+    "rpc_ok": true,
+    "send_started": 2.592066686
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.644270713,
+    "parsed": {
+      "black": 2900,
+      "sequence": 29,
+      "white": 290
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 29
+    },
+    "rpc_ok": true,
+    "send_started": 2.643519332
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.695458541,
+    "parsed": {
+      "black": 3000,
+      "sequence": 30,
+      "white": 300
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 30
+    },
+    "rpc_ok": true,
+    "send_started": 2.694562492
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.747282596,
+    "parsed": {
+      "black": 3100,
+      "sequence": 31,
+      "white": 310
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 31
+    },
+    "rpc_ok": true,
+    "send_started": 2.746487687
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.798425787,
+    "parsed": {
+      "black": 3200,
+      "sequence": 32,
+      "white": 320
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 32
+    },
+    "rpc_ok": true,
+    "send_started": 2.797595099
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.849774135,
+    "parsed": {
+      "black": 3300,
+      "sequence": 33,
+      "white": 330
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 33
+    },
+    "rpc_ok": true,
+    "send_started": 2.849055645
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.9008876089999998,
+    "parsed": {
+      "black": 3400,
+      "sequence": 34,
+      "white": 340
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 34
+    },
+    "rpc_ok": true,
+    "send_started": 2.900067083
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 2.95169139,
+    "parsed": {
+      "black": 3500,
+      "sequence": 35,
+      "white": 350
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 35
+    },
+    "rpc_ok": true,
+    "send_started": 2.950921113
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 3.002695505,
+    "parsed": {
+      "black": 3600,
+      "sequence": 36,
+      "white": 360
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 36
+    },
+    "rpc_ok": true,
+    "send_started": 3.001938211
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 3.054453163,
+    "parsed": {
+      "black": 3700,
+      "sequence": 37,
+      "white": 370
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 37
+    },
+    "rpc_ok": true,
+    "send_started": 3.053635854
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 3.105541046,
+    "parsed": {
+      "black": 3800,
+      "sequence": 38,
+      "white": 380
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 38
+    },
+    "rpc_ok": true,
+    "send_started": 3.104724549
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 3.158725815,
+    "parsed": {
+      "black": 3900,
+      "sequence": 39,
+      "white": 390
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 39
+    },
+    "rpc_ok": true,
+    "send_started": 3.157936972
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 3.209831622,
+    "parsed": {
+      "black": 4000,
+      "sequence": 40,
+      "white": 400
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 40
+    },
+    "rpc_ok": true,
+    "send_started": 3.209033987
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 3.260725335,
+    "parsed": {
+      "black": 4100,
+      "sequence": 41,
+      "white": 410
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 41
+    },
+    "rpc_ok": true,
+    "send_started": 3.259898477
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 3.311828928,
+    "parsed": {
+      "black": 4200,
+      "sequence": 42,
+      "white": 420
+    },
+    "phase": "normal",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 42
+    },
+    "rpc_ok": true,
+    "send_started": 3.311033969
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.36355565,
+    "parsed": {
+      "black": 4300,
+      "sequence": 43,
+      "white": 430
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 43
+    },
+    "rpc_ok": true,
+    "send_started": 4.362646899
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.374640595,
+    "parsed": {
+      "black": 4400,
+      "sequence": 44,
+      "white": 440
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 44
+    },
+    "rpc_ok": true,
+    "send_started": 4.373879088
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.385609552,
+    "parsed": {
+      "black": 4500,
+      "sequence": 45,
+      "white": 450
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 45
+    },
+    "rpc_ok": true,
+    "send_started": 4.384899003
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.3966712470000004,
+    "parsed": {
+      "black": 4600,
+      "sequence": 46,
+      "white": 460
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 46
+    },
+    "rpc_ok": true,
+    "send_started": 4.395843074
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.407707642,
+    "parsed": {
+      "black": 4700,
+      "sequence": 47,
+      "white": 470
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 47
+    },
+    "rpc_ok": true,
+    "send_started": 4.40694492
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.418885583,
+    "parsed": {
+      "black": 4800,
+      "sequence": 48,
+      "white": 480
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 48
+    },
+    "rpc_ok": true,
+    "send_started": 4.418032912
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.429712464,
+    "parsed": {
+      "black": 4900,
+      "sequence": 49,
+      "white": 490
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 49
+    },
+    "rpc_ok": true,
+    "send_started": 4.42909279
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.440780026,
+    "parsed": {
+      "black": 5000,
+      "sequence": 50,
+      "white": 500
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 50
+    },
+    "rpc_ok": true,
+    "send_started": 4.439993975
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.451949927,
+    "parsed": {
+      "black": 5100,
+      "sequence": 51,
+      "white": 510
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 51
+    },
+    "rpc_ok": true,
+    "send_started": 4.451058598
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.463180207,
+    "parsed": {
+      "black": 5200,
+      "sequence": 52,
+      "white": 520
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 52
+    },
+    "rpc_ok": true,
+    "send_started": 4.462240199
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.474211378,
+    "parsed": {
+      "black": 5300,
+      "sequence": 53,
+      "white": 530
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 53
+    },
+    "rpc_ok": true,
+    "send_started": 4.473257365
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.485390985,
+    "parsed": {
+      "black": 5400,
+      "sequence": 54,
+      "white": 540
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 54
+    },
+    "rpc_ok": true,
+    "send_started": 4.48459452
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.496458278,
+    "parsed": {
+      "black": 5500,
+      "sequence": 55,
+      "white": 550
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 55
+    },
+    "rpc_ok": true,
+    "send_started": 4.495654556
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.507372872,
+    "parsed": {
+      "black": 5600,
+      "sequence": 56,
+      "white": 560
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 56
+    },
+    "rpc_ok": true,
+    "send_started": 4.506700843
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.518978197,
+    "parsed": {
+      "black": 5700,
+      "sequence": 57,
+      "white": 570
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 57
+    },
+    "rpc_ok": true,
+    "send_started": 4.517653328
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.530318665,
+    "parsed": {
+      "black": 5800,
+      "sequence": 58,
+      "white": 580
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 58
+    },
+    "rpc_ok": true,
+    "send_started": 4.529692151
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.541428303,
+    "parsed": {
+      "black": 5900,
+      "sequence": 59,
+      "white": 590
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 59
+    },
+    "rpc_ok": true,
+    "send_started": 4.540603547
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.552562771,
+    "parsed": {
+      "black": 6000,
+      "sequence": 60,
+      "white": 600
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 60
+    },
+    "rpc_ok": true,
+    "send_started": 4.551803215
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.563597452,
+    "parsed": {
+      "black": 6100,
+      "sequence": 61,
+      "white": 610
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 61
+    },
+    "rpc_ok": true,
+    "send_started": 4.562882892
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.574797933,
+    "parsed": {
+      "black": 6200,
+      "sequence": 62,
+      "white": 620
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 62
+    },
+    "rpc_ok": true,
+    "send_started": 4.573977174
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.585810461,
+    "parsed": {
+      "black": 6300,
+      "sequence": 63,
+      "white": 630
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 63
+    },
+    "rpc_ok": true,
+    "send_started": 4.585188589
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.596983657,
+    "parsed": {
+      "black": 6400,
+      "sequence": 64,
+      "white": 640
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 64
+    },
+    "rpc_ok": true,
+    "send_started": 4.596145861
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.607924097,
+    "parsed": {
+      "black": 6500,
+      "sequence": 65,
+      "white": 650
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 65
+    },
+    "rpc_ok": true,
+    "send_started": 4.607250714
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.619087219,
+    "parsed": {
+      "black": 6600,
+      "sequence": 66,
+      "white": 660
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 66
+    },
+    "rpc_ok": true,
+    "send_started": 4.618257949
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.630303415,
+    "parsed": {
+      "black": 6700,
+      "sequence": 67,
+      "white": 670
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 67
+    },
+    "rpc_ok": true,
+    "send_started": 4.629473164
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.641391547,
+    "parsed": {
+      "black": 6800,
+      "sequence": 68,
+      "white": 680
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 68
+    },
+    "rpc_ok": true,
+    "send_started": 4.640627021
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.652496092,
+    "parsed": {
+      "black": 6900,
+      "sequence": 69,
+      "white": 690
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 69
+    },
+    "rpc_ok": true,
+    "send_started": 4.651714801
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.663574988,
+    "parsed": {
+      "black": 7000,
+      "sequence": 70,
+      "white": 700
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 70
+    },
+    "rpc_ok": true,
+    "send_started": 4.662799142
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.674597115,
+    "parsed": {
+      "black": 7100,
+      "sequence": 71,
+      "white": 710
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 71
+    },
+    "rpc_ok": true,
+    "send_started": 4.6738524869999996
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.686394766,
+    "parsed": {
+      "black": 7200,
+      "sequence": 72,
+      "white": 720
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 72
+    },
+    "rpc_ok": true,
+    "send_started": 4.685616098
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.697522528,
+    "parsed": {
+      "black": 7300,
+      "sequence": 73,
+      "white": 730
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 73
+    },
+    "rpc_ok": true,
+    "send_started": 4.69673139
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.708756434,
+    "parsed": {
+      "black": 7400,
+      "sequence": 74,
+      "white": 740
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 74
+    },
+    "rpc_ok": true,
+    "send_started": 4.707897782
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.719835862,
+    "parsed": {
+      "black": 7500,
+      "sequence": 75,
+      "white": 750
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 75
+    },
+    "rpc_ok": true,
+    "send_started": 4.7190298120000005
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.730844563,
+    "parsed": {
+      "black": 7600,
+      "sequence": 76,
+      "white": 760
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 76
+    },
+    "rpc_ok": true,
+    "send_started": 4.7300518369999995
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.7418667039999995,
+    "parsed": {
+      "black": 7700,
+      "sequence": 77,
+      "white": 770
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 77
+    },
+    "rpc_ok": true,
+    "send_started": 4.741146118
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.752877767,
+    "parsed": {
+      "black": 7800,
+      "sequence": 78,
+      "white": 780
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 78
+    },
+    "rpc_ok": true,
+    "send_started": 4.752118404
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.763918475,
+    "parsed": {
+      "black": 7900,
+      "sequence": 79,
+      "white": 790
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 79
+    },
+    "rpc_ok": true,
+    "send_started": 4.763199701
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.774898593,
+    "parsed": {
+      "black": 8000,
+      "sequence": 80,
+      "white": 800
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 80
+    },
+    "rpc_ok": true,
+    "send_started": 4.774171222
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.785923821,
+    "parsed": {
+      "black": 8100,
+      "sequence": 81,
+      "white": 810
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 81
+    },
+    "rpc_ok": true,
+    "send_started": 4.785229617
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.797294625,
+    "parsed": {
+      "black": 8200,
+      "sequence": 82,
+      "white": 820
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 82
+    },
+    "rpc_ok": true,
+    "send_started": 4.796521334
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.808485418,
+    "parsed": {
+      "black": 8300,
+      "sequence": 83,
+      "white": 830
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 83
+    },
+    "rpc_ok": true,
+    "send_started": 4.807636758
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.819658548,
+    "parsed": {
+      "black": 8400,
+      "sequence": 84,
+      "white": 840
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 84
+    },
+    "rpc_ok": true,
+    "send_started": 4.818824933
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.830730324,
+    "parsed": {
+      "black": 8500,
+      "sequence": 85,
+      "white": 850
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 85
+    },
+    "rpc_ok": true,
+    "send_started": 4.829930718
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.841748619,
+    "parsed": {
+      "black": 8600,
+      "sequence": 86,
+      "white": 860
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 86
+    },
+    "rpc_ok": true,
+    "send_started": 4.841033501
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.852869787,
+    "parsed": {
+      "black": 8700,
+      "sequence": 87,
+      "white": 870
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 87
+    },
+    "rpc_ok": true,
+    "send_started": 4.85209117
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.864072337,
+    "parsed": {
+      "black": 8800,
+      "sequence": 88,
+      "white": 880
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 88
+    },
+    "rpc_ok": true,
+    "send_started": 4.863229817
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.875222252,
+    "parsed": {
+      "black": 8900,
+      "sequence": 89,
+      "white": 890
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 89
+    },
+    "rpc_ok": true,
+    "send_started": 4.874416465
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.886216021,
+    "parsed": {
+      "black": 9000,
+      "sequence": 90,
+      "white": 900
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 90
+    },
+    "rpc_ok": true,
+    "send_started": 4.885478555
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.8973059580000005,
+    "parsed": {
+      "black": 9100,
+      "sequence": 91,
+      "white": 910
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 91
+    },
+    "rpc_ok": true,
+    "send_started": 4.896556712
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.908717805,
+    "parsed": {
+      "black": 9200,
+      "sequence": 92,
+      "white": 920
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 92
+    },
+    "rpc_ok": true,
+    "send_started": 4.908051485
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.919763538,
+    "parsed": {
+      "black": 9300,
+      "sequence": 93,
+      "white": 930
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 93
+    },
+    "rpc_ok": true,
+    "send_started": 4.919057625
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.930896394,
+    "parsed": {
+      "black": 9400,
+      "sequence": 94,
+      "white": 940
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 94
+    },
+    "rpc_ok": true,
+    "send_started": 4.930079188
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.941958415,
+    "parsed": {
+      "black": 9500,
+      "sequence": 95,
+      "white": 950
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 95
+    },
+    "rpc_ok": true,
+    "send_started": 4.941198234
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.953090793,
+    "parsed": {
+      "black": 9600,
+      "sequence": 96,
+      "white": 960
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 96
+    },
+    "rpc_ok": true,
+    "send_started": 4.952282639
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.9641417709999995,
+    "parsed": {
+      "black": 9700,
+      "sequence": 97,
+      "white": 970
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 97
+    },
+    "rpc_ok": true,
+    "send_started": 4.963414321
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.9751662020000005,
+    "parsed": {
+      "black": 9800,
+      "sequence": 98,
+      "white": 980
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 98
+    },
+    "rpc_ok": true,
+    "send_started": 4.974435302
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.986199073,
+    "parsed": {
+      "black": 9900,
+      "sequence": 99,
+      "white": 990
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 99
+    },
+    "rpc_ok": true,
+    "send_started": 4.985426137
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 4.997245645,
+    "parsed": {
+      "black": 10000,
+      "sequence": 100,
+      "white": 1000
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 100
+    },
+    "rpc_ok": true,
+    "send_started": 4.996532775
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.008905249,
+    "parsed": {
+      "black": 10100,
+      "sequence": 101,
+      "white": 1010
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 101
+    },
+    "rpc_ok": true,
+    "send_started": 5.00820364
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.020351937,
+    "parsed": {
+      "black": 10200,
+      "sequence": 102,
+      "white": 1020
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 102
+    },
+    "rpc_ok": true,
+    "send_started": 5.019581204
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.031463499,
+    "parsed": {
+      "black": 10300,
+      "sequence": 103,
+      "white": 1030
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 103
+    },
+    "rpc_ok": true,
+    "send_started": 5.030645615
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.042593406,
+    "parsed": {
+      "black": 10400,
+      "sequence": 104,
+      "white": 1040
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 104
+    },
+    "rpc_ok": true,
+    "send_started": 5.041805133
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.053620318,
+    "parsed": {
+      "black": 10500,
+      "sequence": 105,
+      "white": 1050
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 105
+    },
+    "rpc_ok": true,
+    "send_started": 5.052892331
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.064641246,
+    "parsed": {
+      "black": 10600,
+      "sequence": 106,
+      "white": 1060
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 106
+    },
+    "rpc_ok": true,
+    "send_started": 5.063907603
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.075691859,
+    "parsed": {
+      "black": 10700,
+      "sequence": 107,
+      "white": 1070
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 107
+    },
+    "rpc_ok": true,
+    "send_started": 5.074915139
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.086674451,
+    "parsed": {
+      "black": 10800,
+      "sequence": 108,
+      "white": 1080
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 108
+    },
+    "rpc_ok": true,
+    "send_started": 5.085998909
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.097686293,
+    "parsed": {
+      "black": 10900,
+      "sequence": 109,
+      "white": 1090
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 109
+    },
+    "rpc_ok": true,
+    "send_started": 5.096944773
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.108609272,
+    "parsed": {
+      "black": 11000,
+      "sequence": 110,
+      "white": 1100
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 110
+    },
+    "rpc_ok": true,
+    "send_started": 5.107960505
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.119725803,
+    "parsed": {
+      "black": 11100,
+      "sequence": 111,
+      "white": 1110
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 111
+    },
+    "rpc_ok": true,
+    "send_started": 5.11899158
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.130839152,
+    "parsed": {
+      "black": 11200,
+      "sequence": 112,
+      "white": 1120
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 112
+    },
+    "rpc_ok": true,
+    "send_started": 5.130059127
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.141868699,
+    "parsed": {
+      "black": 11300,
+      "sequence": 113,
+      "white": 1130
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 113
+    },
+    "rpc_ok": true,
+    "send_started": 5.141055575
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.153108981,
+    "parsed": {
+      "black": 11400,
+      "sequence": 114,
+      "white": 1140
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 114
+    },
+    "rpc_ok": true,
+    "send_started": 5.152194594
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.164096937,
+    "parsed": {
+      "black": 11500,
+      "sequence": 115,
+      "white": 1150
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 115
+    },
+    "rpc_ok": true,
+    "send_started": 5.163344379
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.175184808,
+    "parsed": {
+      "black": 11600,
+      "sequence": 116,
+      "white": 1160
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 116
+    },
+    "rpc_ok": true,
+    "send_started": 5.174432566
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.18625849,
+    "parsed": {
+      "black": 11700,
+      "sequence": 117,
+      "white": 1170
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 117
+    },
+    "rpc_ok": true,
+    "send_started": 5.185529867
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.197249062,
+    "parsed": {
+      "black": 11800,
+      "sequence": 118,
+      "white": 1180
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 118
+    },
+    "rpc_ok": true,
+    "send_started": 5.196488548
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.208317483,
+    "parsed": {
+      "black": 11900,
+      "sequence": 119,
+      "white": 1190
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 119
+    },
+    "rpc_ok": true,
+    "send_started": 5.207515793
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.219399595,
+    "parsed": {
+      "black": 12000,
+      "sequence": 120,
+      "white": 1200
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 120
+    },
+    "rpc_ok": true,
+    "send_started": 5.218594398
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.23056012,
+    "parsed": {
+      "black": 12100,
+      "sequence": 121,
+      "white": 1210
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 121
+    },
+    "rpc_ok": true,
+    "send_started": 5.229835718
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.241620198,
+    "parsed": {
+      "black": 12200,
+      "sequence": 122,
+      "white": 1220
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 122
+    },
+    "rpc_ok": true,
+    "send_started": 5.240858394
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.252673632,
+    "parsed": {
+      "black": 12300,
+      "sequence": 123,
+      "white": 1230
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 123
+    },
+    "rpc_ok": true,
+    "send_started": 5.251880934
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.263777257,
+    "parsed": {
+      "black": 12400,
+      "sequence": 124,
+      "white": 1240
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 124
+    },
+    "rpc_ok": true,
+    "send_started": 5.262962166
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.274795235,
+    "parsed": {
+      "black": 12500,
+      "sequence": 125,
+      "white": 1250
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 125
+    },
+    "rpc_ok": true,
+    "send_started": 5.274058674
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.2857804569999995,
+    "parsed": {
+      "black": 12600,
+      "sequence": 126,
+      "white": 1260
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 126
+    },
+    "rpc_ok": true,
+    "send_started": 5.285050742
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.296770581,
+    "parsed": {
+      "black": 12700,
+      "sequence": 127,
+      "white": 1270
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 127
+    },
+    "rpc_ok": true,
+    "send_started": 5.296057647
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.307792828,
+    "parsed": {
+      "black": 12800,
+      "sequence": 128,
+      "white": 1280
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 128
+    },
+    "rpc_ok": true,
+    "send_started": 5.30705047
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.318786395,
+    "parsed": {
+      "black": 12900,
+      "sequence": 129,
+      "white": 1290
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 129
+    },
+    "rpc_ok": true,
+    "send_started": 5.318055462
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.329875232,
+    "parsed": {
+      "black": 13000,
+      "sequence": 130,
+      "white": 1300
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 130
+    },
+    "rpc_ok": true,
+    "send_started": 5.329052489
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.341388419,
+    "parsed": {
+      "black": 13100,
+      "sequence": 131,
+      "white": 1310
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 131
+    },
+    "rpc_ok": true,
+    "send_started": 5.340645437
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.352422045,
+    "parsed": {
+      "black": 13200,
+      "sequence": 132,
+      "white": 1320
+    },
+    "phase": "merge",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 132
+    },
+    "rpc_ok": true,
+    "send_started": 5.351725539
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.363421468,
+    "parsed": {
+      "black": 13300,
+      "sequence": 133,
+      "white": 1330
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 133
+    },
+    "rpc_ok": true,
+    "send_started": 5.362666987
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.464449586,
+    "parsed": {
+      "black": 13400,
+      "sequence": 134,
+      "white": 1340
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 134
+    },
+    "rpc_ok": true,
+    "send_started": 5.463532284
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.565667615,
+    "parsed": {
+      "black": 13500,
+      "sequence": 135,
+      "white": 1350
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 135
+    },
+    "rpc_ok": true,
+    "send_started": 5.564861971
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.667742437,
+    "parsed": {
+      "black": 13600,
+      "sequence": 136,
+      "white": 1360
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 136
+    },
+    "rpc_ok": true,
+    "send_started": 5.666780491
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.769154811,
+    "parsed": {
+      "black": 13700,
+      "sequence": 137,
+      "white": 1370
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 137
+    },
+    "rpc_ok": true,
+    "send_started": 5.768080081
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.870442373,
+    "parsed": {
+      "black": 13800,
+      "sequence": 138,
+      "white": 1380
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 138
+    },
+    "rpc_ok": true,
+    "send_started": 5.869536256
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 5.97179383,
+    "parsed": {
+      "black": 13900,
+      "sequence": 139,
+      "white": 1390
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 139
+    },
+    "rpc_ok": true,
+    "send_started": 5.970841265
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.073019996,
+    "parsed": {
+      "black": 14000,
+      "sequence": 140,
+      "white": 1400
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 140
+    },
+    "rpc_ok": true,
+    "send_started": 6.072084803
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.174545694,
+    "parsed": {
+      "black": 14100,
+      "sequence": 141,
+      "white": 1410
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 141
+    },
+    "rpc_ok": true,
+    "send_started": 6.173457712
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.275825547,
+    "parsed": {
+      "black": 14200,
+      "sequence": 142,
+      "white": 1420
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 142
+    },
+    "rpc_ok": true,
+    "send_started": 6.274980263
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.37674197,
+    "parsed": {
+      "black": 14300,
+      "sequence": 143,
+      "white": 1430
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 143
+    },
+    "rpc_ok": true,
+    "send_started": 6.37620346
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.478234372,
+    "parsed": {
+      "black": 14400,
+      "sequence": 144,
+      "white": 1440
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 144
+    },
+    "rpc_ok": true,
+    "send_started": 6.477304139
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.579638911,
+    "parsed": {
+      "black": 14500,
+      "sequence": 145,
+      "white": 1450
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 145
+    },
+    "rpc_ok": true,
+    "send_started": 6.578670001
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.681868368,
+    "parsed": {
+      "black": 14600,
+      "sequence": 146,
+      "white": 1460
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 146
+    },
+    "rpc_ok": true,
+    "send_started": 6.680089337
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.782878938,
+    "parsed": {
+      "black": 14700,
+      "sequence": 147,
+      "white": 1470
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 147
+    },
+    "rpc_ok": true,
+    "send_started": 6.782096181
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.884142741,
+    "parsed": {
+      "black": 14800,
+      "sequence": 148,
+      "white": 1480
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 148
+    },
+    "rpc_ok": true,
+    "send_started": 6.883274869
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 6.9854148259999995,
+    "parsed": {
+      "black": 14900,
+      "sequence": 149,
+      "white": 1490
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 149
+    },
+    "rpc_ok": true,
+    "send_started": 6.984757813
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.086728821,
+    "parsed": {
+      "black": 15000,
+      "sequence": 150,
+      "white": 1500
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 150
+    },
+    "rpc_ok": true,
+    "send_started": 7.085784596
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.189079191,
+    "parsed": {
+      "black": 15100,
+      "sequence": 151,
+      "white": 1510
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 151
+    },
+    "rpc_ok": true,
+    "send_started": 7.187229795
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.290308001,
+    "parsed": {
+      "black": 15200,
+      "sequence": 152,
+      "white": 1520
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 152
+    },
+    "rpc_ok": true,
+    "send_started": 7.289427087
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.391718295,
+    "parsed": {
+      "black": 15300,
+      "sequence": 153,
+      "white": 1530
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 153
+    },
+    "rpc_ok": true,
+    "send_started": 7.390692831
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.493097371,
+    "parsed": {
+      "black": 15400,
+      "sequence": 154,
+      "white": 1540
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 154
+    },
+    "rpc_ok": true,
+    "send_started": 7.492137771
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.594467695,
+    "parsed": {
+      "black": 15500,
+      "sequence": 155,
+      "white": 1550
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 155
+    },
+    "rpc_ok": true,
+    "send_started": 7.593507756
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.695817977,
+    "parsed": {
+      "black": 15600,
+      "sequence": 156,
+      "white": 1560
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 156
+    },
+    "rpc_ok": true,
+    "send_started": 7.694840647
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.797068028,
+    "parsed": {
+      "black": 15700,
+      "sequence": 157,
+      "white": 1570
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 157
+    },
+    "rpc_ok": true,
+    "send_started": 7.796210153
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.898206111,
+    "parsed": {
+      "black": 15800,
+      "sequence": 158,
+      "white": 1580
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 158
+    },
+    "rpc_ok": true,
+    "send_started": 7.897366662
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 7.999648425,
+    "parsed": {
+      "black": 15900,
+      "sequence": 159,
+      "white": 1590
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 159
+    },
+    "rpc_ok": true,
+    "send_started": 7.998726938
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.100766002,
+    "parsed": {
+      "black": 16000,
+      "sequence": 160,
+      "white": 1600
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 160
+    },
+    "rpc_ok": true,
+    "send_started": 8.099955613
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.202173388,
+    "parsed": {
+      "black": 16100,
+      "sequence": 161,
+      "white": 1610
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 161
+    },
+    "rpc_ok": true,
+    "send_started": 8.201209929000001
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.303358664,
+    "parsed": {
+      "black": 16200,
+      "sequence": 162,
+      "white": 1620
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 162
+    },
+    "rpc_ok": true,
+    "send_started": 8.30251295
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.404544062,
+    "parsed": {
+      "black": 16300,
+      "sequence": 163,
+      "white": 1630
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 163
+    },
+    "rpc_ok": true,
+    "send_started": 8.403702502
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.506108935,
+    "parsed": {
+      "black": 16400,
+      "sequence": 164,
+      "white": 1640
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 164
+    },
+    "rpc_ok": true,
+    "send_started": 8.50524632
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.607524805,
+    "parsed": {
+      "black": 16500,
+      "sequence": 165,
+      "white": 1650
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 165
+    },
+    "rpc_ok": true,
+    "send_started": 8.60659944
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.708842515,
+    "parsed": {
+      "black": 16600,
+      "sequence": 166,
+      "white": 1660
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 166
+    },
+    "rpc_ok": true,
+    "send_started": 8.707860802999999
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.810018331,
+    "parsed": {
+      "black": 16700,
+      "sequence": 167,
+      "white": 1670
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 167
+    },
+    "rpc_ok": true,
+    "send_started": 8.80919744
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 8.911160540000001,
+    "parsed": {
+      "black": 16800,
+      "sequence": 168,
+      "white": 1680
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 168
+    },
+    "rpc_ok": true,
+    "send_started": 8.910427207
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.012695116,
+    "parsed": {
+      "black": 16900,
+      "sequence": 169,
+      "white": 1690
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 169
+    },
+    "rpc_ok": true,
+    "send_started": 9.01174294
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.11395382,
+    "parsed": {
+      "black": 17000,
+      "sequence": 170,
+      "white": 1700
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 170
+    },
+    "rpc_ok": true,
+    "send_started": 9.113054517
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.21523647,
+    "parsed": {
+      "black": 17100,
+      "sequence": 171,
+      "white": 1710
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 171
+    },
+    "rpc_ok": true,
+    "send_started": 9.214364114
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.31642221,
+    "parsed": {
+      "black": 17200,
+      "sequence": 172,
+      "white": 1720
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 172
+    },
+    "rpc_ok": true,
+    "send_started": 9.315576416
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.417653524,
+    "parsed": {
+      "black": 17300,
+      "sequence": 173,
+      "white": 1730
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 173
+    },
+    "rpc_ok": true,
+    "send_started": 9.416812791
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.519112841,
+    "parsed": {
+      "black": 17400,
+      "sequence": 174,
+      "white": 1740
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 174
+    },
+    "rpc_ok": true,
+    "send_started": 9.518150308
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.620418628,
+    "parsed": {
+      "black": 17500,
+      "sequence": 175,
+      "white": 1750
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 175
+    },
+    "rpc_ok": true,
+    "send_started": 9.619493388
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.721750637,
+    "parsed": {
+      "black": 17600,
+      "sequence": 176,
+      "white": 1760
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 176
+    },
+    "rpc_ok": true,
+    "send_started": 9.720825349
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.823214683,
+    "parsed": {
+      "black": 17700,
+      "sequence": 177,
+      "white": 1770
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 177
+    },
+    "rpc_ok": true,
+    "send_started": 9.822068325
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 9.924714658,
+    "parsed": {
+      "black": 17800,
+      "sequence": 178,
+      "white": 1780
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 178
+    },
+    "rpc_ok": true,
+    "send_started": 9.92384445
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.025735004,
+    "parsed": {
+      "black": 17900,
+      "sequence": 179,
+      "white": 1790
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 179
+    },
+    "rpc_ok": true,
+    "send_started": 10.025094779
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.127001243,
+    "parsed": {
+      "black": 18000,
+      "sequence": 180,
+      "white": 1800
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 180
+    },
+    "rpc_ok": true,
+    "send_started": 10.126087009
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.228399448,
+    "parsed": {
+      "black": 18100,
+      "sequence": 181,
+      "white": 1810
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 181
+    },
+    "rpc_ok": true,
+    "send_started": 10.227507659
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.32964181,
+    "parsed": {
+      "black": 18200,
+      "sequence": 182,
+      "white": 1820
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 182
+    },
+    "rpc_ok": true,
+    "send_started": 10.32876645
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.430914319,
+    "parsed": {
+      "black": 18300,
+      "sequence": 183,
+      "white": 1830
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 183
+    },
+    "rpc_ok": true,
+    "send_started": 10.429990913
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.532108285,
+    "parsed": {
+      "black": 18400,
+      "sequence": 184,
+      "white": 1840
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 184
+    },
+    "rpc_ok": true,
+    "send_started": 10.531137106
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.633378446,
+    "parsed": {
+      "black": 18500,
+      "sequence": 185,
+      "white": 1850
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 185
+    },
+    "rpc_ok": true,
+    "send_started": 10.632450219999999
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.73472218,
+    "parsed": {
+      "black": 18600,
+      "sequence": 186,
+      "white": 1860
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 186
+    },
+    "rpc_ok": true,
+    "send_started": 10.733799481
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.836002213,
+    "parsed": {
+      "black": 18700,
+      "sequence": 187,
+      "white": 1870
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 187
+    },
+    "rpc_ok": true,
+    "send_started": 10.835065154
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 10.937345909,
+    "parsed": {
+      "black": 18800,
+      "sequence": 188,
+      "white": 1880
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 188
+    },
+    "rpc_ok": true,
+    "send_started": 10.936362321
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.038630676,
+    "parsed": {
+      "black": 18900,
+      "sequence": 189,
+      "white": 1890
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 189
+    },
+    "rpc_ok": true,
+    "send_started": 11.037738307
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.139875126,
+    "parsed": {
+      "black": 19000,
+      "sequence": 190,
+      "white": 1900
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 190
+    },
+    "rpc_ok": true,
+    "send_started": 11.138970336
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.241169172,
+    "parsed": {
+      "black": 19100,
+      "sequence": 191,
+      "white": 1910
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 191
+    },
+    "rpc_ok": true,
+    "send_started": 11.24021904
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.342125725,
+    "parsed": {
+      "black": 19200,
+      "sequence": 192,
+      "white": 1920
+    },
+    "phase": "config_transition",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 192
+    },
+    "rpc_ok": true,
+    "send_started": 11.341207157
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.443402567,
+    "parsed": {
+      "black": 19300,
+      "sequence": 193,
+      "white": 1930
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 193
+    },
+    "rpc_ok": true,
+    "send_started": 11.442554817
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.494266839,
+    "parsed": {
+      "black": 19400,
+      "sequence": 194,
+      "white": 1940
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 194
+    },
+    "rpc_ok": true,
+    "send_started": 11.493670453
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.545746718,
+    "parsed": {
+      "black": 19500,
+      "sequence": 195,
+      "white": 1950
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 195
+    },
+    "rpc_ok": true,
+    "send_started": 11.545177976
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.597007946,
+    "parsed": {
+      "black": 19600,
+      "sequence": 196,
+      "white": 1960
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 196
+    },
+    "rpc_ok": true,
+    "send_started": 11.595979774
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.648145637,
+    "parsed": {
+      "black": 19700,
+      "sequence": 197,
+      "white": 1970
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 197
+    },
+    "rpc_ok": true,
+    "send_started": 11.647124757
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.698881421,
+    "parsed": {
+      "black": 19800,
+      "sequence": 198,
+      "white": 1980
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 198
+    },
+    "rpc_ok": true,
+    "send_started": 11.698334263
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.749780262,
+    "parsed": {
+      "black": 19900,
+      "sequence": 199,
+      "white": 1990
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 199
+    },
+    "rpc_ok": true,
+    "send_started": 11.749267205
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.800870424,
+    "parsed": {
+      "black": 20000,
+      "sequence": 200,
+      "white": 2000
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 200
+    },
+    "rpc_ok": true,
+    "send_started": 11.799994854
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.851647897,
+    "parsed": {
+      "black": 20100,
+      "sequence": 201,
+      "white": 2010
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 201
+    },
+    "rpc_ok": true,
+    "send_started": 11.851086915
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.903186192,
+    "parsed": {
+      "black": 20200,
+      "sequence": 202,
+      "white": 2020
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 202
+    },
+    "rpc_ok": true,
+    "send_started": 11.902315717
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 11.954435853,
+    "parsed": {
+      "black": 20300,
+      "sequence": 203,
+      "white": 2030
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 203
+    },
+    "rpc_ok": true,
+    "send_started": 11.953554567
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.005476456,
+    "parsed": {
+      "black": 20400,
+      "sequence": 204,
+      "white": 2040
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 204
+    },
+    "rpc_ok": true,
+    "send_started": 12.00469715
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.056867463,
+    "parsed": {
+      "black": 20500,
+      "sequence": 205,
+      "white": 2050
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 205
+    },
+    "rpc_ok": true,
+    "send_started": 12.056326497
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.107576231,
+    "parsed": {
+      "black": 20600,
+      "sequence": 206,
+      "white": 2060
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 206
+    },
+    "rpc_ok": true,
+    "send_started": 12.107046423
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.158720289,
+    "parsed": {
+      "black": 20700,
+      "sequence": 207,
+      "white": 2070
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 207
+    },
+    "rpc_ok": true,
+    "send_started": 12.157831529
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.209828299,
+    "parsed": {
+      "black": 20800,
+      "sequence": 208,
+      "white": 2080
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 208
+    },
+    "rpc_ok": true,
+    "send_started": 12.209002663
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.261477842,
+    "parsed": {
+      "black": 20900,
+      "sequence": 209,
+      "white": 2090
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 209
+    },
+    "rpc_ok": true,
+    "send_started": 12.260676712
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.312696647,
+    "parsed": {
+      "black": 21000,
+      "sequence": 210,
+      "white": 2100
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 210
+    },
+    "rpc_ok": true,
+    "send_started": 12.311816246
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.36433847,
+    "parsed": {
+      "black": 21100,
+      "sequence": 211,
+      "white": 2110
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 211
+    },
+    "rpc_ok": true,
+    "send_started": 12.363439401
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.41554399,
+    "parsed": {
+      "black": 21200,
+      "sequence": 212,
+      "white": 2120
+    },
+    "phase": "old_connection",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 212
+    },
+    "rpc_ok": true,
+    "send_started": 12.41468498
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.468311896,
+    "parsed": {
+      "black": 21300,
+      "sequence": 213,
+      "white": 2130
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 213
+    },
+    "rpc_ok": true,
+    "send_started": 12.467580805
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.519476484,
+    "parsed": {
+      "black": 21400,
+      "sequence": 214,
+      "white": 2140
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 214
+    },
+    "rpc_ok": true,
+    "send_started": 12.518639389
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.571050359000001,
+    "parsed": {
+      "black": 21500,
+      "sequence": 215,
+      "white": 2150
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 215
+    },
+    "rpc_ok": true,
+    "send_started": 12.570260942
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.622686534,
+    "parsed": {
+      "black": 21600,
+      "sequence": 216,
+      "white": 2160
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 216
+    },
+    "rpc_ok": true,
+    "send_started": 12.621831475
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.674077233,
+    "parsed": {
+      "black": 21700,
+      "sequence": 217,
+      "white": 2170
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 217
+    },
+    "rpc_ok": true,
+    "send_started": 12.673165174
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.725143681,
+    "parsed": {
+      "black": 21800,
+      "sequence": 218,
+      "white": 2180
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 218
+    },
+    "rpc_ok": true,
+    "send_started": 12.724269834
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.776286061,
+    "parsed": {
+      "black": 21900,
+      "sequence": 219,
+      "white": 2190
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 219
+    },
+    "rpc_ok": true,
+    "send_started": 12.775473552
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.827310716,
+    "parsed": {
+      "black": 22000,
+      "sequence": 220,
+      "white": 2200
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 220
+    },
+    "rpc_ok": true,
+    "send_started": 12.826533385
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.878143955,
+    "parsed": {
+      "black": 22100,
+      "sequence": 221,
+      "white": 2210
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 221
+    },
+    "rpc_ok": true,
+    "send_started": 12.877355121
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.929244674,
+    "parsed": {
+      "black": 22200,
+      "sequence": 222,
+      "white": 2220
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 222
+    },
+    "rpc_ok": true,
+    "send_started": 12.928416274
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 12.980351232,
+    "parsed": {
+      "black": 22300,
+      "sequence": 223,
+      "white": 2230
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 223
+    },
+    "rpc_ok": true,
+    "send_started": 12.979484151
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.031854545,
+    "parsed": {
+      "black": 22400,
+      "sequence": 224,
+      "white": 2240
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 224
+    },
+    "rpc_ok": true,
+    "send_started": 13.030996121
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.083338677,
+    "parsed": {
+      "black": 22500,
+      "sequence": 225,
+      "white": 2250
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 225
+    },
+    "rpc_ok": true,
+    "send_started": 13.082382428
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.134459474,
+    "parsed": {
+      "black": 22600,
+      "sequence": 226,
+      "white": 2260
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 226
+    },
+    "rpc_ok": true,
+    "send_started": 13.133594205
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.185616244,
+    "parsed": {
+      "black": 22700,
+      "sequence": 227,
+      "white": 2270
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 227
+    },
+    "rpc_ok": true,
+    "send_started": 13.184730701
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.236811211,
+    "parsed": {
+      "black": 22800,
+      "sequence": 228,
+      "white": 2280
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 228
+    },
+    "rpc_ok": true,
+    "send_started": 13.235984814
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.288531873,
+    "parsed": {
+      "black": 22900,
+      "sequence": 229,
+      "white": 2290
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 229
+    },
+    "rpc_ok": true,
+    "send_started": 13.287739219
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.339635557,
+    "parsed": {
+      "black": 23000,
+      "sequence": 230,
+      "white": 2300
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 230
+    },
+    "rpc_ok": true,
+    "send_started": 13.338852499
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.391247494,
+    "parsed": {
+      "black": 23100,
+      "sequence": 231,
+      "white": 2310
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 231
+    },
+    "rpc_ok": true,
+    "send_started": 13.390449205
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.442163834,
+    "parsed": {
+      "black": 23200,
+      "sequence": 232,
+      "white": 2320
+    },
+    "phase": "reconnected",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 232
+    },
+    "rpc_ok": true,
+    "send_started": 13.441357333
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.493323513,
+    "parsed": {
+      "black": 23300,
+      "sequence": 233,
+      "white": 2330
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 233
+    },
+    "rpc_ok": true,
+    "send_started": 13.492529586
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.544869462,
+    "parsed": {
+      "black": 23400,
+      "sequence": 234,
+      "white": 2340
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 234
+    },
+    "rpc_ok": true,
+    "send_started": 13.544045786
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.59665592,
+    "parsed": {
+      "black": 23500,
+      "sequence": 235,
+      "white": 2350
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 235
+    },
+    "rpc_ok": true,
+    "send_started": 13.594970923
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.648028013,
+    "parsed": {
+      "black": 23600,
+      "sequence": 236,
+      "white": 2360
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 236
+    },
+    "rpc_ok": true,
+    "send_started": 13.647193109
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.699413113,
+    "parsed": {
+      "black": 23700,
+      "sequence": 237,
+      "white": 2370
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 237
+    },
+    "rpc_ok": true,
+    "send_started": 13.698620173
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.750745646,
+    "parsed": {
+      "black": 23800,
+      "sequence": 238,
+      "white": 2380
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 238
+    },
+    "rpc_ok": true,
+    "send_started": 13.749709254
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.801861745,
+    "parsed": {
+      "black": 23900,
+      "sequence": 239,
+      "white": 2390
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 239
+    },
+    "rpc_ok": true,
+    "send_started": 13.800959977
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.853491929,
+    "parsed": {
+      "black": 24000,
+      "sequence": 240,
+      "white": 2400
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 240
+    },
+    "rpc_ok": true,
+    "send_started": 13.852606839
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.905055548,
+    "parsed": {
+      "black": 24100,
+      "sequence": 241,
+      "white": 2410
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 241
+    },
+    "rpc_ok": true,
+    "send_started": 13.904092259
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 13.956206028,
+    "parsed": {
+      "black": 24200,
+      "sequence": 242,
+      "white": 2420
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 242
+    },
+    "rpc_ok": true,
+    "send_started": 13.955253769
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.007259187,
+    "parsed": {
+      "black": 24300,
+      "sequence": 243,
+      "white": 2430
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 243
+    },
+    "rpc_ok": true,
+    "send_started": 14.0064353
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.058320311,
+    "parsed": {
+      "black": 24400,
+      "sequence": 244,
+      "white": 2440
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 244
+    },
+    "rpc_ok": true,
+    "send_started": 14.057548741
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.10923103,
+    "parsed": {
+      "black": 24500,
+      "sequence": 245,
+      "white": 2450
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 245
+    },
+    "rpc_ok": true,
+    "send_started": 14.108453748
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.160394602,
+    "parsed": {
+      "black": 24600,
+      "sequence": 246,
+      "white": 2460
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 246
+    },
+    "rpc_ok": true,
+    "send_started": 14.159584511
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.211994019,
+    "parsed": {
+      "black": 24700,
+      "sequence": 247,
+      "white": 2470
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 247
+    },
+    "rpc_ok": true,
+    "send_started": 14.211260867
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.2632307,
+    "parsed": {
+      "black": 24800,
+      "sequence": 248,
+      "white": 2480
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 248
+    },
+    "rpc_ok": true,
+    "send_started": 14.262470005
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.315103384,
+    "parsed": {
+      "black": 24900,
+      "sequence": 249,
+      "white": 2490
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 249
+    },
+    "rpc_ok": true,
+    "send_started": 14.313611134
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.366297092,
+    "parsed": {
+      "black": 25000,
+      "sequence": 250,
+      "white": 2500
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 250
+    },
+    "rpc_ok": true,
+    "send_started": 14.365433266
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.417465496,
+    "parsed": {
+      "black": 25100,
+      "sequence": 251,
+      "white": 2510
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 251
+    },
+    "rpc_ok": true,
+    "send_started": 14.416698139
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.468531548,
+    "parsed": {
+      "black": 25200,
+      "sequence": 252,
+      "white": 2520
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 252
+    },
+    "rpc_ok": true,
+    "send_started": 14.467765238
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.519728378,
+    "parsed": {
+      "black": 25300,
+      "sequence": 253,
+      "white": 2530
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 253
+    },
+    "rpc_ok": true,
+    "send_started": 14.518889405
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.570941665,
+    "parsed": {
+      "black": 25400,
+      "sequence": 254,
+      "white": 2540
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 254
+    },
+    "rpc_ok": true,
+    "send_started": 14.570058619
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.621736496,
+    "parsed": {
+      "black": 25500,
+      "sequence": 255,
+      "white": 2550
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 255
+    },
+    "rpc_ok": true,
+    "send_started": 14.620993519
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.672739927,
+    "parsed": {
+      "black": 25600,
+      "sequence": 256,
+      "white": 2560
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 256
+    },
+    "rpc_ok": true,
+    "send_started": 14.672058564
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.723546906,
+    "parsed": {
+      "black": 25700,
+      "sequence": 257,
+      "white": 2570
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 257
+    },
+    "rpc_ok": true,
+    "send_started": 14.722808513
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.774598835,
+    "parsed": {
+      "black": 25800,
+      "sequence": 258,
+      "white": 2580
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 258
+    },
+    "rpc_ok": true,
+    "send_started": 14.773805972
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.826095062,
+    "parsed": {
+      "black": 25900,
+      "sequence": 259,
+      "white": 2590
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 259
+    },
+    "rpc_ok": true,
+    "send_started": 14.825345711
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.87753706,
+    "parsed": {
+      "black": 26000,
+      "sequence": 260,
+      "white": 2600
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 260
+    },
+    "rpc_ok": true,
+    "send_started": 14.876984897
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.929170179,
+    "parsed": {
+      "black": 26100,
+      "sequence": 261,
+      "white": 2610
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 261
+    },
+    "rpc_ok": true,
+    "send_started": 14.928344538
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 14.98058958,
+    "parsed": {
+      "black": 26200,
+      "sequence": 262,
+      "white": 2620
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 262
+    },
+    "rpc_ok": true,
+    "send_started": 14.979693159
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.031671281,
+    "parsed": {
+      "black": 26300,
+      "sequence": 263,
+      "white": 2630
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 263
+    },
+    "rpc_ok": true,
+    "send_started": 15.030862151
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.082669669,
+    "parsed": {
+      "black": 26400,
+      "sequence": 264,
+      "white": 2640
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 264
+    },
+    "rpc_ok": true,
+    "send_started": 15.081915359
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.133661661,
+    "parsed": {
+      "black": 26500,
+      "sequence": 265,
+      "white": 2650
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 265
+    },
+    "rpc_ok": true,
+    "send_started": 15.132833837
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.184906125,
+    "parsed": {
+      "black": 26600,
+      "sequence": 266,
+      "white": 2660
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 266
+    },
+    "rpc_ok": true,
+    "send_started": 15.184130904
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.236433061,
+    "parsed": {
+      "black": 26700,
+      "sequence": 267,
+      "white": 2670
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 267
+    },
+    "rpc_ok": true,
+    "send_started": 15.235563398
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.287524781,
+    "parsed": {
+      "black": 26800,
+      "sequence": 268,
+      "white": 2680
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 268
+    },
+    "rpc_ok": true,
+    "send_started": 15.286722189
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.338607004,
+    "parsed": {
+      "black": 26900,
+      "sequence": 269,
+      "white": 2690
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 269
+    },
+    "rpc_ok": true,
+    "send_started": 15.337804689
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.390170753,
+    "parsed": {
+      "black": 27000,
+      "sequence": 270,
+      "white": 2700
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 270
+    },
+    "rpc_ok": true,
+    "send_started": 15.389406799
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.441691094,
+    "parsed": {
+      "black": 27100,
+      "sequence": 271,
+      "white": 2710
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 271
+    },
+    "rpc_ok": true,
+    "send_started": 15.440862723
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.492755916,
+    "parsed": {
+      "black": 27200,
+      "sequence": 272,
+      "white": 2720
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 272
+    },
+    "rpc_ok": true,
+    "send_started": 15.492039421
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.543750733,
+    "parsed": {
+      "black": 27300,
+      "sequence": 273,
+      "white": 2730
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 273
+    },
+    "rpc_ok": true,
+    "send_started": 15.543039332
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.595595381999999,
+    "parsed": {
+      "black": 27400,
+      "sequence": 274,
+      "white": 2740
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 274
+    },
+    "rpc_ok": true,
+    "send_started": 15.594848044
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.647113492999999,
+    "parsed": {
+      "black": 27500,
+      "sequence": 275,
+      "white": 2750
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 275
+    },
+    "rpc_ok": true,
+    "send_started": 15.646278817
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.69823618,
+    "parsed": {
+      "black": 27600,
+      "sequence": 276,
+      "white": 2760
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 276
+    },
+    "rpc_ok": true,
+    "send_started": 15.697427539
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.749315866,
+    "parsed": {
+      "black": 27700,
+      "sequence": 277,
+      "white": 2770
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 277
+    },
+    "rpc_ok": true,
+    "send_started": 15.74857737
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.800185558999999,
+    "parsed": {
+      "black": 27800,
+      "sequence": 278,
+      "white": 2780
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 278
+    },
+    "rpc_ok": true,
+    "send_started": 15.799601054
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.851455797,
+    "parsed": {
+      "black": 27900,
+      "sequence": 279,
+      "white": 2790
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 279
+    },
+    "rpc_ok": true,
+    "send_started": 15.850579908
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.902563028,
+    "parsed": {
+      "black": 28000,
+      "sequence": 280,
+      "white": 2800
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 280
+    },
+    "rpc_ok": true,
+    "send_started": 15.901740794
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 15.953662079,
+    "parsed": {
+      "black": 28100,
+      "sequence": 281,
+      "white": 2810
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 281
+    },
+    "rpc_ok": true,
+    "send_started": 15.952837151
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.005365076,
+    "parsed": {
+      "black": 28200,
+      "sequence": 282,
+      "white": 2820
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 282
+    },
+    "rpc_ok": true,
+    "send_started": 16.004500226
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.056637799,
+    "parsed": {
+      "black": 28300,
+      "sequence": 283,
+      "white": 2830
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 283
+    },
+    "rpc_ok": true,
+    "send_started": 16.055754359
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.107774366,
+    "parsed": {
+      "black": 28400,
+      "sequence": 284,
+      "white": 2840
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 284
+    },
+    "rpc_ok": true,
+    "send_started": 16.106981046
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.15961511,
+    "parsed": {
+      "black": 28500,
+      "sequence": 285,
+      "white": 2850
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 285
+    },
+    "rpc_ok": true,
+    "send_started": 16.158728706
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.210815241,
+    "parsed": {
+      "black": 28600,
+      "sequence": 286,
+      "white": 2860
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 286
+    },
+    "rpc_ok": true,
+    "send_started": 16.209982309
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.26183553,
+    "parsed": {
+      "black": 28700,
+      "sequence": 287,
+      "white": 2870
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 287
+    },
+    "rpc_ok": true,
+    "send_started": 16.26115525
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.312930625,
+    "parsed": {
+      "black": 28800,
+      "sequence": 288,
+      "white": 2880
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 288
+    },
+    "rpc_ok": true,
+    "send_started": 16.312151084
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.363510598,
+    "parsed": {
+      "black": 28900,
+      "sequence": 289,
+      "white": 2890
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 289
+    },
+    "rpc_ok": true,
+    "send_started": 16.362984819
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.414513374,
+    "parsed": {
+      "black": 29000,
+      "sequence": 290,
+      "white": 2900
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 290
+    },
+    "rpc_ok": true,
+    "send_started": 16.413781523
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.465452331,
+    "parsed": {
+      "black": 29100,
+      "sequence": 291,
+      "white": 2910
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 291
+    },
+    "rpc_ok": true,
+    "send_started": 16.46468363
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.516295516,
+    "parsed": {
+      "black": 29200,
+      "sequence": 292,
+      "white": 2920
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 292
+    },
+    "rpc_ok": true,
+    "send_started": 16.515705683
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.567170097,
+    "parsed": {
+      "black": 29300,
+      "sequence": 293,
+      "white": 2930
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 293
+    },
+    "rpc_ok": true,
+    "send_started": 16.56634318
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.618678012,
+    "parsed": {
+      "black": 29400,
+      "sequence": 294,
+      "white": 2940
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 294
+    },
+    "rpc_ok": true,
+    "send_started": 16.617817339
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.669945092,
+    "parsed": {
+      "black": 29500,
+      "sequence": 295,
+      "white": 2950
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 295
+    },
+    "rpc_ok": true,
+    "send_started": 16.668851047
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.721433781,
+    "parsed": {
+      "black": 29600,
+      "sequence": 296,
+      "white": 2960
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 296
+    },
+    "rpc_ok": true,
+    "send_started": 16.720510683
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.772630351,
+    "parsed": {
+      "black": 29700,
+      "sequence": 297,
+      "white": 2970
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 297
+    },
+    "rpc_ok": true,
+    "send_started": 16.77177898
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.823929651,
+    "parsed": {
+      "black": 29800,
+      "sequence": 298,
+      "white": 2980
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 298
+    },
+    "rpc_ok": true,
+    "send_started": 16.823001687
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.875251974,
+    "parsed": {
+      "black": 29900,
+      "sequence": 299,
+      "white": 2990
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 299
+    },
+    "rpc_ok": true,
+    "send_started": 16.874567934
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.926169718,
+    "parsed": {
+      "black": 30000,
+      "sequence": 300,
+      "white": 3000
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 300
+    },
+    "rpc_ok": true,
+    "send_started": 16.925488401
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 16.977378154,
+    "parsed": {
+      "black": 30100,
+      "sequence": 301,
+      "white": 3010
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 301
+    },
+    "rpc_ok": true,
+    "send_started": 16.976440987
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.029255286,
+    "parsed": {
+      "black": 30200,
+      "sequence": 302,
+      "white": 3020
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 302
+    },
+    "rpc_ok": true,
+    "send_started": 17.028362563
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.080242961,
+    "parsed": {
+      "black": 30300,
+      "sequence": 303,
+      "white": 3030
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 303
+    },
+    "rpc_ok": true,
+    "send_started": 17.079612603
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.131371112,
+    "parsed": {
+      "black": 30400,
+      "sequence": 304,
+      "white": 3040
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 304
+    },
+    "rpc_ok": true,
+    "send_started": 17.130552391
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.183139667,
+    "parsed": {
+      "black": 30500,
+      "sequence": 305,
+      "white": 3050
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 305
+    },
+    "rpc_ok": true,
+    "send_started": 17.182320944
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.234333634,
+    "parsed": {
+      "black": 30600,
+      "sequence": 306,
+      "white": 3060
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 306
+    },
+    "rpc_ok": true,
+    "send_started": 17.233582348
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.285305919,
+    "parsed": {
+      "black": 30700,
+      "sequence": 307,
+      "white": 3070
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 307
+    },
+    "rpc_ok": true,
+    "send_started": 17.284596899
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.336441131,
+    "parsed": {
+      "black": 30800,
+      "sequence": 308,
+      "white": 3080
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 308
+    },
+    "rpc_ok": true,
+    "send_started": 17.335610051
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.387292705,
+    "parsed": {
+      "black": 30900,
+      "sequence": 309,
+      "white": 3090
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 309
+    },
+    "rpc_ok": true,
+    "send_started": 17.386524017
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.438401705,
+    "parsed": {
+      "black": 31000,
+      "sequence": 310,
+      "white": 3100
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 310
+    },
+    "rpc_ok": true,
+    "send_started": 17.437610162
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.489512211,
+    "parsed": {
+      "black": 31100,
+      "sequence": 311,
+      "white": 3110
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 311
+    },
+    "rpc_ok": true,
+    "send_started": 17.488712222
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.541183068,
+    "parsed": {
+      "black": 31200,
+      "sequence": 312,
+      "white": 3120
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 312
+    },
+    "rpc_ok": true,
+    "send_started": 17.540406077
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.592886193,
+    "parsed": {
+      "black": 31300,
+      "sequence": 313,
+      "white": 3130
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 313
+    },
+    "rpc_ok": true,
+    "send_started": 17.592056359
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.644361645,
+    "parsed": {
+      "black": 31400,
+      "sequence": 314,
+      "white": 3140
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 314
+    },
+    "rpc_ok": true,
+    "send_started": 17.643620462
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.695685297,
+    "parsed": {
+      "black": 31500,
+      "sequence": 315,
+      "white": 3150
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 315
+    },
+    "rpc_ok": true,
+    "send_started": 17.694922086
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.746838759,
+    "parsed": {
+      "black": 31600,
+      "sequence": 316,
+      "white": 3160
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 316
+    },
+    "rpc_ok": true,
+    "send_started": 17.746031523
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.798835618,
+    "parsed": {
+      "black": 31700,
+      "sequence": 317,
+      "white": 3170
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 317
+    },
+    "rpc_ok": true,
+    "send_started": 17.797132379
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.850722656,
+    "parsed": {
+      "black": 31800,
+      "sequence": 318,
+      "white": 3180
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 318
+    },
+    "rpc_ok": true,
+    "send_started": 17.849890389
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.90192953,
+    "parsed": {
+      "black": 31900,
+      "sequence": 319,
+      "white": 3190
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 319
+    },
+    "rpc_ok": true,
+    "send_started": 17.901201384
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 17.953022574,
+    "parsed": {
+      "black": 32000,
+      "sequence": 320,
+      "white": 3200
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 320
+    },
+    "rpc_ok": true,
+    "send_started": 17.95223963
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.00415398,
+    "parsed": {
+      "black": 32100,
+      "sequence": 321,
+      "white": 3210
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 321
+    },
+    "rpc_ok": true,
+    "send_started": 18.003383508
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.055048367,
+    "parsed": {
+      "black": 32200,
+      "sequence": 322,
+      "white": 3220
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 322
+    },
+    "rpc_ok": true,
+    "send_started": 18.054210987
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.10610537,
+    "parsed": {
+      "black": 32300,
+      "sequence": 323,
+      "white": 3230
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 323
+    },
+    "rpc_ok": true,
+    "send_started": 18.105340613
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.157812177,
+    "parsed": {
+      "black": 32400,
+      "sequence": 324,
+      "white": 3240
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 324
+    },
+    "rpc_ok": true,
+    "send_started": 18.157062907
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.20935398,
+    "parsed": {
+      "black": 32500,
+      "sequence": 325,
+      "white": 3250
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 325
+    },
+    "rpc_ok": true,
+    "send_started": 18.208514188
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.260475748,
+    "parsed": {
+      "black": 32600,
+      "sequence": 326,
+      "white": 3260
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 326
+    },
+    "rpc_ok": true,
+    "send_started": 18.259683191
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.311636875,
+    "parsed": {
+      "black": 32700,
+      "sequence": 327,
+      "white": 3270
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 327
+    },
+    "rpc_ok": true,
+    "send_started": 18.31084583
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.363310625,
+    "parsed": {
+      "black": 32800,
+      "sequence": 328,
+      "white": 3280
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 328
+    },
+    "rpc_ok": true,
+    "send_started": 18.362489144
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.414739963,
+    "parsed": {
+      "black": 32900,
+      "sequence": 329,
+      "white": 3290
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 329
+    },
+    "rpc_ok": true,
+    "send_started": 18.41392217
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.465777732,
+    "parsed": {
+      "black": 33000,
+      "sequence": 330,
+      "white": 3300
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 330
+    },
+    "rpc_ok": true,
+    "send_started": 18.465054982
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.516951261,
+    "parsed": {
+      "black": 33100,
+      "sequence": 331,
+      "white": 3310
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 331
+    },
+    "rpc_ok": true,
+    "send_started": 18.516059375
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.568201678,
+    "parsed": {
+      "black": 33200,
+      "sequence": 332,
+      "white": 3320
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 332
+    },
+    "rpc_ok": true,
+    "send_started": 18.567345334
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.618992611,
+    "parsed": {
+      "black": 33300,
+      "sequence": 333,
+      "white": 3330
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 333
+    },
+    "rpc_ok": true,
+    "send_started": 18.618244525
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.670242204,
+    "parsed": {
+      "black": 33400,
+      "sequence": 334,
+      "white": 3340
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 334
+    },
+    "rpc_ok": true,
+    "send_started": 18.669371529
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.721901461,
+    "parsed": {
+      "black": 33500,
+      "sequence": 335,
+      "white": 3350
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 335
+    },
+    "rpc_ok": true,
+    "send_started": 18.72116787
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.773882204,
+    "parsed": {
+      "black": 33600,
+      "sequence": 336,
+      "white": 3360
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 336
+    },
+    "rpc_ok": true,
+    "send_started": 18.77263623
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.825301255,
+    "parsed": {
+      "black": 33700,
+      "sequence": 337,
+      "white": 3370
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 337
+    },
+    "rpc_ok": true,
+    "send_started": 18.824635184
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.877077249,
+    "parsed": {
+      "black": 33800,
+      "sequence": 338,
+      "white": 3380
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 338
+    },
+    "rpc_ok": true,
+    "send_started": 18.87621624
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.928380256,
+    "parsed": {
+      "black": 33900,
+      "sequence": 339,
+      "white": 3390
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 339
+    },
+    "rpc_ok": true,
+    "send_started": 18.927574433
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 18.97950361,
+    "parsed": {
+      "black": 34000,
+      "sequence": 340,
+      "white": 3400
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 340
+    },
+    "rpc_ok": true,
+    "send_started": 18.978643244
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.030595698,
+    "parsed": {
+      "black": 34100,
+      "sequence": 341,
+      "white": 3410
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 341
+    },
+    "rpc_ok": true,
+    "send_started": 19.029837541
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.082067508,
+    "parsed": {
+      "black": 34200,
+      "sequence": 342,
+      "white": 3420
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 342
+    },
+    "rpc_ok": true,
+    "send_started": 19.081339867
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.133723847,
+    "parsed": {
+      "black": 34300,
+      "sequence": 343,
+      "white": 3430
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 343
+    },
+    "rpc_ok": true,
+    "send_started": 19.133002726
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.18499341,
+    "parsed": {
+      "black": 34400,
+      "sequence": 344,
+      "white": 3440
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 344
+    },
+    "rpc_ok": true,
+    "send_started": 19.184202849
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.236214206,
+    "parsed": {
+      "black": 34500,
+      "sequence": 345,
+      "white": 3450
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 345
+    },
+    "rpc_ok": true,
+    "send_started": 19.235500256999998
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.287373551,
+    "parsed": {
+      "black": 34600,
+      "sequence": 346,
+      "white": 3460
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 346
+    },
+    "rpc_ok": true,
+    "send_started": 19.28654364
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.339021348,
+    "parsed": {
+      "black": 34700,
+      "sequence": 347,
+      "white": 3470
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 347
+    },
+    "rpc_ok": true,
+    "send_started": 19.338220903
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.39037943,
+    "parsed": {
+      "black": 34800,
+      "sequence": 348,
+      "white": 3480
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 348
+    },
+    "rpc_ok": true,
+    "send_started": 19.389556213
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.442022968,
+    "parsed": {
+      "black": 34900,
+      "sequence": 349,
+      "white": 3490
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 349
+    },
+    "rpc_ok": true,
+    "send_started": 19.441039552
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.493091109,
+    "parsed": {
+      "black": 35000,
+      "sequence": 350,
+      "white": 3500
+    },
+    "phase": "registry503",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 350
+    },
+    "rpc_ok": true,
+    "send_started": 19.49229607
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.544415705,
+    "parsed": {
+      "black": 35100,
+      "sequence": 351,
+      "white": 3510
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 351
+    },
+    "rpc_ok": true,
+    "send_started": 19.54342756
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.595312567,
+    "parsed": {
+      "black": 35200,
+      "sequence": 352,
+      "white": 3520
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 352
+    },
+    "rpc_ok": true,
+    "send_started": 19.594536921
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.646458297,
+    "parsed": {
+      "black": 35300,
+      "sequence": 353,
+      "white": 3530
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 353
+    },
+    "rpc_ok": true,
+    "send_started": 19.645689892
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.697630125,
+    "parsed": {
+      "black": 35400,
+      "sequence": 354,
+      "white": 3540
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 354
+    },
+    "rpc_ok": true,
+    "send_started": 19.696801842
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.74936416,
+    "parsed": {
+      "black": 35500,
+      "sequence": 355,
+      "white": 3550
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 355
+    },
+    "rpc_ok": true,
+    "send_started": 19.748574118
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.80054705,
+    "parsed": {
+      "black": 35600,
+      "sequence": 356,
+      "white": 3560
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 356
+    },
+    "rpc_ok": true,
+    "send_started": 19.79984923
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.851285624,
+    "parsed": {
+      "black": 35700,
+      "sequence": 357,
+      "white": 3570
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 357
+    },
+    "rpc_ok": true,
+    "send_started": 19.850601154
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.902484791,
+    "parsed": {
+      "black": 35800,
+      "sequence": 358,
+      "white": 3580
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 358
+    },
+    "rpc_ok": true,
+    "send_started": 19.901727999
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 19.953857458999998,
+    "parsed": {
+      "black": 35900,
+      "sequence": 359,
+      "white": 3590
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 359
+    },
+    "rpc_ok": true,
+    "send_started": 19.952768986
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.005203055,
+    "parsed": {
+      "black": 36000,
+      "sequence": 360,
+      "white": 3600
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 360
+    },
+    "rpc_ok": true,
+    "send_started": 20.004145934
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.056330601,
+    "parsed": {
+      "black": 36100,
+      "sequence": 361,
+      "white": 3610
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 361
+    },
+    "rpc_ok": true,
+    "send_started": 20.055525163
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.1075129,
+    "parsed": {
+      "black": 36200,
+      "sequence": 362,
+      "white": 3620
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 362
+    },
+    "rpc_ok": true,
+    "send_started": 20.10661709
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.15832871,
+    "parsed": {
+      "black": 36300,
+      "sequence": 363,
+      "white": 3630
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 363
+    },
+    "rpc_ok": true,
+    "send_started": 20.157547133
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.209454041,
+    "parsed": {
+      "black": 36400,
+      "sequence": 364,
+      "white": 3640
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 364
+    },
+    "rpc_ok": true,
+    "send_started": 20.208610179
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.260973033,
+    "parsed": {
+      "black": 36500,
+      "sequence": 365,
+      "white": 3650
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 365
+    },
+    "rpc_ok": true,
+    "send_started": 20.260163883
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.312328268,
+    "parsed": {
+      "black": 36600,
+      "sequence": 366,
+      "white": 3660
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 366
+    },
+    "rpc_ok": true,
+    "send_started": 20.311389965
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.363241314,
+    "parsed": {
+      "black": 36700,
+      "sequence": 367,
+      "white": 3670
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 367
+    },
+    "rpc_ok": true,
+    "send_started": 20.362465205
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.41432402,
+    "parsed": {
+      "black": 36800,
+      "sequence": 368,
+      "white": 3680
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 368
+    },
+    "rpc_ok": true,
+    "send_started": 20.413500921
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.465947617,
+    "parsed": {
+      "black": 36900,
+      "sequence": 369,
+      "white": 3690
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 369
+    },
+    "rpc_ok": true,
+    "send_started": 20.465216654
+  },
+  {
+    "device_name": "d0",
+    "device_topic": "event_tick",
+    "elapsed": 20.517148105,
+    "parsed": {
+      "black": 37000,
+      "sequence": 370,
+      "white": 3700
+    },
+    "phase": "recovery",
+    "raw": {
+      "raw_value": "d0",
+      "sequence": 370
+    },
+    "rpc_ok": true,
+    "send_started": 20.516405282
+  }
+]

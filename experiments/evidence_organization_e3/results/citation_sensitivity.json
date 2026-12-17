@@ -1,0 +1,1917 @@
+{
+  "post_hoc": true,
+  "reason": "Distinguish payload-relative pointer conventions and extra corroborating references from factual errors.",
+  "not_a_full_semantic_support_metric": true,
+  "summary": {
+    "C0_raw": {
+      "answers": 12,
+      "label_and_all_values": 7,
+      "lenient_reference_coverage": 7,
+      "normalized_payload_prefix_count": 7
+    },
+    "C1_generic_compact": {
+      "answers": 12,
+      "label_and_all_values": 9,
+      "lenient_reference_coverage": 9,
+      "normalized_payload_prefix_count": 5
+    },
+    "C2_business_selected": {
+      "answers": 12,
+      "label_and_all_values": 9,
+      "lenient_reference_coverage": 6,
+      "normalized_payload_prefix_count": 13
+    },
+    "C3_typed_cards": {
+      "answers": 12,
+      "label_and_all_values": 7,
+      "lenient_reference_coverage": 7,
+      "normalized_payload_prefix_count": 0
+    }
+  },
+  "details": [
+    {
+      "task_id": "T04",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 1,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 2,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E204#/has_503"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 2,
+          "normalized_refs": [
+            "E791#/unavailable",
+            "E791#/sample_count"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 2,
+          "normalized_refs": [
+            "E779#/session/static_contract_assumed",
+            "E166#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 3,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E204#/has_503",
+            "E204#/requests/0/status"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E791#/unavailable",
+            "E791#/observations",
+            "E791#/sample_count"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E779#/session/static_contract_assumed",
+            "E166#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 4,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 5,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 6,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E258#/has_503",
+            "E258#/requests/0/status"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E790#/sample_count",
+            "E790#/observations/0/data/0/device_name",
+            "E790#/observations/0/data/0/device_topic",
+            "E583#/source_ledger/0/device_name",
+            "E583#/source_ledger/0/device_topic"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E911#/effective",
+            "E617#/session/static_contract_assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 7,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E258#/has_503",
+            "E258#/requests"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E790#/observations",
+            "E790#/sample_count",
+            "E583#/source_ledger"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E617#/session",
+            "E911#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 8,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E258#/has_503",
+            "E258#/requests/0/status"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E790#/observations/0/data/0/device_status",
+            "E790#/sample_count",
+            "E583#/source_ledger/0/rpc_ok"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E617#/session/static_contract_assumed",
+            "E617#/session/effective_rule_basis",
+            "E911#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 9,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 10,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 11,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E908#/timing_samples"
+          ]
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E406#/policy_and_events/max_message_gap_seconds"
+          ]
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E406#/policy_and_events/receive_timeout_seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 12,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E908#/timing_samples"
+          ]
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E406#/policy_and_events/max_message_gap_seconds"
+          ]
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E406#/policy_and_events/receive_timeout_seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 13,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E340#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 14,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E340#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E747#/session/static_contract_assumed",
+            "E747#/session/effective_rule_basis",
+            "E244#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 15,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E340#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 16,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E244#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E340#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 2,
+          "normalized_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 17,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 18,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E643#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E914#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E643#/effective",
+            "E807#/session/static_contract_assumed",
+            "E807#/session/effective_rule_basis"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 19,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E643#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E914#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E807#/session/static_contract_assumed",
+            "E807#/session/effective_rule_basis",
+            "E643#/rule/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 20,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E643#/rule"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": false,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E914#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E643#/effective",
+            "E807#/session"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 21,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 22,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 23,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 24,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 25,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E643#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E914#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E643#/payload/rule/effective",
+            "E807#/session/static_contract_assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 26,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E643#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E914#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E643#/effective",
+            "E807#/session/static_contract_assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 27,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E643#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E914#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 2,
+          "normalized_refs": [
+            "E807#/session/static_contract_assumed",
+            "E643#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 28,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E643#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E914#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E807#/session/static_contract_assumed",
+            "E643#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 29,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E204#/has_503"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E791#/unavailable",
+            "E791#/sample_count",
+            "E791#/limitation"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E779#/session/static_contract_assumed",
+            "E166#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 30,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 31,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 32,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E204#/has_503"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 3,
+          "normalized_refs": [
+            "E791#/unavailable",
+            "E791#/sample_count",
+            "E791#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 2,
+          "normalized_refs": [
+            "E779#/session/static_contract_assumed",
+            "E166#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 33,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E908#/timing_samples"
+          ]
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E406#/policy_and_events/max_message_gap_seconds"
+          ]
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 1,
+          "normalized_refs": [
+            "E406#/policy_and_events/receive_timeout_seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 34,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E908#/timing_samples"
+          ]
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E406#/policy_and_events/max_message_gap_seconds"
+          ]
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E406#/policy_and_events/receive_timeout_seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 35,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 36,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 37,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E258#/has_503",
+            "E258#/requests/0/status"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E790#/observations/0/data/0/device_status",
+            "E790#/sample_count"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E617#/session/static_contract_assumed",
+            "E911#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 38,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E258#/has_503",
+            "E258#/requests"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E790#/observations",
+            "E583#/source_ledger"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E617#/session/static_contract_assumed",
+            "E911#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 39,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E258#/has_503",
+            "E258#/requests"
+          ]
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E790#/observations",
+            "E790#/sample_count"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E911#/effective",
+            "E617#/session"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 40,
+      "label_and_all_values": false,
+      "lenient_reference_coverage": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "target_sample_state",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": false,
+          "all_references_visible": false,
+          "at_least_one_approved_support_ref": false,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": []
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 41,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E340#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E747#/session/static_contract_assumed",
+            "E244#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 42,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E340#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 43,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E340#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E747#/session/static_contract_assumed",
+            "E244#/effective"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 44,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/rule/device_fields"
+          ]
+        },
+        {
+          "slot": "observed_fields",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E340#/observations"
+          ]
+        },
+        {
+          "slot": "effective_contract_known",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 45,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E214#/timing_samples"
+          ]
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E507#/policy_and_events/max_message_gap_seconds"
+          ]
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E507#/policy_and_events/receive_timeout_seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 46,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E214#/timing_samples"
+          ]
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E507#/policy_and_events/max_message_gap_seconds"
+          ]
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E507#/policy_and_events/receive_timeout_seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 47,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E214#/timing_samples"
+          ]
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E507#/policy_and_events/max_message_gap_seconds"
+          ]
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E507#/policy_and_events/receive_timeout_seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 48,
+      "label_and_all_values": true,
+      "lenient_reference_coverage": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E214#/timing_samples"
+          ]
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E507#/policy_and_events/max_message_gap_seconds"
+          ]
+        },
+        {
+          "slot": "timeout_seconds",
+          "value_correct": true,
+          "all_references_visible": true,
+          "at_least_one_approved_support_ref": true,
+          "normalized_payload_prefix_count": 0,
+          "normalized_refs": [
+            "E507#/policy_and_events/receive_timeout_seconds"
+          ]
+        }
+      ]
+    }
+  ]
+}

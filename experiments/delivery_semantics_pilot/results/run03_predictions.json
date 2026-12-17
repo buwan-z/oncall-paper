@@ -1,0 +1,1030 @@
+{
+  "units": 59,
+  "unit": "target/connection/observation-window; correlated within one run",
+  "elapsed_seconds": 1.8547015450894833,
+  "algorithm_superiority_claim": false,
+  "counts": {
+    "OBSERVED_PASS": 42,
+    "CONTENT_VIOLATION": 0,
+    "UNKNOWN": 17,
+    "LOCAL_ERROR": 0
+  },
+  "baseline_agreement": 59,
+  "results": [
+    {
+      "id": "nf-epoch0/connected_idle/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "no qualifying target sample in observation window"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nf-epoch0/connected_idle/d1",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "no qualifying target sample in observation window"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nf-epoch0/normal/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 19,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "19 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nf-epoch0/normal/d1",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nf-epoch0/silent/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nf-epoch0/silent/d1",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "target has no sample yet"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nf-epoch0/merge/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nf-epoch0/merge/d1",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nf-epoch0/old_connection/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nf-epoch0/old_connection/d1",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nf-epoch0/reconnected/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nf-epoch0/reconnected/d1",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nf-epoch0/registry503/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 60,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "60 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nf-epoch0/registry503/d1",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nf-epoch0/recovery/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nf-epoch0/recovery/d1",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet",
+          "target has no sample yet"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nr-epoch0/connected_idle/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "no qualifying target sample in observation window"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nr-epoch0/normal/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 19,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "19 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nr-epoch0/silent/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nr-epoch0/merge/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nr-epoch0/old_connection/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nr-epoch0/reconnected/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 11,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "11 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nr-epoch0/registry503/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 59,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "59 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nr-epoch0/recovery/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nc-epoch0/connected_idle/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "no qualifying target sample in observation window"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "nc-epoch0/normal/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 19,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "19 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nc-epoch0/silent/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nc-epoch0/merge/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nc-epoch0/old_connection/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nc-epoch0/reconnected/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nc-epoch0/registry503/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 60,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "60 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "nc-epoch0/recovery/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "left-epoch0/connected_idle/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "no qualifying target sample in observation window"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "left-epoch0/normal/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 19,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "19 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "left-epoch0/silent/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "left-epoch0/merge/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "left-epoch0/old_connection/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "left-epoch0/reconnected/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "left-epoch0/registry503/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 60,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "60 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "left-epoch0/recovery/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "right-epoch0/connected_idle/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "no qualifying target sample in observation window"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "right-epoch0/normal/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 19,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "19 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "right-epoch0/silent/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "right-epoch0/merge/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "right-epoch0/old_connection/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 11,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "11 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "right-epoch0/reconnected/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "right-epoch0/registry503/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 60,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "60 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "right-epoch0/recovery/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "cf-epoch0/connected_idle/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "valid_items": 0,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "no qualifying target sample in observation window"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "cf-epoch0/normal/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 19,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "19 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "cf-epoch0/silent/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 1,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "1 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "cf-epoch0/merge/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "cf-epoch0/old_connection/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "cf-epoch0/reconnected/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 10,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "10 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "cf-epoch0/registry503/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 60,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "60 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "cf-epoch0/recovery/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "OBSERVED_PASS",
+        "valid_items": 9,
+        "violations": 0,
+        "local_errors": 0,
+        "evidence": [
+          "9 observed target items satisfy this static content contract"
+        ],
+        "scope": "observed static identity/mode/field/content only; no temporal delivery claim"
+      },
+      "strong_rule_baseline": {
+        "status": "OBSERVED_PASS"
+      }
+    },
+    {
+      "id": "cf-epoch1/reconnected/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "evidence": [
+          "no audited effective contract"
+        ]
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "cf-epoch1/registry503/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "evidence": [
+          "no audited effective contract"
+        ]
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    },
+    {
+      "id": "cf-epoch1/recovery/d0",
+      "provenance": "real_isolated_capture",
+      "checker": {
+        "status": "UNKNOWN",
+        "evidence": [
+          "no audited effective contract"
+        ]
+      },
+      "strong_rule_baseline": {
+        "status": "UNKNOWN"
+      }
+    }
+  ]
+}

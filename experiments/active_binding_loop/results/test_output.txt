@@ -1,0 +1,28 @@
+test_all_budget_boundaries (__main__.LoopTests.test_all_budget_boundaries) ... ok
+test_ambiguous_result_does_not_choose_first_or_loop (__main__.LoopTests.test_ambiguous_result_does_not_choose_first_or_loop) ... ok
+test_capability_missing_is_not_called (__main__.LoopTests.test_capability_missing_is_not_called) ... ok
+test_complete_empty_connection_list_is_not_a_guessed_candidate (__main__.LoopTests.test_complete_empty_connection_list_is_not_a_guessed_candidate) ... ok
+test_cyclic_and_missing_provider_stop_without_network (__main__.LoopTests.test_cyclic_and_missing_provider_stop_without_network) ... ok
+test_declaration_cannot_replace_effective_relation (__main__.LoopTests.test_declaration_cannot_replace_effective_relation) ... ok
+test_early_unknown_does_not_score_as_completed_gap_investigation (__main__.LoopTests.test_early_unknown_does_not_score_as_completed_gap_investigation) ... ok
+test_failed_stale_partial_and_cross_scope_are_rejected (__main__.LoopTests.test_failed_stale_partial_and_cross_scope_are_rejected) ... ok
+test_forged_reference_and_wrong_query_are_scored (__main__.LoopTests.test_forged_reference_and_wrong_query_are_scored) ... ok
+test_generated_development_cases_and_independent_proofs (__main__.LoopTests.test_generated_development_cases_and_independent_proofs) ... ok
+test_handwritten_three_repairs_then_resume (__main__.LoopTests.test_handwritten_three_repairs_then_resume) ... ok
+test_historical_capture_does_not_invent_effective_contract (__main__.LoopTests.test_historical_capture_does_not_invent_effective_contract) ... ok
+test_new_conflicting_relation_preserves_both_sources (__main__.LoopTests.test_new_conflicting_relation_preserves_both_sources) ... ok
+test_no_cross_task_state_or_public_input_mutation (__main__.LoopTests.test_no_cross_task_state_or_public_input_mutation) ... ok
+test_one_pass_cannot_complete_a_chained_gap (__main__.LoopTests.test_one_pass_cannot_complete_a_chained_gap) ... ok
+test_opaque_identity_and_node_order_do_not_change_query_semantics (__main__.LoopTests.test_opaque_identity_and_node_order_do_not_change_query_semantics) ... ok
+test_public_controller_has_no_backend_or_gold_argument (__main__.LoopTests.test_public_controller_has_no_backend_or_gold_argument) ... ok
+test_single_candidate_is_not_proof_of_client_attachment (__main__.LoopTests.test_single_candidate_is_not_proof_of_client_attachment) ... ok
+test_sop_goal_change_removes_contract_query (__main__.LoopTests.test_sop_goal_change_removes_contract_query) ... ok
+test_strong_rule_has_same_observations_and_verdict (__main__.LoopTests.test_strong_rule_has_same_observations_and_verdict) ... ok
+test_true_field_counterexample_and_partial_projection (__main__.LoopTests.test_true_field_counterexample_and_partial_projection) ... ok
+test_wrong_subject_relation_and_node_scope_are_atomic (__main__.LoopTests.test_wrong_subject_relation_and_node_scope_are_atomic) ... ok
+test_wrong_target_out_of_window_and_empty_samples_are_unknown (__main__.LoopTests.test_wrong_target_out_of_window_and_empty_samples_are_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.461s
+
+OK

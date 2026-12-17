@@ -1,0 +1,8 @@
+test_payload_prefix_repair_is_only_path_normalization (__main__.SensitivityChecks.test_payload_prefix_repair_is_only_path_normalization) ... ok
+test_unknown_path_is_not_invented (__main__.SensitivityChecks.test_unknown_path_is_not_invented) ... ok
+test_wrong_source_stays_unsupported_after_path_normalization (__main__.SensitivityChecks.test_wrong_source_stays_unsupported_after_path_normalization) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK

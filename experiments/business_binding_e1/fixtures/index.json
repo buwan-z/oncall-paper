@@ -1,0 +1,2723 @@
+[
+  {
+    "case_id": "case-13962737b3cc13",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-72a8eab203d1df",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-53e8924d3e1f58",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-30b6a4b06c4519",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0a05d952717276",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-77596a94fcde5c",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-72393396319d4d",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c3e3bb83eceb79",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7314019dc6b8d4",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f83595b25d7670",
+    "family": "unique_name",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-76e59d2cff6f0e",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-50b0b990d45e32",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-bd8e72832401f1",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a8ed78c9b2aa71",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-dce952e7859937",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ff4f24cd364254",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e9d371ffa58dec",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b7230d46042e59",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0d858256a94aa6",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e03191c1415704",
+    "family": "unique_name",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3222e5398af91c",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-2fc1f14a32883e",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a55133bbab7d6e",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9de9fe168f5070",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d3837f445e2bcd",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d97f754381f1f3",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-74363c4ccae1f1",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b4853b8aea0d4c",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-69660273804902",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d8f252eec28e7f",
+    "family": "unique_name",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-60e33b118e4e61",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-301fb0df3e0e46",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-686810965c54d8",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b15e15c5f25cad",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a19fff5bcd91a7",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a816ecf85f2955",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-93636c29d5d197",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-82f8c903de5980",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8c40fd78931b4d",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-07f6ddbbb47cc2",
+    "family": "namespace",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-6cac04d649f607",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d2da5534c6a25d",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7497bcd4fcfa73",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-660f563a16145b",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-20c4c63bfaf11d",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-76bd5de0111cca",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b03ff8f4fe2c8d",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7a8a30412c7189",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-892d97245b9d06",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-49264f87a809b8",
+    "family": "namespace",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-6a39a5211c94cf",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5d5772c17ea03e",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e665bfd7b97e76",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4d801746902924",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c5b808ee2e7a88",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-fa682051c30d67",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b0c59087259045",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3ae34ea5329c3a",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b140a6a7f7ea0b",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b309a6bfb800a8",
+    "family": "namespace",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-98fa10401361bd",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c4c3d2283c3cde",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4658d7dbd4cfd2",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e9be87598934fb",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c2d1fffe9be778",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a631a9825e893f",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-60acc0bf95b3fa",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9807d0b5e55cb1",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8fea27da02977c",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-add1132312c7ee",
+    "family": "session_window",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8d98cf567b56ca",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d70263fe9b2d41",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c2651710907360",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7d44267ac6f146",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-fefafc2da63d7c",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-63ee3b6a885b2e",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7f6f1e877de209",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-34eb1eb7751888",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-877dc72067d638",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ab1eeb98e047dd",
+    "family": "session_window",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3e4cdfe8b29fd0",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-09d2b3532bebc2",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-867822d674cdb9",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0522d8f8c0d663",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c2427ce30418a7",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-09be94c226ac4a",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3833134dff1cc7",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-62f5f0bec021b5",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ecafeafac67f11",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-fb02b776108537",
+    "family": "session_window",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b98b4ed3d4df01",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-bf4c222252427f",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-777c2f39c90031",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-360543815e865b",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5802c22fa06ff3",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-74c6015f96d8ee",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1fd8b1864970f9",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-2624795a25018d",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-298f192b808919",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d3d5aa193e37d3",
+    "family": "consumer_uid",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-92f2e3a4ee561a",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c1d630fe771dec",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d3cde71c318493",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f4a9ae17b694e4",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-54a4069a16b946",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-36fb110577f61d",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-82a806f52060a3",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ac926a7933c393",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-99e8a5fa1fd5ed",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-cd36e780715df2",
+    "family": "consumer_uid",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-566a9fe72b7c73",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8b991c5bcfa19a",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-379a23c0a9db11",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8a8a45ed8414d1",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e977a84501151c",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b368ae1c0d26d7",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-863c33b380a55d",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-af156e2c86ba14",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-dcf083212076f2",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a47b700c64f196",
+    "family": "consumer_uid",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-df3d2d68da7fff",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-44a472839400a6",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-51729c25eec33f",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e1b1799a0db702",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-901f2a185fc77f",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-2d764916530b2e",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-6d24a4ab941b0d",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-62b260165945b0",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4b7038bd6dc149",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4713d8c89fb1fe",
+    "family": "device_id",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c7789608568566",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-71028592648fcd",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-036dc558dcec17",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-04b9732abb1f71",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a184d2154d516d",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-cb8ae0652fa21e",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-433dcfd5e2b344",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1069c5573166df",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0cbb4ab59e05ef",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-227c4216f0f984",
+    "family": "device_id",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ec612bf0b08e9b",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-2fb34f6d9ee83d",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-6cc666c0d147a3",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-53476bf9cc2b0b",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4e1936af1acb77",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c5339788234845",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9ac00271a5fc51",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a031d48d9490c9",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-500ce3d19ccb8d",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a98221e603e974",
+    "family": "device_id",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7e181855a65d2e",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-aefa71b145cca2",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-6c547e10bc2bf0",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-78749d55e61a65",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ced478c9b87bd0",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0faf433ac7e3f3",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-bf88530e6815c4",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d80ce59874a5c7",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3b779c15345ca8",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-45e4d08aff13bd",
+    "family": "missing_device_edge",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a2a5bffb8c2599",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a897de2c02a804",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0594fee50a30cf",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-826aec3eb17bc4",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e5dd296f4f417d",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0c66828458e05a",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4feafc0bff4e02",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f2a464b708272f",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-73165166cef82f",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-562e21464f4383",
+    "family": "missing_device_edge",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-095e6b6dd6cab8",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0c48de2a291d87",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-832142a1651276",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-708b8fb5ba4c37",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-99230364b4afbe",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3dc6cf45d51ae9",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1ffa4f6adc82d7",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f8c7cb290748c1",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-aad11f90d64832",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-6fc36fe79e6c25",
+    "family": "missing_device_edge",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1dcf9a13d0c41e",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c61cb78b8faf94",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-70be2045d5238b",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4885eac3f6f704",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f6a26264d8d129",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f3abf88cd39c40",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-83e390e35529ad",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7ae819461cf9d4",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7fccbce41d0473",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-241c685a7e3074",
+    "family": "missing_consumer_edge",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-bd0b0d349e195e",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-792fbc2c64ebae",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-df507ad2e8079d",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-dabd22e9fa2fb6",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-aa0eb4924e691e",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ee962bfa602be0",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5f4ff970b7cfb3",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0a0f9ce9248eeb",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-da83d1c173b89f",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0abf46e03d3ac7",
+    "family": "missing_consumer_edge",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-51ad7b990afb6b",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-bbe74dd7440245",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-cfed297c97de7c",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1bb7a9e08bc41c",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-cbb6f96da549fe",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4adfce7e445f49",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-acd7a4199d6476",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f1cfb8176476fd",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-52ab3959db79af",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5b52876da48f46",
+    "family": "missing_consumer_edge",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5c71f2d4ebe51a",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f45037860ef38a",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d090a5d4f44413",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a754fa2b157729",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1b275264db3732",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0211714463fe9b",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5d426fe90b561b",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-99d34b8eb69a7a",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1946bb62db8f7d",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a17f795fde3f55",
+    "family": "ambiguous_session",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f76d0dbc4a5273",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ce79e2db29442b",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-965704ab34d30c",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8fb675874fb845",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f5ae732d0d5015",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5b8512f76e28d8",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b1afdef2ad76c4",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-2acbd1e973fc5c",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9b64e19293367f",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-967e97c13b3d8a",
+    "family": "ambiguous_session",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-80bb370e9c9307",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-abc17aa73a597a",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1ef98bbe950977",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a953a32c974edc",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d1f8844b7e12cf",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b4e33b68aed751",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a7f727f692c2d9",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-404f4ffc6ab5a8",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-73caecb6a0efb3",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ea0caeaaf1456d",
+    "family": "ambiguous_session",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1d9cc259025e42",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e22cecb82e7b41",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f3742fbe82de9a",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3750bf5f2b69bc",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-04c61c5be59db4",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d9563d62722609",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-80bb1985607424",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9d1fd235293cb4",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d300fad3339bcb",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f2897452a9a73f",
+    "family": "cross_scope",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-09a2cecbb1cbcb",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-10c414a7531214",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-075e35a610e9c3",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5c9797288632b2",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a50193b42575cd",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-410d5166d09e12",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-4c9ebd28bc5687",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f25bf084ae5929",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3e5c320580a197",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9bebe8e8da8b50",
+    "family": "cross_scope",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f9eb8afad77e70",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9f4011a0653d46",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-0e816fac6ab1c3",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5db0025a9a540d",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-30a2c1d7ab954c",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b9cd6f4b50c9b3",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-51a4671c965e7b",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-404335eb52eb9d",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c35b81c64b6da7",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c426262d0b703d",
+    "family": "cross_scope",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-78df006d48c1a8",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-cb03828d03614c",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d84d28dafedb74",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a5515f303221e7",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7f17f9d1cd8272",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-539dcbcc664cbb",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-318aa0af699e12",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-db37fc3645b4ab",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-67cde4d3554494",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e2884aca168359",
+    "family": "partial_lifecycle",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-66ebd99a353471",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-954ae832a46c45",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-1d3bcd717e2dcf",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-932e4187348014",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-f42d97bd346cba",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-24b2f059c891e2",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-6e174265caa577",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-cfa35e99213530",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-511d3ef9f95ec0",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-66e8088511f72a",
+    "family": "partial_lifecycle",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-16aba133589c81",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-55b3063c5127c7",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-012d503f79140e",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7c9c5f9d4d2998",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8767940d4d936c",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-69e0e801b9950c",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-b3b5bb1b42735a",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-faaad8f1dee5b8",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-61c0f5ea6034ed",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-bf7783ed1afda3",
+    "family": "partial_lifecycle",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-978fd32d0afc08",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e3c766718a432c",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-fe3290d4145e92",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8863fc6a7e4e15",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ea4b848947f12d",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-7e319ce99547cc",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ccca53c36e8716",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c56155e928f656",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9fd05e8f2b0d1d",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-ee669c1ce1e0c5",
+    "family": "identity_conflict",
+    "layout_count": 1,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c38bb8c53584c4",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a8d42f5781efa0",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-9ae79460a21363",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-3337af421acc20",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-5aaaca9c6fb106",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-13ac291ff13ec9",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a524e3e752f2c9",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-bf962c84fed7d8",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-c83e4037cd1564",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-14368f90fe85bd",
+    "family": "identity_conflict",
+    "layout_count": 4,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-d41e7da0c3b20d",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 0,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-16b58b9c30b4d5",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 1,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-aaa9cc7950696f",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 2,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a08141feb733ad",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 3,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-59720e87bb6bc8",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 4,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-a9a04795dcf74b",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 5,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-8adb8d22b72e53",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 6,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-34f30d89377439",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 7,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-e0567c229daeb5",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 8,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "case-6992a78febb68f",
+    "family": "identity_conflict",
+    "layout_count": 8,
+    "seed": 9,
+    "source_kind": "mechanical_generated",
+    "split": "development_mechanism_check"
+  },
+  {
+    "case_id": "historical-M01",
+    "family": "historical_binding",
+    "original_task_id": "M01",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "historical_real_capture_replay",
+    "split": "historical_compatibility_replay"
+  },
+  {
+    "case_id": "historical-M02",
+    "family": "historical_binding",
+    "original_task_id": "M02",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "historical_real_capture_replay",
+    "split": "historical_compatibility_replay"
+  },
+  {
+    "case_id": "historical-M03",
+    "family": "historical_binding",
+    "original_task_id": "M03",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "historical_real_capture_replay",
+    "split": "historical_compatibility_replay"
+  },
+  {
+    "case_id": "historical-M04",
+    "family": "historical_binding",
+    "original_task_id": "M04",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "historical_real_capture_replay",
+    "split": "historical_compatibility_replay"
+  },
+  {
+    "case_id": "historical-M05",
+    "family": "historical_binding",
+    "original_task_id": "M05",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "historical_real_capture_replay",
+    "split": "historical_compatibility_replay"
+  },
+  {
+    "case_id": "historical-M06",
+    "family": "historical_binding",
+    "original_task_id": "M06",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "historical_controlled_client_observations_with_reconstructed_graph",
+    "split": "historical_compatibility_replay"
+  },
+  {
+    "case_id": "historical-M07",
+    "family": "historical_binding",
+    "original_task_id": "M07",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "historical_controlled_client_observations_with_reconstructed_graph",
+    "split": "historical_compatibility_replay"
+  },
+  {
+    "case_id": "historical-M08",
+    "family": "historical_binding",
+    "original_task_id": "M08",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "synthetic_config_uncertainty_on_historical_capture",
+    "split": "historical_compatibility_replay"
+  },
+  {
+    "case_id": "historical-M09",
+    "family": "historical_binding",
+    "original_task_id": "M09",
+    "layout_count": null,
+    "seed": null,
+    "source_kind": "frozen_cluster_metadata_only",
+    "split": "historical_compatibility_replay"
+  }
+]

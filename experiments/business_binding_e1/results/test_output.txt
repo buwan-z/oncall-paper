@@ -1,0 +1,15 @@
+test_cross_scope_edge_cannot_satisfy_missing_mapping (__main__.BindingChecks.test_cross_scope_edge_cannot_satisfy_missing_mapping) ... ok
+test_exact_device_identity (__main__.BindingChecks.test_exact_device_identity) ... ok
+test_explicit_instance_identity (__main__.BindingChecks.test_explicit_instance_identity) ... ok
+test_inconsistent_device_identity_is_unknown (__main__.BindingChecks.test_inconsistent_device_identity_is_unknown) ... ok
+test_missing_consumer_is_not_a_live_endpoint (__main__.BindingChecks.test_missing_consumer_is_not_a_live_endpoint) ... ok
+test_no_session_before_open (__main__.BindingChecks.test_no_session_before_open) ... ok
+test_partial_candidate_blocks_false_certainty (__main__.BindingChecks.test_partial_candidate_blocks_false_certainty) ... ok
+test_permutation_and_opaque_id_renaming (__main__.BindingChecks.test_permutation_and_opaque_id_renaming) ... ok
+test_unknown_device_id_not_mapped_by_label_guess (__main__.BindingChecks.test_unknown_device_id_not_mapped_by_label_guess) ... ok
+test_window_clips_to_observed_session (__main__.BindingChecks.test_window_clips_to_observed_session) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.232s
+
+OK

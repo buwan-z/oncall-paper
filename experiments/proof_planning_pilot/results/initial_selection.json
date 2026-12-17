@@ -1,0 +1,53 @@
+{
+  "selection": {
+    "fixed_order": [
+      "session",
+      "rule",
+      "source",
+      "ws",
+      "registry",
+      "client",
+      "source_summary",
+      "stream",
+      "discovery",
+      "field_policy"
+    ],
+    "conditional_order": [
+      "client",
+      "session",
+      "rule",
+      "source",
+      "ws",
+      "registry",
+      "source_summary",
+      "stream",
+      "discovery",
+      "field_policy"
+    ],
+    "proof": {
+      "power": 1,
+      "bonus": 1
+    },
+    "rollout_depth": 2
+  },
+  "search_sha256": "013f719f806cb17a741aa07ed80e2ef12a379c1b4e2a74c44d3ee5646de0f04a",
+  "files": [
+    {
+      "path": "adapter.py",
+      "sha256": "6eb59e6d1e7f39634f6559be5bedcc9c8ea26161c5f0049414d05fe1ac3aba79"
+    },
+    {
+      "path": "model.py",
+      "sha256": "5e5b09bb90af1e771aec574e0f3be4306ec65f0af63e683f5b22fa8726568085"
+    },
+    {
+      "path": "policies.py",
+      "sha256": "714ef60ab3f99fd5a3c536bf2ec5087948554f1247e6597cbc571a269b0adcd3"
+    },
+    {
+      "path": "search.py",
+      "sha256": "da84afd0d3291486edb218ad5beb193053e1d582e924750134d6b5d4c1006486"
+    }
+  ],
+  "base_freeze_sha256": "a45a8aa5ae842e92ed95859e01d85f50855f31e46e8cabdfb7680b77ec294288"
+}

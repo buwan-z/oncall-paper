@@ -1,0 +1,162 @@
+{
+  "scope": "one ordered run on development examples; label match is not explanation correctness",
+  "wall_seconds": 159.65758468955755,
+  "formal_requests": 37,
+  "formal_total_tokens": 388738,
+  "separate_preflight": {
+    "requests": 1,
+    "prompt_tokens": 62,
+    "completion_tokens": 20,
+    "total_tokens": 82
+  },
+  "all_available_tasks_by_method": {
+    "full_sop": {
+      "tasks": 6,
+      "label_matches": 4,
+      "model_requests": 6,
+      "failed_requests": 2,
+      "missing_usage_requests": 0,
+      "prompt_tokens": 65683,
+      "completion_tokens": 3874,
+      "total_tokens": 69557,
+      "reasoning_tokens_subset": 3511,
+      "prompt_cache_hit_tokens_subset": 640,
+      "request_latency_sum_seconds": 40.90313856117427,
+      "leaf_calls": 32,
+      "relative_leaf_cost": 43
+    },
+    "graph_sop": {
+      "tasks": 6,
+      "label_matches": 3,
+      "model_requests": 6,
+      "failed_requests": 3,
+      "missing_usage_requests": 0,
+      "prompt_tokens": 65684,
+      "completion_tokens": 3945,
+      "total_tokens": 69629,
+      "reasoning_tokens_subset": 3683,
+      "prompt_cache_hit_tokens_subset": 48896,
+      "request_latency_sum_seconds": 36.12076358683407,
+      "leaf_calls": 32,
+      "relative_leaf_cost": 43
+    },
+    "llm_react": {
+      "tasks": 4,
+      "label_matches": 3,
+      "model_requests": 19,
+      "failed_requests": 1,
+      "missing_usage_requests": 0,
+      "prompt_tokens": 177522,
+      "completion_tokens": 2000,
+      "total_tokens": 179522,
+      "reasoning_tokens_subset": 1382,
+      "prompt_cache_hit_tokens_subset": 136704,
+      "request_latency_sum_seconds": 44.02247069776058,
+      "leaf_calls": 17,
+      "relative_leaf_cost": 22
+    },
+    "parameterized_rule_sop": {
+      "tasks": 6,
+      "label_matches": 4,
+      "model_requests": 6,
+      "failed_requests": 2,
+      "missing_usage_requests": 0,
+      "prompt_tokens": 65684,
+      "completion_tokens": 4346,
+      "total_tokens": 70030,
+      "reasoning_tokens_subset": 3989,
+      "prompt_cache_hit_tokens_subset": 63744,
+      "request_latency_sum_seconds": 37.07531840354204,
+      "leaf_calls": 32,
+      "relative_leaf_cost": 43
+    }
+  },
+  "common_task_ids": [
+    "M01",
+    "M02",
+    "M04",
+    "M06"
+  ],
+  "common_tasks_by_method": {
+    "full_sop": {
+      "tasks": 4,
+      "label_matches": 3,
+      "model_requests": 4,
+      "failed_requests": 1,
+      "missing_usage_requests": 0,
+      "prompt_tokens": 41276,
+      "completion_tokens": 2504,
+      "total_tokens": 43780,
+      "reasoning_tokens_subset": 2226,
+      "prompt_cache_hit_tokens_subset": 384,
+      "request_latency_sum_seconds": 28.50958026200533,
+      "leaf_calls": 21,
+      "relative_leaf_cost": 28
+    },
+    "graph_sop": {
+      "tasks": 4,
+      "label_matches": 3,
+      "model_requests": 4,
+      "failed_requests": 1,
+      "missing_usage_requests": 0,
+      "prompt_tokens": 41277,
+      "completion_tokens": 2145,
+      "total_tokens": 43422,
+      "reasoning_tokens_subset": 1883,
+      "prompt_cache_hit_tokens_subset": 31872,
+      "request_latency_sum_seconds": 20.90460360236466,
+      "leaf_calls": 21,
+      "relative_leaf_cost": 28
+    },
+    "llm_react": {
+      "tasks": 4,
+      "label_matches": 3,
+      "model_requests": 19,
+      "failed_requests": 1,
+      "missing_usage_requests": 0,
+      "prompt_tokens": 177522,
+      "completion_tokens": 2000,
+      "total_tokens": 179522,
+      "reasoning_tokens_subset": 1382,
+      "prompt_cache_hit_tokens_subset": 136704,
+      "request_latency_sum_seconds": 44.02247069776058,
+      "leaf_calls": 17,
+      "relative_leaf_cost": 22
+    },
+    "parameterized_rule_sop": {
+      "tasks": 4,
+      "label_matches": 3,
+      "model_requests": 4,
+      "failed_requests": 1,
+      "missing_usage_requests": 0,
+      "prompt_tokens": 41277,
+      "completion_tokens": 2651,
+      "total_tokens": 43928,
+      "reasoning_tokens_subset": 2379,
+      "prompt_cache_hit_tokens_subset": 39680,
+      "request_latency_sum_seconds": 23.129496291279793,
+      "leaf_calls": 21,
+      "relative_leaf_cost": 28
+    }
+  },
+  "failed_requests_by_finish_reason": {
+    "length": 7,
+    "stop": 1
+  },
+  "failed_tags": [
+    "M02/parameterized_rule_sop/final",
+    "M04/full_sop/final",
+    "M04/graph_sop/final",
+    "M05/graph_sop/final",
+    "M08/full_sop/final",
+    "M08/parameterized_rule_sop/final",
+    "M08/graph_sop/final",
+    "M02/react/turn-2"
+  ],
+  "notes": [
+    "All failures count; no retries or answer selection.",
+    "Reasoning/cache are subsets and are not added again to total_tokens.",
+    "Reference tool coverage is not semantic evidence sufficiency.",
+    "Source-vs-client timing confusion in two matching M06 labels is separately audited."
+  ]
+}

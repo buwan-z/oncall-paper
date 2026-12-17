@@ -1,0 +1,2823 @@
+{
+  "metric_scope": "structured facts and citations, not full natural-language correctness",
+  "case_groups": 3,
+  "tasks": 6,
+  "repeats_per_condition": 2,
+  "summary": {
+    "C0_raw": {
+      "answers": 12.0,
+      "valid_structured_output": 7.0,
+      "label_match": 7.0,
+      "supported_structured_answer": 3.0,
+      "facts_expected": 36.0,
+      "facts_value_correct": 21.0,
+      "facts_supported": 12.0,
+      "wrong_certainty": 0.0,
+      "unnecessary_unknown": 0.0,
+      "failed_requests": 5.0,
+      "missing_usage": 1.0,
+      "latency_seconds": 137.2698333207518,
+      "prompt_tokens": 45677.0,
+      "completion_tokens": 21344.0,
+      "total_tokens": 67021.0,
+      "cached_prompt_tokens_subset": 21632.0
+    },
+    "C1_generic_compact": {
+      "answers": 12.0,
+      "valid_structured_output": 9.0,
+      "label_match": 9.0,
+      "supported_structured_answer": 6.0,
+      "facts_expected": 36.0,
+      "facts_value_correct": 27.0,
+      "facts_supported": 22.0,
+      "wrong_certainty": 0.0,
+      "unnecessary_unknown": 0.0,
+      "failed_requests": 3.0,
+      "missing_usage": 0.0,
+      "latency_seconds": 116.53238191455603,
+      "prompt_tokens": 37516.0,
+      "completion_tokens": 19033.0,
+      "total_tokens": 56549.0,
+      "cached_prompt_tokens_subset": 19839.0
+    },
+    "C2_business_selected": {
+      "answers": 12.0,
+      "valid_structured_output": 9.0,
+      "label_match": 9.0,
+      "supported_structured_answer": 2.0,
+      "facts_expected": 36.0,
+      "facts_value_correct": 27.0,
+      "facts_supported": 14.0,
+      "wrong_certainty": 0.0,
+      "unnecessary_unknown": 0.0,
+      "failed_requests": 3.0,
+      "missing_usage": 0.0,
+      "latency_seconds": 126.55868217721581,
+      "prompt_tokens": 22262.0,
+      "completion_tokens": 21015.0,
+      "total_tokens": 43277.0,
+      "cached_prompt_tokens_subset": 12923.0
+    },
+    "C3_typed_cards": {
+      "answers": 12.0,
+      "valid_structured_output": 8.0,
+      "label_match": 8.0,
+      "supported_structured_answer": 4.0,
+      "facts_expected": 36.0,
+      "facts_value_correct": 23.0,
+      "facts_supported": 20.0,
+      "wrong_certainty": 0.0,
+      "unnecessary_unknown": 0.0,
+      "failed_requests": 4.0,
+      "missing_usage": 0.0,
+      "latency_seconds": 135.8388435691595,
+      "prompt_tokens": 29606.0,
+      "completion_tokens": 22330.0,
+      "total_tokens": 51936.0,
+      "cached_prompt_tokens_subset": 16512.0
+    }
+  },
+  "details": [
+    {
+      "task_id": "T04",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 1,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "target_sample_state",
+          "value": null,
+          "expected": "unobserved",
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": "transport_url_error",
+      "finish_reason": null
+    },
+    {
+      "task_id": "T04",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 2,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E204#/payload/has_503"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "unobserved",
+          "expected": "unobserved",
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E791#/payload/unavailable",
+            "E791#/payload/sample_count"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E779#/payload/session/static_contract_assumed",
+            "E166#/payload/effective"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T04",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 3,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E204#/has_503",
+            "E204#/requests/0/status"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "unobserved",
+          "expected": "unobserved",
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E791#/unavailable",
+            "E791#/observations",
+            "E791#/sample_count"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E779#/session/static_contract_assumed",
+            "E166#/effective"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T04",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 4,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "target_sample_state",
+          "value": null,
+          "expected": "unobserved",
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T03",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 5,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "target_sample_state",
+          "value": null,
+          "expected": "ok",
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T03",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 6,
+      "valid_structured_output": true,
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E258#/has_503",
+            "E258#/requests/0/status"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "ok",
+          "expected": "ok",
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E790#/sample_count",
+            "E790#/observations/0/data/0/device_name",
+            "E790#/observations/0/data/0/device_topic",
+            "E583#/source_ledger/0/device_name",
+            "E583#/source_ledger/0/device_topic"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E911#/effective",
+            "E617#/session/static_contract_assumed"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T03",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 7,
+      "valid_structured_output": true,
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E258#/has_503",
+            "E258#/requests"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "ok",
+          "expected": "ok",
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E790#/observations",
+            "E790#/sample_count",
+            "E583#/source_ledger"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E617#/session",
+            "E911#/effective"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T03",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 8,
+      "valid_structured_output": true,
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E258#/has_503",
+            "E258#/requests/0/status"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "ok",
+          "expected": "ok",
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E790#/observations/0/data/0/device_status",
+            "E790#/sample_count",
+            "E583#/source_ledger/0/rpc_ok"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E617#/session/static_contract_assumed",
+            "E617#/session/effective_rule_basis",
+            "E911#/effective"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T01",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 9,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": null,
+          "expected": 2.8,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": null,
+          "expected": 6.2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": null,
+          "expected": 2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T01",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 10,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": null,
+          "expected": 2.8,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": null,
+          "expected": 6.2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": null,
+          "expected": 2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T01",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 11,
+      "valid_structured_output": true,
+      "status": "IDLE_RECONNECT_PATTERN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": 2.8,
+          "expected": 2.8,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E908#/timing_samples"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": 6.2,
+          "expected": 6.2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E406#/policy_and_events/max_message_gap_seconds"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": 2,
+          "expected": 2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E406#/policy_and_events/receive_timeout_seconds"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T01",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 12,
+      "valid_structured_output": true,
+      "status": "IDLE_RECONNECT_PATTERN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": 2.8,
+          "expected": 2.8,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E908#/timing_samples"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": 6.2,
+          "expected": 6.2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E406#/policy_and_events/max_message_gap_seconds"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": 2,
+          "expected": 2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E406#/policy_and_events/receive_timeout_seconds"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T05",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 13,
+      "valid_structured_output": true,
+      "status": "CONTENT_VIOLATION",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E340#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T05",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 14,
+      "valid_structured_output": true,
+      "status": "CONTENT_VIOLATION",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E340#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E747#/session/static_contract_assumed",
+            "E747#/session/effective_rule_basis",
+            "E244#/effective"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T05",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 15,
+      "valid_structured_output": true,
+      "status": "CONTENT_VIOLATION",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E340#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T05",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 16,
+      "valid_structured_output": true,
+      "status": "CONTENT_VIOLATION",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E244#/payload/rule/device_fields"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E340#/payload/observations"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E244#/payload/effective",
+            "E747#/payload/session/static_contract_assumed"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T06",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 17,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": null,
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "observed_fields",
+          "value": null,
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": null,
+          "expected": false,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T06",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 18,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E643#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E914#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": false,
+          "expected": false,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E643#/effective",
+            "E807#/session/static_contract_assumed",
+            "E807#/session/effective_rule_basis"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T06",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 19,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E643#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E914#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": false,
+          "expected": false,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E807#/session/static_contract_assumed",
+            "E807#/session/effective_rule_basis",
+            "E643#/rule/effective"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T06",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 20,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E643#/rule"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": false,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E914#/observations"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": false,
+          "expected": false,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E643#/effective",
+            "E807#/session"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T02",
+      "arm": "C1_generic_compact",
+      "repeat": 1,
+      "request_index": 21,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": null,
+          "expected": 2.8,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": null,
+          "expected": 9.4,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": null,
+          "expected": 2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T02",
+      "arm": "C2_business_selected",
+      "repeat": 1,
+      "request_index": 22,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": null,
+          "expected": 2.8,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": null,
+          "expected": 9.4,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": null,
+          "expected": 2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T02",
+      "arm": "C3_typed_cards",
+      "repeat": 1,
+      "request_index": 23,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": null,
+          "expected": 2.8,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": null,
+          "expected": 9.4,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": null,
+          "expected": 2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T02",
+      "arm": "C0_raw",
+      "repeat": 1,
+      "request_index": 24,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": null,
+          "expected": 2.8,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": null,
+          "expected": 9.4,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": null,
+          "expected": 2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T06",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 25,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E643#/payload/rule/device_fields"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E914#/payload/observations"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": false,
+          "expected": false,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E643#/payload/rule/effective",
+            "E807#/payload/session/static_contract_assumed"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T06",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 26,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E643#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E914#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": false,
+          "expected": false,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E643#/effective",
+            "E807#/session/static_contract_assumed"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T06",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 27,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E643#/payload/rule/device_fields"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E914#/payload/observations"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": false,
+          "expected": false,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E807#/payload/session/static_contract_assumed",
+            "E643#/payload/effective"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T06",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 28,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E643#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E914#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": false,
+          "expected": false,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E807#/session/static_contract_assumed",
+            "E643#/effective"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T04",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 29,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E204#/has_503"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "unobserved",
+          "expected": "unobserved",
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E791#/unavailable",
+            "E791#/sample_count",
+            "E791#/limitation"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E779#/session/static_contract_assumed",
+            "E166#/effective"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T04",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 30,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "target_sample_state",
+          "value": null,
+          "expected": "unobserved",
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T04",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 31,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "target_sample_state",
+          "value": null,
+          "expected": "unobserved",
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T04",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 32,
+      "valid_structured_output": true,
+      "status": "UNKNOWN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E204#/payload/has_503"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "unobserved",
+          "expected": "unobserved",
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E791#/payload/unavailable",
+            "E791#/payload/sample_count",
+            "E791#/payload/observations"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E779#/payload/session/static_contract_assumed",
+            "E166#/payload/effective"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T01",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 33,
+      "valid_structured_output": true,
+      "status": "IDLE_RECONNECT_PATTERN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": 2.8,
+          "expected": 2.8,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E908#/payload/timing_samples"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": 6.2,
+          "expected": 6.2,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E406#/payload/policy_and_events/max_message_gap_seconds"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": 2,
+          "expected": 2,
+          "value_correct": true,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E406#/payload/policy_and_events/receive_timeout_seconds"
+          ],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T01",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 34,
+      "valid_structured_output": true,
+      "status": "IDLE_RECONNECT_PATTERN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": 2.8,
+          "expected": 2.8,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E908#/timing_samples"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": 6.2,
+          "expected": 6.2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E406#/policy_and_events/max_message_gap_seconds"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": 2,
+          "expected": 2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E406#/policy_and_events/receive_timeout_seconds"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T01",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 35,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": null,
+          "expected": 2.8,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": null,
+          "expected": 6.2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": null,
+          "expected": 2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T01",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 36,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": null,
+          "expected": 2.8,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": null,
+          "expected": 6.2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": null,
+          "expected": 2,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": true,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T03",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 37,
+      "valid_structured_output": true,
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E258#/has_503",
+            "E258#/requests/0/status"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "ok",
+          "expected": "ok",
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E790#/observations/0/data/0/device_status",
+            "E790#/sample_count"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E617#/session/static_contract_assumed",
+            "E911#/effective"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T03",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 38,
+      "valid_structured_output": true,
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E258#/has_503",
+            "E258#/requests"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "ok",
+          "expected": "ok",
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E790#/observations",
+            "E583#/source_ledger"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E617#/session/static_contract_assumed",
+            "E911#/effective"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T03",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 39,
+      "valid_structured_output": true,
+      "status": "OBSERVED_PASS_WITH_CONTROL_ERROR",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E258#/has_503",
+            "E258#/requests"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "target_sample_state",
+          "value": "ok",
+          "expected": "ok",
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": false,
+          "evidence_refs": [
+            "E790#/observations",
+            "E790#/sample_count"
+          ],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E911#/effective",
+            "E617#/session"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T03",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 40,
+      "valid_structured_output": false,
+      "status": null,
+      "label_match": false,
+      "facts": [
+        {
+          "slot": "registry_503_observed",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "target_sample_state",
+          "value": null,
+          "expected": "ok",
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": null,
+          "expected": true,
+          "value_correct": false,
+          "references_visible": false,
+          "references_support_slot": false,
+          "evidence_refs": [],
+          "supported_fact": false
+        }
+      ],
+      "supported_structured_answer": false,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": "invalid_json_object_or_empty_content",
+      "finish_reason": "length"
+    },
+    {
+      "task_id": "T05",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 41,
+      "valid_structured_output": true,
+      "status": "CONTENT_VIOLATION",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E340#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E747#/session/static_contract_assumed",
+            "E244#/effective"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T05",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 42,
+      "valid_structured_output": true,
+      "status": "CONTENT_VIOLATION",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E340#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T05",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 43,
+      "valid_structured_output": true,
+      "status": "CONTENT_VIOLATION",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "black",
+            "sequence"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E340#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E747#/session/static_contract_assumed",
+            "E244#/effective"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T05",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 44,
+      "valid_structured_output": true,
+      "status": "CONTENT_VIOLATION",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "declared_fields",
+          "value": [
+            "sequence",
+            "white"
+          ],
+          "expected": [
+            "sequence",
+            "white"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/rule/device_fields"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "observed_fields",
+          "value": [
+            "sequence",
+            "black"
+          ],
+          "expected": [
+            "black",
+            "sequence"
+          ],
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E340#/observations"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "effective_contract_known",
+          "value": true,
+          "expected": true,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E244#/effective",
+            "E747#/session/static_contract_assumed"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T02",
+      "arm": "C3_typed_cards",
+      "repeat": 2,
+      "request_index": 45,
+      "valid_structured_output": true,
+      "status": "IDLE_RECONNECT_PATTERN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": 2.8,
+          "expected": 2.8,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E214#/timing_samples"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": 9.4,
+          "expected": 9.4,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E507#/policy_and_events/max_message_gap_seconds"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": 2,
+          "expected": 2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E507#/policy_and_events/receive_timeout_seconds"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T02",
+      "arm": "C0_raw",
+      "repeat": 2,
+      "request_index": 46,
+      "valid_structured_output": true,
+      "status": "IDLE_RECONNECT_PATTERN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": 2.8,
+          "expected": 2.8,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E214#/timing_samples"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": 9.4,
+          "expected": 9.4,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E507#/policy_and_events/max_message_gap_seconds"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": 2,
+          "expected": 2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E507#/policy_and_events/receive_timeout_seconds"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T02",
+      "arm": "C1_generic_compact",
+      "repeat": 2,
+      "request_index": 47,
+      "valid_structured_output": true,
+      "status": "IDLE_RECONNECT_PATTERN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": 2.8,
+          "expected": 2.8,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E214#/timing_samples"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": 9.4,
+          "expected": 9.4,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E507#/policy_and_events/max_message_gap_seconds"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": 2,
+          "expected": 2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E507#/policy_and_events/receive_timeout_seconds"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "T02",
+      "arm": "C2_business_selected",
+      "repeat": 2,
+      "request_index": 48,
+      "valid_structured_output": true,
+      "status": "IDLE_RECONNECT_PATTERN",
+      "label_match": true,
+      "facts": [
+        {
+          "slot": "source_max_gap_seconds",
+          "value": 2.8,
+          "expected": 2.8,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E214#/timing_samples"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "client_max_gap_seconds",
+          "value": 9.4,
+          "expected": 9.4,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E507#/policy_and_events/max_message_gap_seconds"
+          ],
+          "supported_fact": true
+        },
+        {
+          "slot": "timeout_seconds",
+          "value": 2,
+          "expected": 2,
+          "value_correct": true,
+          "references_visible": true,
+          "references_support_slot": true,
+          "evidence_refs": [
+            "E507#/policy_and_events/receive_timeout_seconds"
+          ],
+          "supported_fact": true
+        }
+      ],
+      "supported_structured_answer": true,
+      "wrong_certainty": false,
+      "unnecessary_unknown": false,
+      "timing_fact_or_reference_error": false,
+      "free_text_semantics": "not automatically scored",
+      "error": null,
+      "finish_reason": "stop"
+    }
+  ]
+}

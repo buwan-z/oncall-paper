@@ -1,0 +1,971 @@
+{
+  "case-04bb2cb0576c": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-085b2241491d": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-0aeb9dc7908a": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-0be4492e58b5": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-0d083eca5f1b": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-10b64a3e1fa2": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-27f5ae05a1e0": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-3833bfb1ed42": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-38e40c99a9da": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-3a93da76a8a3": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-3e784c8b6cc1": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-42d123c42d5b": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-4680bc39eb81": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-4ad3c6663ff6": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-58b3bbd76784": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-58ba9d6541f8": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-69f4c4893fff": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-6fff07f77333": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-73afcbd80d45": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-76261a81f7cf": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-76f9add3dc1c": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-77907f297a00": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-80db13711af1": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-86620d27cb18": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-87bd8ff36a83": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-88ffb925b02a": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-8b3347c92506": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-a5e5cc78b378": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-a85f4c61a664": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-a878400e33a7": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-b2518cbd3534": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-b33791782d36": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-b4aa4140415e": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-bbf4ae268110": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-bf209ddb0a35": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-bfa788176797": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-c2375fe14c25": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-c6216b455dee": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-cbcae3cabf8f": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-d1677a3bc85a": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-d1b8d463b534": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-d3f7a684c24f": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-d9e08fccd1b6": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-dcc628d68afb": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-df516f2e9954": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-e2ca972e619c": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-e373098d6cee": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-e6dde106d542": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-e80096f144be": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-f563b619f877": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  },
+  "case-fd898e4dfc9f": {
+    "candidates": [
+      {
+        "consumer": "c1",
+        "session": "s1"
+      },
+      {
+        "consumer": "c2",
+        "session": "s2"
+      }
+    ],
+    "epoch": "current",
+    "question": "应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。",
+    "scope": "target",
+    "window": [
+      0,
+      100
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "test_containers": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "test_networks": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

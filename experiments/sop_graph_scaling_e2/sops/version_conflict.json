@@ -1,0 +1,51 @@
+{
+  "id": "version_conflict",
+  "title": "配置版本冲突核查",
+  "order": 20,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "contract",
+  "condition": {
+    "path": "discovery.version_conflict",
+    "equals": true
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule"
+    ],
+    [
+      "discovery",
+      "rule"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "discovery",
+      "tool": "discovery",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "discovery"
+      ]
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": [
+        "discovery"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

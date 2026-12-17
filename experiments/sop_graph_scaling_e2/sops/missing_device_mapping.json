@@ -1,0 +1,64 @@
+{
+  "id": "missing_device_mapping",
+  "title": "设备映射缺失核查",
+  "order": 18,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "coverage",
+  "condition": {
+    "path": "discovery.device_mapping_missing",
+    "equals": true
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule",
+      "source_summary",
+      "ws"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "discovery",
+      "tool": "discovery",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "discovery"
+      ]
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": [
+        "discovery"
+      ]
+    },
+    {
+      "id": "source_summary",
+      "tool": "source_summary",
+      "requires": [
+        "discovery"
+      ]
+    },
+    {
+      "id": "ws",
+      "tool": "ws",
+      "requires": [
+        "discovery",
+        "session"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "run": "run01",
+    "duration_seconds": 20.492295892,
+    "source_attempts": 380,
+    "source_rpc_errors": 380,
+    "snapshot_messages": 7,
+    "registry_503_responses": 2,
+    "normal_phase_fields": {
+      "nf": {
+        "observed_d0_items": 0,
+        "with_black": 0,
+        "with_white": 0
+      },
+      "nr": {
+        "observed_d0_items": 0,
+        "with_black": 0,
+        "with_white": 0
+      },
+      "nc": {
+        "observed_d0_items": 0,
+        "with_black": 0,
+        "with_white": 0
+      },
+      "a": {
+        "observed_d0_items": 0,
+        "with_black": 0,
+        "with_white": 0
+      },
+      "ab": {
+        "observed_d0_items": 0,
+        "with_black": 0,
+        "with_white": 0
+      },
+      "cf": {
+        "observed_d0_items": 0,
+        "with_black": 0,
+        "with_white": 0
+      }
+    },
+    "is_independent_task_sample": false,
+    "interpretation": "fixture_failure_excluded_from_semantic_evaluation"
+  },
+  {
+    "run": "run02",
+    "duration_seconds": 20.589391549,
+    "source_attempts": 371,
+    "source_rpc_errors": 0,
+    "snapshot_messages": 1146,
+    "registry_503_responses": 20,
+    "normal_phase_fields": {
+      "nf": {
+        "observed_d0_items": 20,
+        "with_black": 0,
+        "with_white": 20
+      },
+      "nr": {
+        "observed_d0_items": 20,
+        "with_black": 0,
+        "with_white": 0
+      },
+      "nc": {
+        "observed_d0_items": 20,
+        "with_black": 0,
+        "with_white": 20
+      },
+      "a": {
+        "observed_d0_items": 20,
+        "with_black": 20,
+        "with_white": 0
+      },
+      "ab": {
+        "observed_d0_items": 19,
+        "with_black": 19,
+        "with_white": 0
+      },
+      "cf": {
+        "observed_d0_items": 20,
+        "with_black": 0,
+        "with_white": 20
+      }
+    },
+    "is_independent_task_sample": false,
+    "target_connection_window_units": 59,
+    "decision_counts": {
+      "OBSERVED_PASS": 31,
+      "CONTENT_VIOLATION": 6,
+      "UNKNOWN": 22,
+      "LOCAL_ERROR": 0
+    },
+    "strong_baseline_agreement": 59,
+    "interpretation": "real_isolated_capture"
+  },
+  {
+    "run": "run03",
+    "duration_seconds": 20.558192355,
+    "source_attempts": 370,
+    "source_rpc_errors": 0,
+    "snapshot_messages": 1144,
+    "registry_503_responses": 21,
+    "normal_phase_fields": {
+      "nf": {
+        "observed_d0_items": 19,
+        "with_black": 0,
+        "with_white": 19
+      },
+      "nr": {
+        "observed_d0_items": 19,
+        "with_black": 0,
+        "with_white": 0
+      },
+      "nc": {
+        "observed_d0_items": 19,
+        "with_black": 0,
+        "with_white": 19
+      },
+      "left": {
+        "observed_d0_items": 19,
+        "with_black": 0,
+        "with_white": 19
+      },
+      "right": {
+        "observed_d0_items": 19,
+        "with_black": 19,
+        "with_white": 0
+      },
+      "cf": {
+        "observed_d0_items": 19,
+        "with_black": 0,
+        "with_white": 19
+      }
+    },
+    "is_independent_task_sample": false,
+    "target_connection_window_units": 59,
+    "decision_counts": {
+      "OBSERVED_PASS": 42,
+      "CONTENT_VIOLATION": 0,
+      "UNKNOWN": 17,
+      "LOCAL_ERROR": 0
+    },
+    "strong_baseline_agreement": 59,
+    "interpretation": "real_isolated_capture"
+  },
+  {
+    "run": "run04",
+    "duration_seconds": 20.619848226,
+    "source_attempts": 370,
+    "source_rpc_errors": 0,
+    "snapshot_messages": 1145,
+    "registry_503_responses": 23,
+    "normal_phase_fields": {
+      "nf": {
+        "observed_d0_items": 20,
+        "with_black": 0,
+        "with_white": 20
+      },
+      "nr": {
+        "observed_d0_items": 20,
+        "with_black": 0,
+        "with_white": 0
+      },
+      "nc": {
+        "observed_d0_items": 20,
+        "with_black": 0,
+        "with_white": 20
+      },
+      "a": {
+        "observed_d0_items": 20,
+        "with_black": 20,
+        "with_white": 0
+      },
+      "ab": {
+        "observed_d0_items": 20,
+        "with_black": 20,
+        "with_white": 0
+      },
+      "cf": {
+        "observed_d0_items": 20,
+        "with_black": 0,
+        "with_white": 20
+      }
+    },
+    "is_independent_task_sample": false,
+    "target_connection_window_units": 59,
+    "decision_counts": {
+      "OBSERVED_PASS": 30,
+      "CONTENT_VIOLATION": 6,
+      "UNKNOWN": 23,
+      "LOCAL_ERROR": 0
+    },
+    "strong_baseline_agreement": 59,
+    "interpretation": "real_isolated_capture"
+  }
+]

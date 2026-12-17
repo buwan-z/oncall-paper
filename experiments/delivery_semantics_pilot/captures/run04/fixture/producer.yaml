@@ -1,0 +1,3 @@
+cloud_registry_url: http://172.30.0.1:33759
+keepalive_interval: 1m
+publisher_port: 20000

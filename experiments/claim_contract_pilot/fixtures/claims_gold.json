@@ -1,0 +1,82 @@
+{
+  "A01": {
+    "status": "REFUTED",
+    "reason": "complete_adjacent_gap"
+  },
+  "A02": {
+    "status": "UNKNOWN",
+    "reason": "coverage_not_complete"
+  },
+  "A03": {
+    "status": "UNKNOWN",
+    "reason": "coverage_not_complete"
+  },
+  "A04": {
+    "status": "REFUTED",
+    "reason": "positive_event_witness"
+  },
+  "A05": {
+    "status": "SUPPORTED",
+    "reason": "complete_zero_observation"
+  },
+  "A06": {
+    "status": "UNKNOWN",
+    "reason": "coverage_not_complete"
+  },
+  "A07": {
+    "status": "UNKNOWN",
+    "reason": "no_matching_observation"
+  },
+  "A08": {
+    "status": "UNKNOWN",
+    "reason": "no_matching_observation"
+  },
+  "A09": {
+    "status": "UNKNOWN",
+    "reason": "no_matching_observation"
+  },
+  "A10": {
+    "status": "UNKNOWN",
+    "reason": "coverage_not_complete"
+  },
+  "A11": {
+    "status": "SUPPORTED",
+    "reason": "positive_event_witness"
+  },
+  "A12": {
+    "status": "UNKNOWN",
+    "reason": "coverage_not_complete"
+  },
+  "A13": {
+    "status": "REFUTED",
+    "reason": "complete_zero_observation"
+  },
+  "A14": {
+    "status": "UNKNOWN",
+    "reason": "no_matching_observation"
+  },
+  "A15": {
+    "status": "SUPPORTED",
+    "reason": "extra_field_witness"
+  },
+  "A16": {
+    "status": "UNKNOWN",
+    "reason": "effective_contract_unavailable"
+  },
+  "A17": {
+    "status": "REFUTED",
+    "reason": "requested_message_fields_within_contract"
+  },
+  "A18": {
+    "status": "UNKNOWN",
+    "reason": "effective_contract_unavailable"
+  },
+  "A19": {
+    "status": "UNKNOWN",
+    "reason": "partial_field_projection"
+  },
+  "A20": {
+    "status": "UNKNOWN",
+    "reason": "conflicting_effective_contracts"
+  }
+}

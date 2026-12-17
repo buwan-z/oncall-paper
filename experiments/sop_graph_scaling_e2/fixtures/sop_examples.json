@@ -1,0 +1,610 @@
+[
+  {
+    "sop_id": "binding",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "binding",
+    "applicable": false,
+    "symptoms": [
+      "unrelated_symptom"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "source_activity",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "source_activity",
+    "applicable": false,
+    "symptoms": [
+      "unrelated_symptom"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "session_connection",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "session_connection",
+    "applicable": false,
+    "symptoms": [
+      "unrelated_symptom"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "effective_contract",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "effective_contract",
+    "applicable": false,
+    "symptoms": [
+      "unrelated_symptom"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "content",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "content",
+    "applicable": false,
+    "symptoms": [
+      "unrelated_symptom"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "client_timeout",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "client_timeout",
+    "applicable": false,
+    "symptoms": [
+      "unrelated_symptom"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "control_delivery",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "control_delivery",
+    "applicable": false,
+    "symptoms": [
+      "unrelated_symptom"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "coverage",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "coverage",
+    "applicable": false,
+    "symptoms": [
+      "unrelated_symptom"
+    ],
+    "facts": {}
+  },
+  {
+    "sop_id": "topic_mismatch",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "rule": {
+        "execution": "ok",
+        "data": {
+          "topic_variant": "other"
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "topic_mismatch",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "rule": {
+        "execution": "ok",
+        "data": {
+          "topic_variant": "different-condition"
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "old_session",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "session": {
+        "execution": "ok",
+        "data": {
+          "epoch": "old"
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "old_session",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "session": {
+        "execution": "ok",
+        "data": {
+          "epoch": "different-condition"
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "consumer_replaced",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "discovery": {
+        "execution": "ok",
+        "data": {
+          "replaced": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "consumer_replaced",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "discovery": {
+        "execution": "ok",
+        "data": {
+          "replaced": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "raw_mode",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "session": {
+        "execution": "ok",
+        "data": {
+          "mode": "raw"
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "raw_mode",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "session": {
+        "execution": "ok",
+        "data": {
+          "mode": "different-condition"
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "combined_mode",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "session": {
+        "execution": "ok",
+        "data": {
+          "mode": "filtered+raw"
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "combined_mode",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "session": {
+        "execution": "ok",
+        "data": {
+          "mode": "different-condition"
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "registry_cache",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "registry": {
+        "execution": "ok",
+        "data": {
+          "cached": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "registry_cache",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "registry": {
+        "execution": "ok",
+        "data": {
+          "cached": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "merged_activity",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "client": {
+        "execution": "ok",
+        "data": {
+          "multi_source": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "merged_activity",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "client": {
+        "execution": "ok",
+        "data": {
+          "multi_source": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "partial_target",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "ws": {
+        "execution": "ok",
+        "data": {
+          "partial_targets": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "partial_target",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "ws": {
+        "execution": "ok",
+        "data": {
+          "partial_targets": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "field_exclusions",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "rule": {
+        "execution": "ok",
+        "data": {
+          "has_exclusions": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "field_exclusions",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "rule": {
+        "execution": "ok",
+        "data": {
+          "has_exclusions": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "prefix_rules",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "rule": {
+        "execution": "ok",
+        "data": {
+          "prefix_peer": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "prefix_rules",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "rule": {
+        "execution": "ok",
+        "data": {
+          "prefix_peer": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "missing_device_mapping",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "discovery": {
+        "execution": "ok",
+        "data": {
+          "device_mapping_missing": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "missing_device_mapping",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "discovery": {
+        "execution": "ok",
+        "data": {
+          "device_mapping_missing": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "missing_session_mapping",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "discovery": {
+        "execution": "ok",
+        "data": {
+          "session_mapping_missing": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "missing_session_mapping",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "discovery": {
+        "execution": "ok",
+        "data": {
+          "session_mapping_missing": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "version_conflict",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "discovery": {
+        "execution": "ok",
+        "data": {
+          "version_conflict": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "version_conflict",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "discovery": {
+        "execution": "ok",
+        "data": {
+          "version_conflict": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "sampled_source",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "source_summary": {
+        "execution": "ok",
+        "data": {
+          "complete": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "sampled_source",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "source_summary": {
+        "execution": "ok",
+        "data": {
+          "complete": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "ws_unavailable",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "ws": {
+        "execution": "ok",
+        "data": {
+          "available": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "ws_unavailable",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "ws": {
+        "execution": "ok",
+        "data": {
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "aggregate_window",
+    "applicable": true,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "source_summary": {
+        "execution": "ok",
+        "data": {
+          "exact_window": false
+        }
+      }
+    }
+  },
+  {
+    "sop_id": "aggregate_window",
+    "applicable": false,
+    "symptoms": [
+      "subscription_abnormal"
+    ],
+    "facts": {
+      "source_summary": {
+        "execution": "ok",
+        "data": {
+          "exact_window": true
+        }
+      }
+    }
+  }
+]

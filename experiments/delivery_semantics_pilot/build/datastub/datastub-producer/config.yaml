@@ -1,0 +1,29 @@
+cloud_registry_url: http://192.168.31.59:32141
+keepalive_interval: 1m
+publisher_channels:
+  structured:
+    port: 20000
+    queue_size: 5000
+    overflow_policy: backpressure
+  stream:
+    port: 20001
+    queue_size: 500
+    overflow_policy: drop_newest
+    event_names:
+      - "report_streams"
+  lidar:
+    port: 20002
+    queue_size: 500
+    overflow_policy: drop_newest
+    event_names:
+      - "report_lidar"
+registry_client:
+  request_timeout: 500ms
+  dial_timeout: 200ms
+  max_idle_connections_per_host: 32
+  max_connections_per_host: 64
+  refresh_interval: 5s
+  max_age: 5m
+  refresh_workers: 8
+  max_entries: 4096
+  idle_ttl: 15m

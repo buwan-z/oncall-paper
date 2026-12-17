@@ -1,0 +1,49 @@
+{
+  "id": "merged_activity",
+  "title": "共享会话多源时间轴核对",
+  "order": 14,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "continuity",
+  "condition": {
+    "path": "client.multi_source",
+    "equals": true
+  },
+  "evidence_routes": [
+    [
+      "client",
+      "stream"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "client",
+      "tool": "client",
+      "requires": []
+    },
+    {
+      "id": "stream",
+      "tool": "stream",
+      "requires": [
+        "client"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    },
+    {
+      "when": {
+        "path": "client.connections",
+        "equals": 1
+      },
+      "skip_tools": [
+        "stream"
+      ]
+    }
+  ]
+}

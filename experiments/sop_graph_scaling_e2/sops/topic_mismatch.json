@@ -1,0 +1,40 @@
+{
+  "id": "topic_mismatch",
+  "title": "Topic 不一致专项",
+  "order": 8,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "identity",
+  "condition": {
+    "path": "rule.topic_variant",
+    "equals": "other"
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "rule"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ws_unavailable",
+  "title": "WebSocket 观测未取得核查",
+  "order": 22,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "coverage",
+  "condition": {
+    "path": "ws.available",
+    "equals": false
+  },
+  "evidence_routes": [
+    [
+      "session",
+      "rule",
+      "source_summary",
+      "ws"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "ws",
+      "tool": "ws",
+      "requires": []
+    },
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": [
+        "ws"
+      ]
+    },
+    {
+      "id": "rule",
+      "tool": "rule",
+      "requires": [
+        "ws"
+      ]
+    },
+    {
+      "id": "source_summary",
+      "tool": "source_summary",
+      "requires": [
+        "ws"
+      ]
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "A_rows": 60,
+  "B_rows": 60,
+  "repeat_results_identical_excluding_timing": true,
+  "initial_A_default_semantics_preserved": true,
+  "previous_experiments_unchanged": true,
+  "python_json_local_links": "passed",
+  "external_calls": 0,
+  "tests_passed": 11,
+  "reviewer": "primary assistant; not an independent blind review"
+}

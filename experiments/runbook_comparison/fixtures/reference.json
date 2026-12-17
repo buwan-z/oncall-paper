@@ -1,0 +1,530 @@
+{
+  "case-04bb2cb0576c": {
+    "expected": "DELIVERED",
+    "family": "F12",
+    "gap": null,
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F12.json": "db35e5feec78ea446c19414840719baaccad39816a0942fcb67f78712199f037"
+    },
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-085b2241491d": {
+    "expected": "UNKNOWN",
+    "family": "F02",
+    "gap": "request",
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F02.json": "6e089820136586d865f9e0fcd64b8ad5836ad4cfabc24aea79f845c4b309f568"
+    },
+    "target": null,
+    "variant": "unknown"
+  },
+  "case-0aeb9dc7908a": {
+    "expected": "UNKNOWN",
+    "family": "F15",
+    "gap": "node/s2",
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "unknown"
+  },
+  "case-0be4492e58b5": {
+    "expected": "SOURCE_IDLE",
+    "family": "F05",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F05.json": "1325129b11a5606a91c79375f97108cd0541d2c5a4e886ccc5fe478626e993ed"
+    },
+    "target": "s1",
+    "variant": "fault"
+  },
+  "case-0d083eca5f1b": {
+    "expected": "UNKNOWN",
+    "family": "F07",
+    "gap": "broker",
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "unknown"
+  },
+  "case-10b64a3e1fa2": {
+    "expected": "NORMAL_IDLE",
+    "family": "F05",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F05.json": "1325129b11a5606a91c79375f97108cd0541d2c5a4e886ccc5fe478626e993ed"
+    },
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-27f5ae05a1e0": {
+    "expected": "RULE_MISSING",
+    "family": "F01",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F01.json": "afc06eba8bb85170af5b894e5fc8680c4580ee256a74ef3edba722d3fb9c4493"
+    },
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-3833bfb1ed42": {
+    "expected": "DELIVERED",
+    "family": "F02",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F02.json": "6e089820136586d865f9e0fcd64b8ad5836ad4cfabc24aea79f845c4b309f568"
+    },
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-38e40c99a9da": {
+    "expected": "BROKER_MISMATCH",
+    "family": "F06",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-3a93da76a8a3": {
+    "expected": "DELIVERED",
+    "family": "F16",
+    "gap": null,
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F16.json": "4d2abb343c1d72b4c510bf1b44d972117e80098ee7663aa0c7b73a32d685a339"
+    },
+    "target": "s1",
+    "variant": "normal"
+  },
+  "case-3e784c8b6cc1": {
+    "expected": "UNKNOWN",
+    "family": "F17",
+    "gap": "release",
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "unknown"
+  },
+  "case-42d123c42d5b": {
+    "expected": "CONSUMER_DOWN",
+    "family": "F16",
+    "gap": null,
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F16.json": "4d2abb343c1d72b4c510bf1b44d972117e80098ee7663aa0c7b73a32d685a339"
+    },
+    "target": "s1",
+    "variant": "fault"
+  },
+  "case-4680bc39eb81": {
+    "expected": "UNKNOWN",
+    "family": "F08",
+    "gap": "dmi",
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "unknown"
+  },
+  "case-4ad3c6663ff6": {
+    "expected": "DMI_REJECT",
+    "family": "F08",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-58b3bbd76784": {
+    "expected": "UNKNOWN",
+    "family": "F13",
+    "gap": "producer/s2",
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F13.json": "3f8bcd0fe855206b2246e0e041ea1ba449ba18e8c2ae1107250cda7d96e0a9e7"
+    },
+    "target": "s2",
+    "variant": "unknown"
+  },
+  "case-58ba9d6541f8": {
+    "expected": "DELIVERED",
+    "family": "F04",
+    "gap": null,
+    "source": "historical_field_with_static_contract",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run02/events.json": "b040896624e928761472cb87d07eb45a5f51ebe193ae243da38e83739defc50e",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run02/harness.go": "a8da391941aa1b13b6ca46667c6e13970c35363ed92a0d3e175ee830ca7ac2ad",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run03/events.json": "a66596087130ae525c064ffc076417487ccb8a61ba683537297d63251f6d8208",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run03/harness.go": "fb30ff4c23e6c263e91a0259e04f4c52013af0b5f500eede2e841265ddf29069"
+    },
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-69f4c4893fff": {
+    "expected": "DELIVERED",
+    "family": "F17",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "normal"
+  },
+  "case-6fff07f77333": {
+    "expected": "RESOURCE_EVICTION",
+    "family": "F15",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "fault"
+  },
+  "case-73afcbd80d45": {
+    "expected": "BUILD_MISMATCH",
+    "family": "F17",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "fault"
+  },
+  "case-76261a81f7cf": {
+    "expected": "DELIVERED",
+    "family": "F08",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "normal"
+  },
+  "case-76f9add3dc1c": {
+    "expected": "UNKNOWN",
+    "family": "F14",
+    "gap": "edge/s2",
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "unknown"
+  },
+  "case-77907f297a00": {
+    "expected": "WS_ROUTE_ERROR",
+    "family": "F11",
+    "gap": null,
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F11.json": "4d768497750840196eeb00033090d3bc3139e1dc86c01a37266c03d71da11153"
+    },
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-80db13711af1": {
+    "expected": "DELIVERED",
+    "family": "F01",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F01.json": "afc06eba8bb85170af5b894e5fc8680c4580ee256a74ef3edba722d3fb9c4493"
+    },
+    "target": "s1",
+    "variant": "normal"
+  },
+  "case-86620d27cb18": {
+    "expected": "FIELD_MISMATCH",
+    "family": "F04",
+    "gap": null,
+    "source": "historical_field_with_static_contract",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run02/events.json": "b040896624e928761472cb87d07eb45a5f51ebe193ae243da38e83739defc50e",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run02/harness.go": "a8da391941aa1b13b6ca46667c6e13970c35363ed92a0d3e175ee830ca7ac2ad",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run03/events.json": "a66596087130ae525c064ffc076417487ccb8a61ba683537297d63251f6d8208",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run03/harness.go": "fb30ff4c23e6c263e91a0259e04f4c52013af0b5f500eede2e841265ddf29069"
+    },
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-87bd8ff36a83": {
+    "expected": "DELIVERED",
+    "family": "F13",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F13.json": "3f8bcd0fe855206b2246e0e041ea1ba449ba18e8c2ae1107250cda7d96e0a9e7"
+    },
+    "target": "s1",
+    "variant": "normal"
+  },
+  "case-88ffb925b02a": {
+    "expected": "UNKNOWN",
+    "family": "F09",
+    "gap": "registry",
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F09.json": "1b7aae5cf0e106bbd36d53ff30f1b936cc0bf3840849b7d30e6b945f190d184e"
+    },
+    "target": "s2",
+    "variant": "unknown"
+  },
+  "case-8b3347c92506": {
+    "expected": "NODE_EDGE_DOWN",
+    "family": "F14",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-a5e5cc78b378": {
+    "expected": "WRONG_APP",
+    "family": "F02",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F02.json": "6e089820136586d865f9e0fcd64b8ad5836ad4cfabc24aea79f845c4b309f568"
+    },
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-a85f4c61a664": {
+    "expected": "BROKER_MAPPER_REJECT",
+    "family": "F07",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-a878400e33a7": {
+    "expected": "DELIVERED",
+    "family": "F06",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "normal"
+  },
+  "case-b2518cbd3534": {
+    "expected": "UNKNOWN",
+    "family": "F11",
+    "gap": "ingress/s2",
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F11.json": "4d768497750840196eeb00033090d3bc3139e1dc86c01a37266c03d71da11153"
+    },
+    "target": "s2",
+    "variant": "unknown"
+  },
+  "case-b33791782d36": {
+    "expected": "UNKNOWN",
+    "family": "F01",
+    "gap": "deployed",
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F01.json": "afc06eba8bb85170af5b894e5fc8680c4580ee256a74ef3edba722d3fb9c4493"
+    },
+    "target": "s2",
+    "variant": "unknown"
+  },
+  "case-b4aa4140415e": {
+    "expected": "DELIVERED",
+    "family": "F14",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-bbf4ae268110": {
+    "expected": "UNKNOWN",
+    "family": "F06",
+    "gap": "mapper",
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "unknown"
+  },
+  "case-bf209ddb0a35": {
+    "expected": "APPLICATION_DISPLAY",
+    "family": "F12",
+    "gap": null,
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F12.json": "db35e5feec78ea446c19414840719baaccad39816a0942fcb67f78712199f037"
+    },
+    "target": "s1",
+    "variant": "fault"
+  },
+  "case-bfa788176797": {
+    "expected": "UNKNOWN",
+    "family": "F12",
+    "gap": "application/s1",
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F12.json": "db35e5feec78ea446c19414840719baaccad39816a0942fcb67f78712199f037"
+    },
+    "target": "s1",
+    "variant": "unknown"
+  },
+  "case-c2375fe14c25": {
+    "expected": "UNKNOWN",
+    "family": "F03",
+    "gap": "deployed",
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F03.json": "ed100025324f72aad1264078fcbedbe94d5b8c66297e8e1eb1f58771dcc0b849"
+    },
+    "target": "s1",
+    "variant": "unknown"
+  },
+  "case-c6216b455dee": {
+    "expected": "DELIVERED",
+    "family": "F10",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-cbcae3cabf8f": {
+    "expected": "PRODUCER_CONSUMER_LINK",
+    "family": "F10",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "fault"
+  },
+  "case-d1677a3bc85a": {
+    "expected": "PRODUCER_DOWN",
+    "family": "F13",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F13.json": "3f8bcd0fe855206b2246e0e041ea1ba449ba18e8c2ae1107250cda7d96e0a9e7"
+    },
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-d1b8d463b534": {
+    "expected": "DELIVERED",
+    "family": "F15",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-d3f7a684c24f": {
+    "expected": "UNKNOWN",
+    "family": "F10",
+    "gap": "consumer/s1",
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s1",
+    "variant": "unknown"
+  },
+  "case-d9e08fccd1b6": {
+    "expected": "RULE_NOT_LOADED",
+    "family": "F03",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F03.json": "ed100025324f72aad1264078fcbedbe94d5b8c66297e8e1eb1f58771dcc0b849"
+    },
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-dcc628d68afb": {
+    "expected": "UNKNOWN",
+    "family": "F05",
+    "gap": "source",
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F05.json": "1325129b11a5606a91c79375f97108cd0541d2c5a4e886ccc5fe478626e993ed"
+    },
+    "target": "s1",
+    "variant": "unknown"
+  },
+  "case-df516f2e9954": {
+    "expected": "UNKNOWN",
+    "family": "F04",
+    "gap": "contract/s2",
+    "source": "historical_field_with_static_contract",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run02/events.json": "b040896624e928761472cb87d07eb45a5f51ebe193ae243da38e83739defc50e",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run02/harness.go": "a8da391941aa1b13b6ca46667c6e13970c35363ed92a0d3e175ee830ca7ac2ad",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run03/events.json": "a66596087130ae525c064ffc076417487ccb8a61ba683537297d63251f6d8208",
+      "/home/buwan/oncall-paper/experiments/delivery_semantics_pilot/captures/run03/harness.go": "fb30ff4c23e6c263e91a0259e04f4c52013af0b5f500eede2e841265ddf29069"
+    },
+    "target": "s2",
+    "variant": "unknown"
+  },
+  "case-e2ca972e619c": {
+    "expected": "DELIVERED",
+    "family": "F07",
+    "gap": null,
+    "source": "synthetic_scenario",
+    "source_files": {},
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-e373098d6cee": {
+    "expected": "REGISTRY_FAILURE",
+    "family": "F09",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F09.json": "1b7aae5cf0e106bbd36d53ff30f1b936cc0bf3840849b7d30e6b945f190d184e"
+    },
+    "target": "s2",
+    "variant": "fault"
+  },
+  "case-e6dde106d542": {
+    "expected": "DELIVERED",
+    "family": "F03",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F03.json": "ed100025324f72aad1264078fcbedbe94d5b8c66297e8e1eb1f58771dcc0b849"
+    },
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-e80096f144be": {
+    "expected": "DELIVERED",
+    "family": "F11",
+    "gap": null,
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F11.json": "4d768497750840196eeb00033090d3bc3139e1dc86c01a37266c03d71da11153"
+    },
+    "target": "s2",
+    "variant": "normal"
+  },
+  "case-f563b619f877": {
+    "expected": "UNKNOWN",
+    "family": "F16",
+    "gap": "consumer/s1",
+    "source": "fresh_docker_extended",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F16.json": "4d2abb343c1d72b4c510bf1b44d972117e80098ee7663aa0c7b73a32d685a339"
+    },
+    "target": "s1",
+    "variant": "unknown"
+  },
+  "case-fd898e4dfc9f": {
+    "expected": "DELIVERED",
+    "family": "F09",
+    "gap": null,
+    "source": "fresh_docker",
+    "source_files": {
+      "/home/buwan/oncall-paper/experiments/runbook_comparison/captures/F09.json": "1b7aae5cf0e106bbd36d53ff30f1b936cc0bf3840849b7d30e6b945f190d184e"
+    },
+    "target": "s1",
+    "variant": "normal"
+  }
+}

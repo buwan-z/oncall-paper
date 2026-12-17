@@ -1,0 +1,720 @@
+[
+  {
+    "budget": 8,
+    "case": "case-27f5ae05a1e0",
+    "method": "citation_qwen_final",
+    "requests": [
+      {
+        "completion_tokens": 41,
+        "content": "{\"label\": \"RULE_MISSING\", \"session\": \"s2\", \"evidence\": [\"request\", \"ws/s2\", \"rules\", \"deployed\"], \"gaps\": []}",
+        "endpoint": "http://127.0.0.1:11435/api/chat",
+        "error": null,
+        "messages": [
+          {
+            "content": "先按通用结论条件独立选标签。如果确定结论，请核对证据数组包含实际 request、目标会话 ws 和该结论所用的每一项工具记录。若有比较，两个操作数都要引用。只复制已有记录ID，不附带解释。覆盖不完整时不能确认整窗无数据。DELIVERED要求同一目标会话有交付见证。未知请列出查过而不充分的工具。",
+            "role": "system"
+          },
+          {
+            "content": "{\"task\": {\"candidates\": [{\"consumer\": \"c1\", \"session\": \"s1\"}, {\"consumer\": \"c2\", \"session\": \"s2\"}], \"epoch\": \"current\", \"question\": \"应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。\", \"scope\": \"target\", \"window\": [0, 100]}, \"confirmed_session\": \"s2\", \"observations\": [{\"id\": \"request\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"app_match\": true, \"consumer\": \"c2\", \"session\": \"s2\"}}, {\"id\": \"ws/s2\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"handshake\": true, \"received\": false, \"registry_error\": false}}, {\"id\": \"rules\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"has_target\": false, \"http\": 200}}, {\"id\": \"deployed\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"has_target\": false}}], \"valid_labels\": [\"WRONG_APP\", \"RULE_MISSING\", \"RULE_NOT_LOADED\", \"FIELD_MISMATCH\", \"SOURCE_IDLE\", \"NORMAL_IDLE\", \"BROKER_MISMATCH\", \"BROKER_MAPPER_REJECT\", \"DMI_REJECT\", \"REGISTRY_FAILURE\", \"PRODUCER_CONSUMER_LINK\", \"WS_ROUTE_ERROR\", \"APPLICATION_DISPLAY\", \"PRODUCER_DOWN\", \"NODE_EDGE_DOWN\", \"RESOURCE_EVICTION\", \"CONSUMER_DOWN\", \"BUILD_MISMATCH\", \"DELIVERED\", \"UNKNOWN\"], \"all_declared_diagnosis_conditions\": {\"WRONG_APP\": [[\"request\", \"app_match\", false], [\"ws\", \"received\", false]], \"RULE_MISSING\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", false]], \"RULE_NOT_LOADED\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", true]], \"FIELD_MISMATCH\": [[\"ws\", \"received\", true], [\"ws\", \"fields\", [\"ne\", \"contract\", \"fields\"]]], \"SOURCE_IDLE\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"trigger_expected\", true], [\"source\", \"attempts\", 0]], \"NORMAL_IDLE\": [[\"ws\", \"received\", false], [\"source\", \"trigger_expected\", false], [\"source\", \"attempts\", 0]], \"BROKER_MISMATCH\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"endpoint\", [\"ne\", \"mapper\", \"endpoint\"]]], \"BROKER_MAPPER_REJECT\": [[\"ws\", \"received\", false], [\"broker\", \"received_event\", \"present\"], [\"broker\", \"delivery_rejected\", true]], \"DMI_REJECT\": [[\"ws\", \"received\", false], [\"mapper\", \"forward_attempt\", [\"eq\", \"dmi\", \"rejected_event\"]]], \"REGISTRY_FAILURE\": [[\"ws\", \"received\", false], [\"ws\", \"registry_error\", true], [\"registry\", \"http\", 503]], \"PRODUCER_CONSUMER_LINK\": [[\"ws\", \"received\", false], [\"producer\", \"published_event\", [\"eq\", \"consumer\", \"subscription_error_event\"]]], \"WS_ROUTE_ERROR\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"ingress\", \"expected_route_works\", true], [\"ingress\", \"requested_route\", [\"ne\", \"ingress\", \"expected_route\"]]], \"APPLICATION_DISPLAY\": [[\"ws\", \"received\", true], [\"ws\", \"sample\", [\"eq\", \"application\", \"sample\"]], [\"application\", \"mapping_error\", true], [\"application\", \"display_missing\", true]], \"PRODUCER_DOWN\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"accepted\", 0], [\"producer\", \"running\", false]], \"NODE_EDGE_DOWN\": [[\"ws\", \"received\", false], [\"node\", \"ready\", false], [\"edge\", \"forwarding\", false]], \"RESOURCE_EVICTION\": [[\"ws\", \"received\", false], [\"node\", \"resource_event\", \"disk-pressure\"], [\"consumer\", \"terminated\", \"evicted\"], [\"consumer\", \"available\", false]], \"CONSUMER_DOWN\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"consumer\", \"available\", false], [\"consumer\", \"observed_exit\", true]], \"BUILD_MISMATCH\": [[\"ws\", \"received\", false], [\"ws\", \"protocol_error\", true], [\"build\", \"id\", [\"ne\", \"release\", \"id\"]], [\"build\", \"protocol\", [\"ne\", \"release\", \"protocol\"]]]}}",
+            "role": "user"
+          }
+        ],
+        "options": {
+          "num_ctx": 12288,
+          "num_predict": 300,
+          "seed": 3817,
+          "temperature": 0
+        },
+        "prompt_tokens": 1249,
+        "response_schema": {
+          "additionalProperties": false,
+          "properties": {
+            "evidence": {
+              "items": {
+                "enum": [
+                  "deployed",
+                  "request",
+                  "rules",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "gaps": {
+              "items": {
+                "enum": [
+                  "deployed",
+                  "request",
+                  "rules",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "label": {
+              "enum": [
+                "WRONG_APP",
+                "RULE_MISSING",
+                "RULE_NOT_LOADED",
+                "FIELD_MISMATCH",
+                "SOURCE_IDLE",
+                "NORMAL_IDLE",
+                "BROKER_MISMATCH",
+                "BROKER_MAPPER_REJECT",
+                "DMI_REJECT",
+                "REGISTRY_FAILURE",
+                "PRODUCER_CONSUMER_LINK",
+                "WS_ROUTE_ERROR",
+                "APPLICATION_DISPLAY",
+                "PRODUCER_DOWN",
+                "NODE_EDGE_DOWN",
+                "RESOURCE_EVICTION",
+                "CONSUMER_DOWN",
+                "BUILD_MISMATCH",
+                "DELIVERED",
+                "UNKNOWN"
+              ],
+              "type": "string"
+            },
+            "session": {
+              "enum": [
+                "s1",
+                "s2",
+                "none"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "session",
+            "evidence",
+            "gaps"
+          ],
+          "type": "object"
+        },
+        "retry": 0,
+        "seconds": 6.513475447020028,
+        "step": "final_strict_citation",
+        "stop": "stop"
+      }
+    ],
+    "result": {
+      "evidence": [
+        "deployed",
+        "request",
+        "rules",
+        "ws/s2"
+      ],
+      "gaps": [],
+      "label": "RULE_MISSING",
+      "queries": 4,
+      "session": "s2",
+      "stop": "model_finish",
+      "trace": [
+        "request",
+        "ws/s2",
+        "rules",
+        "deployed"
+      ],
+      "wrong_queries": 0
+    }
+  },
+  {
+    "budget": 8,
+    "case": "case-a5e5cc78b378",
+    "method": "citation_qwen_final",
+    "requests": [
+      {
+        "completion_tokens": 35,
+        "content": "{\"label\": \"CONSUMER_DOWN\", \"session\": \"s2\", \"evidence\": [\"request\", \"ws/s2\"], \"gaps\": []}",
+        "endpoint": "http://127.0.0.1:11435/api/chat",
+        "error": null,
+        "messages": [
+          {
+            "content": "先按通用结论条件独立选标签。如果确定结论，请核对证据数组包含实际 request、目标会话 ws 和该结论所用的每一项工具记录。若有比较，两个操作数都要引用。只复制已有记录ID，不附带解释。覆盖不完整时不能确认整窗无数据。DELIVERED要求同一目标会话有交付见证。未知请列出查过而不充分的工具。",
+            "role": "system"
+          },
+          {
+            "content": "{\"task\": {\"candidates\": [{\"consumer\": \"c1\", \"session\": \"s1\"}, {\"consumer\": \"c2\", \"session\": \"s2\"}], \"epoch\": \"current\", \"question\": \"应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。\", \"scope\": \"target\", \"window\": [0, 100]}, \"confirmed_session\": \"s2\", \"observations\": [{\"id\": \"request\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"app_match\": false, \"consumer\": \"c2\", \"session\": \"s2\"}}, {\"id\": \"ws/s2\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"handshake\": true, \"received\": false, \"registry_error\": false}}], \"valid_labels\": [\"WRONG_APP\", \"RULE_MISSING\", \"RULE_NOT_LOADED\", \"FIELD_MISMATCH\", \"SOURCE_IDLE\", \"NORMAL_IDLE\", \"BROKER_MISMATCH\", \"BROKER_MAPPER_REJECT\", \"DMI_REJECT\", \"REGISTRY_FAILURE\", \"PRODUCER_CONSUMER_LINK\", \"WS_ROUTE_ERROR\", \"APPLICATION_DISPLAY\", \"PRODUCER_DOWN\", \"NODE_EDGE_DOWN\", \"RESOURCE_EVICTION\", \"CONSUMER_DOWN\", \"BUILD_MISMATCH\", \"DELIVERED\", \"UNKNOWN\"], \"all_declared_diagnosis_conditions\": {\"WRONG_APP\": [[\"request\", \"app_match\", false], [\"ws\", \"received\", false]], \"RULE_MISSING\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", false]], \"RULE_NOT_LOADED\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", true]], \"FIELD_MISMATCH\": [[\"ws\", \"received\", true], [\"ws\", \"fields\", [\"ne\", \"contract\", \"fields\"]]], \"SOURCE_IDLE\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"trigger_expected\", true], [\"source\", \"attempts\", 0]], \"NORMAL_IDLE\": [[\"ws\", \"received\", false], [\"source\", \"trigger_expected\", false], [\"source\", \"attempts\", 0]], \"BROKER_MISMATCH\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"endpoint\", [\"ne\", \"mapper\", \"endpoint\"]]], \"BROKER_MAPPER_REJECT\": [[\"ws\", \"received\", false], [\"broker\", \"received_event\", \"present\"], [\"broker\", \"delivery_rejected\", true]], \"DMI_REJECT\": [[\"ws\", \"received\", false], [\"mapper\", \"forward_attempt\", [\"eq\", \"dmi\", \"rejected_event\"]]], \"REGISTRY_FAILURE\": [[\"ws\", \"received\", false], [\"ws\", \"registry_error\", true], [\"registry\", \"http\", 503]], \"PRODUCER_CONSUMER_LINK\": [[\"ws\", \"received\", false], [\"producer\", \"published_event\", [\"eq\", \"consumer\", \"subscription_error_event\"]]], \"WS_ROUTE_ERROR\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"ingress\", \"expected_route_works\", true], [\"ingress\", \"requested_route\", [\"ne\", \"ingress\", \"expected_route\"]]], \"APPLICATION_DISPLAY\": [[\"ws\", \"received\", true], [\"ws\", \"sample\", [\"eq\", \"application\", \"sample\"]], [\"application\", \"mapping_error\", true], [\"application\", \"display_missing\", true]], \"PRODUCER_DOWN\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"accepted\", 0], [\"producer\", \"running\", false]], \"NODE_EDGE_DOWN\": [[\"ws\", \"received\", false], [\"node\", \"ready\", false], [\"edge\", \"forwarding\", false]], \"RESOURCE_EVICTION\": [[\"ws\", \"received\", false], [\"node\", \"resource_event\", \"disk-pressure\"], [\"consumer\", \"terminated\", \"evicted\"], [\"consumer\", \"available\", false]], \"CONSUMER_DOWN\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"consumer\", \"available\", false], [\"consumer\", \"observed_exit\", true]], \"BUILD_MISMATCH\": [[\"ws\", \"received\", false], [\"ws\", \"protocol_error\", true], [\"build\", \"id\", [\"ne\", \"release\", \"id\"]], [\"build\", \"protocol\", [\"ne\", \"release\", \"protocol\"]]]}}",
+            "role": "user"
+          }
+        ],
+        "options": {
+          "num_ctx": 12288,
+          "num_predict": 300,
+          "seed": 3817,
+          "temperature": 0
+        },
+        "prompt_tokens": 1150,
+        "response_schema": {
+          "additionalProperties": false,
+          "properties": {
+            "evidence": {
+              "items": {
+                "enum": [
+                  "request",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "gaps": {
+              "items": {
+                "enum": [
+                  "request",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "label": {
+              "enum": [
+                "WRONG_APP",
+                "RULE_MISSING",
+                "RULE_NOT_LOADED",
+                "FIELD_MISMATCH",
+                "SOURCE_IDLE",
+                "NORMAL_IDLE",
+                "BROKER_MISMATCH",
+                "BROKER_MAPPER_REJECT",
+                "DMI_REJECT",
+                "REGISTRY_FAILURE",
+                "PRODUCER_CONSUMER_LINK",
+                "WS_ROUTE_ERROR",
+                "APPLICATION_DISPLAY",
+                "PRODUCER_DOWN",
+                "NODE_EDGE_DOWN",
+                "RESOURCE_EVICTION",
+                "CONSUMER_DOWN",
+                "BUILD_MISMATCH",
+                "DELIVERED",
+                "UNKNOWN"
+              ],
+              "type": "string"
+            },
+            "session": {
+              "enum": [
+                "s1",
+                "s2",
+                "none"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "session",
+            "evidence",
+            "gaps"
+          ],
+          "type": "object"
+        },
+        "retry": 0,
+        "seconds": 12.48094192595454,
+        "step": "final_strict_citation",
+        "stop": "stop"
+      }
+    ],
+    "result": {
+      "evidence": [
+        "request",
+        "ws/s2"
+      ],
+      "gaps": [],
+      "label": "CONSUMER_DOWN",
+      "queries": 2,
+      "session": "s2",
+      "stop": "model_finish",
+      "trace": [
+        "request",
+        "ws/s2"
+      ],
+      "wrong_queries": 0
+    }
+  },
+  {
+    "budget": 8,
+    "case": "case-d9e08fccd1b6",
+    "method": "citation_qwen_final",
+    "requests": [
+      {
+        "completion_tokens": 42,
+        "content": "{\"label\": \"RULE_NOT_LOADED\", \"session\": \"s2\", \"evidence\": [\"request\", \"ws/s2\", \"rules\", \"deployed\"], \"gaps\": []}",
+        "endpoint": "http://127.0.0.1:11435/api/chat",
+        "error": null,
+        "messages": [
+          {
+            "content": "先按通用结论条件独立选标签。如果确定结论，请核对证据数组包含实际 request、目标会话 ws 和该结论所用的每一项工具记录。若有比较，两个操作数都要引用。只复制已有记录ID，不附带解释。覆盖不完整时不能确认整窗无数据。DELIVERED要求同一目标会话有交付见证。未知请列出查过而不充分的工具。",
+            "role": "system"
+          },
+          {
+            "content": "{\"task\": {\"candidates\": [{\"consumer\": \"c1\", \"session\": \"s1\"}, {\"consumer\": \"c2\", \"session\": \"s2\"}], \"epoch\": \"current\", \"question\": \"应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。\", \"scope\": \"target\", \"window\": [0, 100]}, \"confirmed_session\": \"s2\", \"observations\": [{\"id\": \"request\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"app_match\": true, \"consumer\": \"c2\", \"session\": \"s2\"}}, {\"id\": \"ws/s2\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"handshake\": true, \"received\": false, \"registry_error\": false}}, {\"id\": \"rules\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"has_target\": false, \"http\": 200}}, {\"id\": \"deployed\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"has_target\": true}}], \"valid_labels\": [\"WRONG_APP\", \"RULE_MISSING\", \"RULE_NOT_LOADED\", \"FIELD_MISMATCH\", \"SOURCE_IDLE\", \"NORMAL_IDLE\", \"BROKER_MISMATCH\", \"BROKER_MAPPER_REJECT\", \"DMI_REJECT\", \"REGISTRY_FAILURE\", \"PRODUCER_CONSUMER_LINK\", \"WS_ROUTE_ERROR\", \"APPLICATION_DISPLAY\", \"PRODUCER_DOWN\", \"NODE_EDGE_DOWN\", \"RESOURCE_EVICTION\", \"CONSUMER_DOWN\", \"BUILD_MISMATCH\", \"DELIVERED\", \"UNKNOWN\"], \"all_declared_diagnosis_conditions\": {\"WRONG_APP\": [[\"request\", \"app_match\", false], [\"ws\", \"received\", false]], \"RULE_MISSING\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", false]], \"RULE_NOT_LOADED\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", true]], \"FIELD_MISMATCH\": [[\"ws\", \"received\", true], [\"ws\", \"fields\", [\"ne\", \"contract\", \"fields\"]]], \"SOURCE_IDLE\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"trigger_expected\", true], [\"source\", \"attempts\", 0]], \"NORMAL_IDLE\": [[\"ws\", \"received\", false], [\"source\", \"trigger_expected\", false], [\"source\", \"attempts\", 0]], \"BROKER_MISMATCH\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"endpoint\", [\"ne\", \"mapper\", \"endpoint\"]]], \"BROKER_MAPPER_REJECT\": [[\"ws\", \"received\", false], [\"broker\", \"received_event\", \"present\"], [\"broker\", \"delivery_rejected\", true]], \"DMI_REJECT\": [[\"ws\", \"received\", false], [\"mapper\", \"forward_attempt\", [\"eq\", \"dmi\", \"rejected_event\"]]], \"REGISTRY_FAILURE\": [[\"ws\", \"received\", false], [\"ws\", \"registry_error\", true], [\"registry\", \"http\", 503]], \"PRODUCER_CONSUMER_LINK\": [[\"ws\", \"received\", false], [\"producer\", \"published_event\", [\"eq\", \"consumer\", \"subscription_error_event\"]]], \"WS_ROUTE_ERROR\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"ingress\", \"expected_route_works\", true], [\"ingress\", \"requested_route\", [\"ne\", \"ingress\", \"expected_route\"]]], \"APPLICATION_DISPLAY\": [[\"ws\", \"received\", true], [\"ws\", \"sample\", [\"eq\", \"application\", \"sample\"]], [\"application\", \"mapping_error\", true], [\"application\", \"display_missing\", true]], \"PRODUCER_DOWN\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"accepted\", 0], [\"producer\", \"running\", false]], \"NODE_EDGE_DOWN\": [[\"ws\", \"received\", false], [\"node\", \"ready\", false], [\"edge\", \"forwarding\", false]], \"RESOURCE_EVICTION\": [[\"ws\", \"received\", false], [\"node\", \"resource_event\", \"disk-pressure\"], [\"consumer\", \"terminated\", \"evicted\"], [\"consumer\", \"available\", false]], \"CONSUMER_DOWN\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"consumer\", \"available\", false], [\"consumer\", \"observed_exit\", true]], \"BUILD_MISMATCH\": [[\"ws\", \"received\", false], [\"ws\", \"protocol_error\", true], [\"build\", \"id\", [\"ne\", \"release\", \"id\"]], [\"build\", \"protocol\", [\"ne\", \"release\", \"protocol\"]]]}}",
+            "role": "user"
+          }
+        ],
+        "options": {
+          "num_ctx": 12288,
+          "num_predict": 300,
+          "seed": 3817,
+          "temperature": 0
+        },
+        "prompt_tokens": 1249,
+        "response_schema": {
+          "additionalProperties": false,
+          "properties": {
+            "evidence": {
+              "items": {
+                "enum": [
+                  "deployed",
+                  "request",
+                  "rules",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "gaps": {
+              "items": {
+                "enum": [
+                  "deployed",
+                  "request",
+                  "rules",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "label": {
+              "enum": [
+                "WRONG_APP",
+                "RULE_MISSING",
+                "RULE_NOT_LOADED",
+                "FIELD_MISMATCH",
+                "SOURCE_IDLE",
+                "NORMAL_IDLE",
+                "BROKER_MISMATCH",
+                "BROKER_MAPPER_REJECT",
+                "DMI_REJECT",
+                "REGISTRY_FAILURE",
+                "PRODUCER_CONSUMER_LINK",
+                "WS_ROUTE_ERROR",
+                "APPLICATION_DISPLAY",
+                "PRODUCER_DOWN",
+                "NODE_EDGE_DOWN",
+                "RESOURCE_EVICTION",
+                "CONSUMER_DOWN",
+                "BUILD_MISMATCH",
+                "DELIVERED",
+                "UNKNOWN"
+              ],
+              "type": "string"
+            },
+            "session": {
+              "enum": [
+                "s1",
+                "s2",
+                "none"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "session",
+            "evidence",
+            "gaps"
+          ],
+          "type": "object"
+        },
+        "retry": 0,
+        "seconds": 13.052831446984783,
+        "step": "final_strict_citation",
+        "stop": "stop"
+      }
+    ],
+    "result": {
+      "evidence": [
+        "deployed",
+        "request",
+        "rules",
+        "ws/s2"
+      ],
+      "gaps": [],
+      "label": "RULE_NOT_LOADED",
+      "queries": 4,
+      "session": "s2",
+      "stop": "model_finish",
+      "trace": [
+        "request",
+        "ws/s2",
+        "rules",
+        "deployed"
+      ],
+      "wrong_queries": 0
+    }
+  },
+  {
+    "budget": 8,
+    "case": "case-86620d27cb18",
+    "method": "citation_qwen_final",
+    "requests": [
+      {
+        "completion_tokens": 40,
+        "content": "{\"label\": \"DELIVERED\", \"session\": \"s2\", \"evidence\": [\"request\", \"ws/s2\", \"contract/s2\"], \"gaps\": []}",
+        "endpoint": "http://127.0.0.1:11435/api/chat",
+        "error": null,
+        "messages": [
+          {
+            "content": "先按通用结论条件独立选标签。如果确定结论，请核对证据数组包含实际 request、目标会话 ws 和该结论所用的每一项工具记录。若有比较，两个操作数都要引用。只复制已有记录ID，不附带解释。覆盖不完整时不能确认整窗无数据。DELIVERED要求同一目标会话有交付见证。未知请列出查过而不充分的工具。",
+            "role": "system"
+          },
+          {
+            "content": "{\"task\": {\"candidates\": [{\"consumer\": \"c1\", \"session\": \"s1\"}, {\"consumer\": \"c2\", \"session\": \"s2\"}], \"epoch\": \"current\", \"question\": \"应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。\", \"scope\": \"target\", \"window\": [0, 100]}, \"confirmed_session\": \"s2\", \"observations\": [{\"id\": \"request\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"app_match\": true, \"consumer\": \"c2\", \"session\": \"s2\"}}, {\"id\": \"ws/s2\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"fields\": [\"black\", \"sequence\"], \"handshake\": true, \"received\": true}}, {\"id\": \"contract/s2\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"fields\": [\"sequence\", \"white\"]}}], \"valid_labels\": [\"WRONG_APP\", \"RULE_MISSING\", \"RULE_NOT_LOADED\", \"FIELD_MISMATCH\", \"SOURCE_IDLE\", \"NORMAL_IDLE\", \"BROKER_MISMATCH\", \"BROKER_MAPPER_REJECT\", \"DMI_REJECT\", \"REGISTRY_FAILURE\", \"PRODUCER_CONSUMER_LINK\", \"WS_ROUTE_ERROR\", \"APPLICATION_DISPLAY\", \"PRODUCER_DOWN\", \"NODE_EDGE_DOWN\", \"RESOURCE_EVICTION\", \"CONSUMER_DOWN\", \"BUILD_MISMATCH\", \"DELIVERED\", \"UNKNOWN\"], \"all_declared_diagnosis_conditions\": {\"WRONG_APP\": [[\"request\", \"app_match\", false], [\"ws\", \"received\", false]], \"RULE_MISSING\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", false]], \"RULE_NOT_LOADED\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", true]], \"FIELD_MISMATCH\": [[\"ws\", \"received\", true], [\"ws\", \"fields\", [\"ne\", \"contract\", \"fields\"]]], \"SOURCE_IDLE\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"trigger_expected\", true], [\"source\", \"attempts\", 0]], \"NORMAL_IDLE\": [[\"ws\", \"received\", false], [\"source\", \"trigger_expected\", false], [\"source\", \"attempts\", 0]], \"BROKER_MISMATCH\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"endpoint\", [\"ne\", \"mapper\", \"endpoint\"]]], \"BROKER_MAPPER_REJECT\": [[\"ws\", \"received\", false], [\"broker\", \"received_event\", \"present\"], [\"broker\", \"delivery_rejected\", true]], \"DMI_REJECT\": [[\"ws\", \"received\", false], [\"mapper\", \"forward_attempt\", [\"eq\", \"dmi\", \"rejected_event\"]]], \"REGISTRY_FAILURE\": [[\"ws\", \"received\", false], [\"ws\", \"registry_error\", true], [\"registry\", \"http\", 503]], \"PRODUCER_CONSUMER_LINK\": [[\"ws\", \"received\", false], [\"producer\", \"published_event\", [\"eq\", \"consumer\", \"subscription_error_event\"]]], \"WS_ROUTE_ERROR\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"ingress\", \"expected_route_works\", true], [\"ingress\", \"requested_route\", [\"ne\", \"ingress\", \"expected_route\"]]], \"APPLICATION_DISPLAY\": [[\"ws\", \"received\", true], [\"ws\", \"sample\", [\"eq\", \"application\", \"sample\"]], [\"application\", \"mapping_error\", true], [\"application\", \"display_missing\", true]], \"PRODUCER_DOWN\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"accepted\", 0], [\"producer\", \"running\", false]], \"NODE_EDGE_DOWN\": [[\"ws\", \"received\", false], [\"node\", \"ready\", false], [\"edge\", \"forwarding\", false]], \"RESOURCE_EVICTION\": [[\"ws\", \"received\", false], [\"node\", \"resource_event\", \"disk-pressure\"], [\"consumer\", \"terminated\", \"evicted\"], [\"consumer\", \"available\", false]], \"CONSUMER_DOWN\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"consumer\", \"available\", false], [\"consumer\", \"observed_exit\", true]], \"BUILD_MISMATCH\": [[\"ws\", \"received\", false], [\"ws\", \"protocol_error\", true], [\"build\", \"id\", [\"ne\", \"release\", \"id\"]], [\"build\", \"protocol\", [\"ne\", \"release\", \"protocol\"]]]}}",
+            "role": "user"
+          }
+        ],
+        "options": {
+          "num_ctx": 12288,
+          "num_predict": 300,
+          "seed": 3817,
+          "temperature": 0
+        },
+        "prompt_tokens": 1204,
+        "response_schema": {
+          "additionalProperties": false,
+          "properties": {
+            "evidence": {
+              "items": {
+                "enum": [
+                  "contract/s2",
+                  "request",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "gaps": {
+              "items": {
+                "enum": [
+                  "contract/s2",
+                  "request",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "label": {
+              "enum": [
+                "WRONG_APP",
+                "RULE_MISSING",
+                "RULE_NOT_LOADED",
+                "FIELD_MISMATCH",
+                "SOURCE_IDLE",
+                "NORMAL_IDLE",
+                "BROKER_MISMATCH",
+                "BROKER_MAPPER_REJECT",
+                "DMI_REJECT",
+                "REGISTRY_FAILURE",
+                "PRODUCER_CONSUMER_LINK",
+                "WS_ROUTE_ERROR",
+                "APPLICATION_DISPLAY",
+                "PRODUCER_DOWN",
+                "NODE_EDGE_DOWN",
+                "RESOURCE_EVICTION",
+                "CONSUMER_DOWN",
+                "BUILD_MISMATCH",
+                "DELIVERED",
+                "UNKNOWN"
+              ],
+              "type": "string"
+            },
+            "session": {
+              "enum": [
+                "s1",
+                "s2",
+                "none"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "session",
+            "evidence",
+            "gaps"
+          ],
+          "type": "object"
+        },
+        "retry": 0,
+        "seconds": 15.136475745006464,
+        "step": "final_strict_citation",
+        "stop": "stop"
+      }
+    ],
+    "result": {
+      "evidence": [
+        "contract/s2",
+        "request",
+        "ws/s2"
+      ],
+      "gaps": [],
+      "label": "DELIVERED",
+      "queries": 3,
+      "session": "s2",
+      "stop": "model_finish",
+      "trace": [
+        "request",
+        "ws/s2",
+        "contract/s2"
+      ],
+      "wrong_queries": 0
+    }
+  },
+  {
+    "budget": 8,
+    "case": "case-77907f297a00",
+    "method": "citation_qwen_final",
+    "requests": [
+      {
+        "completion_tokens": 41,
+        "content": "{\"label\": \"WS_ROUTE_ERROR\", \"session\": \"s2\", \"evidence\": [\"request\", \"ws/s2\", \"ingress/s2\"], \"gaps\": []}",
+        "endpoint": "http://127.0.0.1:11435/api/chat",
+        "error": null,
+        "messages": [
+          {
+            "content": "先按通用结论条件独立选标签。如果确定结论，请核对证据数组包含实际 request、目标会话 ws 和该结论所用的每一项工具记录。若有比较，两个操作数都要引用。只复制已有记录ID，不附带解释。覆盖不完整时不能确认整窗无数据。DELIVERED要求同一目标会话有交付见证。未知请列出查过而不充分的工具。",
+            "role": "system"
+          },
+          {
+            "content": "{\"task\": {\"candidates\": [{\"consumer\": \"c1\", \"session\": \"s1\"}, {\"consumer\": \"c2\", \"session\": \"s2\"}], \"epoch\": \"current\", \"question\": \"应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。\", \"scope\": \"target\", \"window\": [0, 100]}, \"confirmed_session\": \"s2\", \"observations\": [{\"id\": \"request\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"app_match\": true, \"consumer\": \"c2\", \"session\": \"s2\"}}, {\"id\": \"ws/s2\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"handshake\": false, \"handshake_http\": 404, \"received\": false, \"registry_error\": false}}, {\"id\": \"ingress/s2\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"expected_route\": \"/subscribe\", \"expected_route_works\": true, \"requested_route\": \"/unconfigured-subscription-route\"}}], \"valid_labels\": [\"WRONG_APP\", \"RULE_MISSING\", \"RULE_NOT_LOADED\", \"FIELD_MISMATCH\", \"SOURCE_IDLE\", \"NORMAL_IDLE\", \"BROKER_MISMATCH\", \"BROKER_MAPPER_REJECT\", \"DMI_REJECT\", \"REGISTRY_FAILURE\", \"PRODUCER_CONSUMER_LINK\", \"WS_ROUTE_ERROR\", \"APPLICATION_DISPLAY\", \"PRODUCER_DOWN\", \"NODE_EDGE_DOWN\", \"RESOURCE_EVICTION\", \"CONSUMER_DOWN\", \"BUILD_MISMATCH\", \"DELIVERED\", \"UNKNOWN\"], \"all_declared_diagnosis_conditions\": {\"WRONG_APP\": [[\"request\", \"app_match\", false], [\"ws\", \"received\", false]], \"RULE_MISSING\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", false]], \"RULE_NOT_LOADED\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", true]], \"FIELD_MISMATCH\": [[\"ws\", \"received\", true], [\"ws\", \"fields\", [\"ne\", \"contract\", \"fields\"]]], \"SOURCE_IDLE\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"trigger_expected\", true], [\"source\", \"attempts\", 0]], \"NORMAL_IDLE\": [[\"ws\", \"received\", false], [\"source\", \"trigger_expected\", false], [\"source\", \"attempts\", 0]], \"BROKER_MISMATCH\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"endpoint\", [\"ne\", \"mapper\", \"endpoint\"]]], \"BROKER_MAPPER_REJECT\": [[\"ws\", \"received\", false], [\"broker\", \"received_event\", \"present\"], [\"broker\", \"delivery_rejected\", true]], \"DMI_REJECT\": [[\"ws\", \"received\", false], [\"mapper\", \"forward_attempt\", [\"eq\", \"dmi\", \"rejected_event\"]]], \"REGISTRY_FAILURE\": [[\"ws\", \"received\", false], [\"ws\", \"registry_error\", true], [\"registry\", \"http\", 503]], \"PRODUCER_CONSUMER_LINK\": [[\"ws\", \"received\", false], [\"producer\", \"published_event\", [\"eq\", \"consumer\", \"subscription_error_event\"]]], \"WS_ROUTE_ERROR\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"ingress\", \"expected_route_works\", true], [\"ingress\", \"requested_route\", [\"ne\", \"ingress\", \"expected_route\"]]], \"APPLICATION_DISPLAY\": [[\"ws\", \"received\", true], [\"ws\", \"sample\", [\"eq\", \"application\", \"sample\"]], [\"application\", \"mapping_error\", true], [\"application\", \"display_missing\", true]], \"PRODUCER_DOWN\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"accepted\", 0], [\"producer\", \"running\", false]], \"NODE_EDGE_DOWN\": [[\"ws\", \"received\", false], [\"node\", \"ready\", false], [\"edge\", \"forwarding\", false]], \"RESOURCE_EVICTION\": [[\"ws\", \"received\", false], [\"node\", \"resource_event\", \"disk-pressure\"], [\"consumer\", \"terminated\", \"evicted\"], [\"consumer\", \"available\", false]], \"CONSUMER_DOWN\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"consumer\", \"available\", false], [\"consumer\", \"observed_exit\", true]], \"BUILD_MISMATCH\": [[\"ws\", \"received\", false], [\"ws\", \"protocol_error\", true], [\"build\", \"id\", [\"ne\", \"release\", \"id\"]], [\"build\", \"protocol\", [\"ne\", \"release\", \"protocol\"]]]}}",
+            "role": "user"
+          }
+        ],
+        "options": {
+          "num_ctx": 12288,
+          "num_predict": 300,
+          "seed": 3817,
+          "temperature": 0
+        },
+        "prompt_tokens": 1228,
+        "response_schema": {
+          "additionalProperties": false,
+          "properties": {
+            "evidence": {
+              "items": {
+                "enum": [
+                  "ingress/s2",
+                  "request",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "gaps": {
+              "items": {
+                "enum": [
+                  "ingress/s2",
+                  "request",
+                  "ws/s2"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "label": {
+              "enum": [
+                "WRONG_APP",
+                "RULE_MISSING",
+                "RULE_NOT_LOADED",
+                "FIELD_MISMATCH",
+                "SOURCE_IDLE",
+                "NORMAL_IDLE",
+                "BROKER_MISMATCH",
+                "BROKER_MAPPER_REJECT",
+                "DMI_REJECT",
+                "REGISTRY_FAILURE",
+                "PRODUCER_CONSUMER_LINK",
+                "WS_ROUTE_ERROR",
+                "APPLICATION_DISPLAY",
+                "PRODUCER_DOWN",
+                "NODE_EDGE_DOWN",
+                "RESOURCE_EVICTION",
+                "CONSUMER_DOWN",
+                "BUILD_MISMATCH",
+                "DELIVERED",
+                "UNKNOWN"
+              ],
+              "type": "string"
+            },
+            "session": {
+              "enum": [
+                "s1",
+                "s2",
+                "none"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "session",
+            "evidence",
+            "gaps"
+          ],
+          "type": "object"
+        },
+        "retry": 0,
+        "seconds": 18.874050471000373,
+        "step": "final_strict_citation",
+        "stop": "stop"
+      }
+    ],
+    "result": {
+      "evidence": [
+        "ingress/s2",
+        "request",
+        "ws/s2"
+      ],
+      "gaps": [],
+      "label": "WS_ROUTE_ERROR",
+      "queries": 3,
+      "session": "s2",
+      "stop": "model_finish",
+      "trace": [
+        "request",
+        "ws/s2",
+        "ingress/s2"
+      ],
+      "wrong_queries": 0
+    }
+  },
+  {
+    "budget": 8,
+    "case": "case-bf209ddb0a35",
+    "method": "citation_qwen_final",
+    "requests": [
+      {
+        "completion_tokens": 39,
+        "content": "{\"label\": \"APPLICATION_DISPLAY\", \"session\": \"s1\", \"evidence\": [\"request\", \"ws/s1\", \"application/s1\"], \"gaps\": []}",
+        "endpoint": "http://127.0.0.1:11435/api/chat",
+        "error": null,
+        "messages": [
+          {
+            "content": "先按通用结论条件独立选标签。如果确定结论，请核对证据数组包含实际 request、目标会话 ws 和该结论所用的每一项工具记录。若有比较，两个操作数都要引用。只复制已有记录ID，不附带解释。覆盖不完整时不能确认整窗无数据。DELIVERED要求同一目标会话有交付见证。未知请列出查过而不充分的工具。",
+            "role": "system"
+          },
+          {
+            "content": "{\"task\": {\"candidates\": [{\"consumer\": \"c1\", \"session\": \"s1\"}, {\"consumer\": \"c2\", \"session\": \"s2\"}], \"epoch\": \"current\", \"question\": \"应用报告指定设备的 event_tick 数据没有正常更新，请核对目标订阅以及可证实的异常。\", \"scope\": \"target\", \"window\": [0, 100]}, \"confirmed_session\": \"s1\", \"observations\": [{\"id\": \"request\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"app_match\": true, \"consumer\": \"c1\", \"session\": \"s1\"}}, {\"id\": \"ws/s1\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"handshake\": true, \"handshake_http\": 0, \"received\": true, \"registry_error\": false, \"sample\": 5}}, {\"id\": \"application/s1\", \"same_scope_epoch\": true, \"window\": [0, 100], \"coverage\": \"complete\", \"status\": \"ok\", \"facts\": {\"display_missing\": true, \"mapping_error\": true, \"sample\": 5}}], \"valid_labels\": [\"WRONG_APP\", \"RULE_MISSING\", \"RULE_NOT_LOADED\", \"FIELD_MISMATCH\", \"SOURCE_IDLE\", \"NORMAL_IDLE\", \"BROKER_MISMATCH\", \"BROKER_MAPPER_REJECT\", \"DMI_REJECT\", \"REGISTRY_FAILURE\", \"PRODUCER_CONSUMER_LINK\", \"WS_ROUTE_ERROR\", \"APPLICATION_DISPLAY\", \"PRODUCER_DOWN\", \"NODE_EDGE_DOWN\", \"RESOURCE_EVICTION\", \"CONSUMER_DOWN\", \"BUILD_MISMATCH\", \"DELIVERED\", \"UNKNOWN\"], \"all_declared_diagnosis_conditions\": {\"WRONG_APP\": [[\"request\", \"app_match\", false], [\"ws\", \"received\", false]], \"RULE_MISSING\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", false]], \"RULE_NOT_LOADED\": [[\"ws\", \"received\", false], [\"rules\", \"http\", 200], [\"rules\", \"has_target\", false], [\"deployed\", \"has_target\", true]], \"FIELD_MISMATCH\": [[\"ws\", \"received\", true], [\"ws\", \"fields\", [\"ne\", \"contract\", \"fields\"]]], \"SOURCE_IDLE\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"trigger_expected\", true], [\"source\", \"attempts\", 0]], \"NORMAL_IDLE\": [[\"ws\", \"received\", false], [\"source\", \"trigger_expected\", false], [\"source\", \"attempts\", 0]], \"BROKER_MISMATCH\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"endpoint\", [\"ne\", \"mapper\", \"endpoint\"]]], \"BROKER_MAPPER_REJECT\": [[\"ws\", \"received\", false], [\"broker\", \"received_event\", \"present\"], [\"broker\", \"delivery_rejected\", true]], \"DMI_REJECT\": [[\"ws\", \"received\", false], [\"mapper\", \"forward_attempt\", [\"eq\", \"dmi\", \"rejected_event\"]]], \"REGISTRY_FAILURE\": [[\"ws\", \"received\", false], [\"ws\", \"registry_error\", true], [\"registry\", \"http\", 503]], \"PRODUCER_CONSUMER_LINK\": [[\"ws\", \"received\", false], [\"producer\", \"published_event\", [\"eq\", \"consumer\", \"subscription_error_event\"]]], \"WS_ROUTE_ERROR\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"ingress\", \"expected_route_works\", true], [\"ingress\", \"requested_route\", [\"ne\", \"ingress\", \"expected_route\"]]], \"APPLICATION_DISPLAY\": [[\"ws\", \"received\", true], [\"ws\", \"sample\", [\"eq\", \"application\", \"sample\"]], [\"application\", \"mapping_error\", true], [\"application\", \"display_missing\", true]], \"PRODUCER_DOWN\": [[\"ws\", \"received\", false], [\"rules\", \"has_target\", true], [\"source\", \"attempts\", \"positive\"], [\"source\", \"accepted\", 0], [\"producer\", \"running\", false]], \"NODE_EDGE_DOWN\": [[\"ws\", \"received\", false], [\"node\", \"ready\", false], [\"edge\", \"forwarding\", false]], \"RESOURCE_EVICTION\": [[\"ws\", \"received\", false], [\"node\", \"resource_event\", \"disk-pressure\"], [\"consumer\", \"terminated\", \"evicted\"], [\"consumer\", \"available\", false]], \"CONSUMER_DOWN\": [[\"ws\", \"received\", false], [\"ws\", \"handshake\", false], [\"consumer\", \"available\", false], [\"consumer\", \"observed_exit\", true]], \"BUILD_MISMATCH\": [[\"ws\", \"received\", false], [\"ws\", \"protocol_error\", true], [\"build\", \"id\", [\"ne\", \"release\", \"id\"]], [\"build\", \"protocol\", [\"ne\", \"release\", \"protocol\"]]]}}",
+            "role": "user"
+          }
+        ],
+        "options": {
+          "num_ctx": 12288,
+          "num_predict": 300,
+          "seed": 3817,
+          "temperature": 0
+        },
+        "prompt_tokens": 1223,
+        "response_schema": {
+          "additionalProperties": false,
+          "properties": {
+            "evidence": {
+              "items": {
+                "enum": [
+                  "application/s1",
+                  "request",
+                  "ws/s1"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "gaps": {
+              "items": {
+                "enum": [
+                  "application/s1",
+                  "request",
+                  "ws/s1"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "label": {
+              "enum": [
+                "WRONG_APP",
+                "RULE_MISSING",
+                "RULE_NOT_LOADED",
+                "FIELD_MISMATCH",
+                "SOURCE_IDLE",
+                "NORMAL_IDLE",
+                "BROKER_MISMATCH",
+                "BROKER_MAPPER_REJECT",
+                "DMI_REJECT",
+                "REGISTRY_FAILURE",
+                "PRODUCER_CONSUMER_LINK",
+                "WS_ROUTE_ERROR",
+                "APPLICATION_DISPLAY",
+                "PRODUCER_DOWN",
+                "NODE_EDGE_DOWN",
+                "RESOURCE_EVICTION",
+                "CONSUMER_DOWN",
+                "BUILD_MISMATCH",
+                "DELIVERED",
+                "UNKNOWN"
+              ],
+              "type": "string"
+            },
+            "session": {
+              "enum": [
+                "s1",
+                "s2",
+                "none"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "session",
+            "evidence",
+            "gaps"
+          ],
+          "type": "object"
+        },
+        "retry": 0,
+        "seconds": 20.77454661898082,
+        "step": "final_strict_citation",
+        "stop": "stop"
+      }
+    ],
+    "result": {
+      "evidence": [
+        "application/s1",
+        "request",
+        "ws/s1"
+      ],
+      "gaps": [],
+      "label": "APPLICATION_DISPLAY",
+      "queries": 3,
+      "session": "s1",
+      "stop": "model_finish",
+      "trace": [
+        "request",
+        "ws/s1",
+        "application/s1"
+      ],
+      "wrong_queries": 0
+    }
+  }
+]

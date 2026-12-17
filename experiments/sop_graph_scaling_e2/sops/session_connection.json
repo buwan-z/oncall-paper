@@ -1,0 +1,29 @@
+{
+  "id": "session_connection",
+  "title": "会话连接状态核对",
+  "order": 2,
+  "symptoms_any": [
+    "subscription_abnormal"
+  ],
+  "goal": "connection",
+  "condition": null,
+  "evidence_routes": [
+    [
+      "session"
+    ]
+  ],
+  "steps": [
+    {
+      "id": "session",
+      "tool": "session",
+      "requires": []
+    }
+  ],
+  "source": "human-authored controlled mechanism procedure v1",
+  "branches": [
+    {
+      "when_goal_terminal": true,
+      "action": "stop_this_investigation"
+    }
+  ]
+}

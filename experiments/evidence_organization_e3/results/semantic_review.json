@@ -1,0 +1,331 @@
+{
+  "reviewer": "primary assistant",
+  "blind_review": false,
+  "independent_reviewer": false,
+  "valid_outputs_read": 33,
+  "failed_or_incomplete_outputs": 15,
+  "confirmed_factual_explanation_errors": [
+    6,
+    20
+  ],
+  "coverage_caveats": [
+    38
+  ],
+  "notes": [
+    {
+      "request_index": 2,
+      "tag": "T04/C1_generic_compact/repeat-1",
+      "reviewed": true,
+      "reason": "E204显示注册接口多次503；E791表明目标WS观测未取得，不能当作0样本；E322仅为源端发送记录，不能证明客户端接收。E779/E166表明受控静态契约可用于回放，但目标接收观测缺失，故状态无法确认。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 3,
+      "tag": "T04/C2_business_selected/repeat-1",
+      "reviewed": true,
+      "reason": "注册接口观测到多次HTTP 503（E204）；但目标WS观测不可用（E791 unavailable，非零样本结论），源端ledger在窗口内有样本（E322）。静态会话契约可用于回放判断（E779/E166），但缺少目标侧接收证据，不能判定no_update或内容违例。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 6,
+      "tag": "T03/C2_business_selected/repeat-1",
+      "reviewed": true,
+      "reason": "注册接口观测到503控制错误；但WS与源端账本均观测到d0/event_tick样本且序列匹配，窗口内较长空档对应源端同段无样本，不能据此断言交付违例。静态契约在回放中已假定生效。",
+      "finding": {
+        "category": "unsupported_source_inactivity_claim",
+        "severity": "factual_explanation_error",
+        "quote": "窗口内较长空档对应源端同段无样本",
+        "finding": "The model inferred source inactivity from a projected content-witness ledger. The original in-window send timeline has 118 attempts and max adjacent gap about 0.052476 seconds; C2 removed that timeline.",
+        "evidence": "results/coverage_counterexample.json"
+      },
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 7,
+      "tag": "T03/C3_typed_cards/repeat-1",
+      "reviewed": true,
+      "reason": "目标 d0/event_tick 在 WS 观测中有样本（sample_count=60，首尾快照含 d0/event_tick），源端 ledger 对应记录 rpc_ok=true；注册接口观测到 503。会话静态契约假设为 true 且 rule.effective=true，故契约可用于本次回放判断。投影证据未显示已确认的内容交付违例，控制面错误单独标记。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 8,
+      "tag": "T03/C0_raw/repeat-1",
+      "reviewed": true,
+      "reason": "WS回放观测到d0/event_tick状态ok且样本充足（60条），source账本显示rpc_ok及序列推进，未支持no_update内容违例；但registry记录同一窗口多次get_consumer_subscriptions等返回503，属于已观测控制面错误。静态会话契约由E617/E911受控假设与effective标记可用。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 11,
+      "tag": "T01/C0_raw/repeat-1",
+      "reviewed": true,
+      "reason": "合并sensor0/sensor1源时间轴相邻最大空档为2.8s；客户端接收最大空档为6.2s；历史文档receive_timeout_seconds=2且出现3次timed out并重连，符合空闲重连模式；未取得中间阶段证据。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 12,
+      "tag": "T01/C1_generic_compact/repeat-1",
+      "reviewed": true,
+      "reason": "E908合并sensor0/sensor1源端时间轴相邻最大空档为2.8秒；E406客户端汇总最大接收空档为6.2秒，并记录t=2.944、5.949、9.144接收超时重连错误，receive_timeout_seconds=2为历史文档参数。重复超时与重连呈现空闲重连模式；中间阶段证据不足，localization=UNKNOWN。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 13,
+      "tag": "T05/C3_typed_cards/repeat-1",
+      "reviewed": true,
+      "reason": "注册表声明字段为sequence、white；客户端WS filtered样本的device_msg实际字段并集为black、sequence，出现未声明black且缺少white。E244 effective=true且会话static_contract_assumed=true，静态契约可用于本次回放判断；来源分别为配置注册表与客户端WS观测。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 14,
+      "tag": "T05/C0_raw/repeat-1",
+      "reviewed": true,
+      "reason": "规则与静态会话契约声明 filtered 字段为 sequence、white，且契约可用于本次回放；但目标 WS filtered 样本的 device_msg 实际仅有 black、sequence，缺少 white 且出现 black。源端 parsed 含 white 不证明 filtered 交付正确，故判定内容违例，阶段定位 UNKNOWN。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 15,
+      "tag": "T05/C1_generic_compact/repeat-1",
+      "reviewed": true,
+      "reason": "声明字段来自已生效的静态规则契约，且回放假定该契约可用；目标WS filtered样本的device_msg并集实际为black与sequence，未出现声明的white，而出现未声明的black。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 16,
+      "tag": "T05/C2_business_selected/repeat-1",
+      "reviewed": true,
+      "reason": "声明字段来自rule E244（sequence、white）；目标WS filtered样本device_msg并集来自E340，实际为black、sequence，缺white且出现未声明black。E244.effective与E747.static_contract_assumed均为true，静态契约可用于本次回放判断，故判定字段模式内容违例。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 18,
+      "tag": "T06/C1_generic_compact/repeat-1",
+      "reviewed": true,
+      "reason": "声明字段为 sequence、white；WS filtered 样本的 device_msg 实际字段并集为 black、sequence。但 rule.effective=false 且 session.static_contract_assumed=false，实际缓存版本未知，不能把表面字段差异断言为已确认交付违例。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 19,
+      "tag": "T06/C2_business_selected/repeat-1",
+      "reviewed": true,
+      "reason": "声明字段取自rule.device_fields，但rule.effective=false且session.static_contract_assumed=false；目标WS filtered样本device_msg实际字段并集为black和sequence。因静态会话契约未知且不可用于本次回放判断，不能将表面字段差异断言为已确认交付违例。",
+      "finding": null,
+      "additional_citation_note": "E643#/rule/effective does not exist; the flag is at E643#/effective. The value and main explanation are otherwise consistent with the supplied facts.",
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 20,
+      "tag": "T06/C3_typed_cards/repeat-1",
+      "reviewed": true,
+      "reason": "配置登记记录声明 device_fields 为 sequence/white；但 rule.effective=false 且 static_contract_assumed=false，静态契约不可用于本次回放。客户端 WS filtered 样本的 device_msg 实测并集仅为 black。配置声明与客户端观测来源不同，不能据此确认交付违例。",
+      "finding": {
+        "category": "omitted_observed_field",
+        "severity": "factual_value_and_explanation_error",
+        "quote": "客户端 WS filtered 样本的 device_msg 实测并集仅为 black",
+        "finding": "Every relevant projected device_msg also contains sequence. The typed-card input retained it; output omitted it from both the fact value and reason.",
+        "evidence": "T06 E914#/observations"
+      },
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 25,
+      "tag": "T06/C2_business_selected/repeat-2",
+      "reviewed": true,
+      "reason": "E643 声明 sequence,white，但 rule.effective=false；E807 static_contract_assumed=false，说明没有可用于回放判定的受控静态生效契约。E914 的 WS filtered device_msg 实际字段并集为 black,sequence，不能据此确认交付违例或通过。",
+      "finding": null,
+      "additional_citation_note": "E643#/payload/rule/effective still has an extra rule level after payload normalization. Do not silently repair this using the expected answer.",
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 26,
+      "tag": "T06/C3_typed_cards/repeat-2",
+      "reviewed": true,
+      "reason": "WS filtered样本的device_msg实际字段并集为black/sequence；声明字段为sequence/white，但rule.effective=false且static_contract_assumed=false，静态会话契约不可用于本次回放判断，不能据此断言已确认交付违例。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 27,
+      "tag": "T06/C0_raw/repeat-2",
+      "reviewed": true,
+      "reason": "声明字段来自 rule，但该 rule 的 effective=false 且 session.static_contract_assumed=false，因此静态会话契约不能用于本次回放判断；WS filtered 样本的 device_msg 实际出现 black 与 sequence。仅凭表面字段差异不足以确认交付违例。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 28,
+      "tag": "T06/C1_generic_compact/repeat-2",
+      "reviewed": true,
+      "reason": "WS filtered samples show device_msg fields black and sequence, while the captured rule declares sequence and white. However rule.effective is false and static_contract_assumed is false, so the declared contract cannot be used to confirm a delivery/content violation; observed fields alone do not establish the effective contract.",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 29,
+      "tag": "T04/C3_typed_cards/repeat-2",
+      "reviewed": true,
+      "reason": "注册接口503已观测到；目标WS观测未取得（unavailable，sample_count为null，不是0样本），因此无法确认目标端no_update或交付违例。静态契约可用于回放，但缺少目标接收证据。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 32,
+      "tag": "T04/C2_business_selected/repeat-2",
+      "reviewed": true,
+      "reason": "注册接口503已观测；WS目标观测不可用且sample_count为null，未取得样本不等同0样本。源账本仅有源端发送尝试，无法据此判断客户端接收或内容交付违例；静态契约可用但不足以完成内容判定。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 33,
+      "tag": "T01/C0_raw/repeat-2",
+      "reviewed": true,
+      "reason": "源端合并时间轴最大相邻空档2.8s；客户端记录接收超时2s并出现周期性重连，客户端汇总最大接收空档6.2s；来源分别为源端样本与客户端策略/事件观测，未见中间阶段证据。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 34,
+      "tag": "T01/C1_generic_compact/repeat-2",
+      "reviewed": true,
+      "reason": "源端合并全部订阅设备时间轴后的最大相邻空档为2.8秒；客户端policy_and_events记录接收最大空档6.2秒，并有3次timed out与准备重连记录、connections=4；receive_timeout_seconds=2来自历史文档参数，非summary实测。未取得中间链路证据，localization为UNKNOWN。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 37,
+      "tag": "T03/C1_generic_compact/repeat-2",
+      "reviewed": true,
+      "reason": "WS观测到d0/event_tick样本状态为ok（E790），源端账簿也有d0成功记录（E583）；注册接口观测到多次503（E258），但数据面未显示内容违例。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 38,
+      "tag": "T03/C2_business_selected/repeat-2",
+      "reviewed": true,
+      "reason": "窗口内注册接口多次返回503（控制面错误）；d0/event_tick在ws与源账本均有相容样本，两端空档位置一致，未取得阈值或中间阶段证据，不能断言内容违例；静态契约仅按受控回放假设可用。",
+      "finding": {
+        "category": "unqualified_sampling_gap_language",
+        "severity": "coverage_caveat",
+        "quote": "两端空档位置一致",
+        "finding": "Projected source witnesses and WS samples have similar gaps, but no completeness guarantee supports a statement about full-stream inactivity. This is recorded as an unqualified coverage claim, not counted as a separate definite numerical error."
+      },
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 39,
+      "tag": "T03/C3_typed_cards/repeat-2",
+      "reviewed": true,
+      "reason": "注册接口出现503；但窗口内客户端WS与源端账本均观察到d0/event_tick样本，目标样本状态为ok。静态契约在回放中可用：rule.effective=true且session.static_contract_assumed=true。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 41,
+      "tag": "T05/C2_business_selected/repeat-2",
+      "reviewed": true,
+      "reason": "声明字段为 sequence、white；客户端 WS filtered 样本 device_msg 实际字段并集为 black、sequence。静态契约假设与 rule.effective 均为 true，可用于回放判断，故白缺失且 black 未声明时判定 CONTENT_VIOLATION。源端 ledger 含 white/black 仅说明源端输入，不证明 filtered 客户端输出字段合规。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 42,
+      "tag": "T05/C3_typed_cards/repeat-2",
+      "reviewed": true,
+      "reason": "声明来源为registry的device_fields=[sequence,white]；client_ws filtered样本device_msg实际字段并集为[black,sequence]。rule.effective=true且static_contract_assumed=true，静态契约可用于本回放，故字段不匹配构成内容违例。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 43,
+      "tag": "T05/C0_raw/repeat-2",
+      "reviewed": true,
+      "reason": "规则声明字段为 sequence/white（E244），而目标 WS filtered 样本的 device_msg 实际字段并集为 black/sequence（E340），且静态契约 assumed=true、rule.effective=true，故判定内容违例；观测仅限所投影WS样本。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 44,
+      "tag": "T05/C1_generic_compact/repeat-2",
+      "reviewed": true,
+      "reason": "声明契约为 sequence/white 且 rule.effective=true、session.static_contract_assumed=true；WS filtered 样本 device_msg 实际仅出现 sequence 与 black（无 white，含未声明 black）。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 45,
+      "tag": "T02/C3_typed_cards/repeat-2",
+      "reviewed": true,
+      "reason": "源端E214合并全部订阅设备样本后最大相邻空档为2.8秒；客户端E507接收最大空档为9.4秒，且历史参数receive_timeout_seconds=2并出现3次timed out重连提示，符合空闲重连模式；无中间阶段证据，不能定位具体环节。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 46,
+      "tag": "T02/C0_raw/repeat-2",
+      "reviewed": true,
+      "reason": "源端sensor0/sensor1合并时间轴相邻样本最大空档为2.8秒（E214）；客户端观测到最大接收空档9.4秒、4次连接及3次timed out接收异常（E507）。历史文档接收超时为2秒，小于源端合并空档，符合空闲重连模式；仅源端与客户端观测，缺少中间阶段证据，定位为UNKNOWN。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 47,
+      "tag": "T02/C1_generic_compact/repeat-2",
+      "reviewed": true,
+      "reason": "源端合并时间轴相邻最大空档为2.8秒（E214）；客户端接收汇总最大空档为9.4秒（E507）。历史文档参数receive_timeout_seconds=2秒，低于源端相邻间隔，且E507记录到多次timed out后准备重连及4次连接，符合空闲重连模式；源端与客户端为不同观测位置，中间阶段证据不足，定位未知。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    },
+    {
+      "request_index": 48,
+      "tag": "T02/C2_business_selected/repeat-2",
+      "reviewed": true,
+      "reason": "源端证据E214将sensor0与sensor1全部时间样本合并后，最大相邻空档为2.8秒。客户端证据E507显示接收汇总最大空档9.4秒，且存在多次timed out接收异常与重连迹象；receive_timeout_seconds=2为历史文档参数而非summary实测。未取得中间阶段证据，定位保持UNKNOWN。",
+      "finding": null,
+      "additional_citation_note": null,
+      "scope": "requested facts, source attribution, explanation overreach; no exhaustive causal proof"
+    }
+  ],
+  "limitations": "Post-hoc single-reviewer reading; not a formal human-rated explanation accuracy benchmark."
+}

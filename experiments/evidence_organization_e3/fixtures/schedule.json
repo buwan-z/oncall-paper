@@ -1,0 +1,242 @@
+[
+  {
+    "task_id": "T04",
+    "arm": "C0_raw",
+    "repeat": 1
+  },
+  {
+    "task_id": "T04",
+    "arm": "C1_generic_compact",
+    "repeat": 1
+  },
+  {
+    "task_id": "T04",
+    "arm": "C2_business_selected",
+    "repeat": 1
+  },
+  {
+    "task_id": "T04",
+    "arm": "C3_typed_cards",
+    "repeat": 1
+  },
+  {
+    "task_id": "T03",
+    "arm": "C1_generic_compact",
+    "repeat": 1
+  },
+  {
+    "task_id": "T03",
+    "arm": "C2_business_selected",
+    "repeat": 1
+  },
+  {
+    "task_id": "T03",
+    "arm": "C3_typed_cards",
+    "repeat": 1
+  },
+  {
+    "task_id": "T03",
+    "arm": "C0_raw",
+    "repeat": 1
+  },
+  {
+    "task_id": "T01",
+    "arm": "C2_business_selected",
+    "repeat": 1
+  },
+  {
+    "task_id": "T01",
+    "arm": "C3_typed_cards",
+    "repeat": 1
+  },
+  {
+    "task_id": "T01",
+    "arm": "C0_raw",
+    "repeat": 1
+  },
+  {
+    "task_id": "T01",
+    "arm": "C1_generic_compact",
+    "repeat": 1
+  },
+  {
+    "task_id": "T05",
+    "arm": "C3_typed_cards",
+    "repeat": 1
+  },
+  {
+    "task_id": "T05",
+    "arm": "C0_raw",
+    "repeat": 1
+  },
+  {
+    "task_id": "T05",
+    "arm": "C1_generic_compact",
+    "repeat": 1
+  },
+  {
+    "task_id": "T05",
+    "arm": "C2_business_selected",
+    "repeat": 1
+  },
+  {
+    "task_id": "T06",
+    "arm": "C0_raw",
+    "repeat": 1
+  },
+  {
+    "task_id": "T06",
+    "arm": "C1_generic_compact",
+    "repeat": 1
+  },
+  {
+    "task_id": "T06",
+    "arm": "C2_business_selected",
+    "repeat": 1
+  },
+  {
+    "task_id": "T06",
+    "arm": "C3_typed_cards",
+    "repeat": 1
+  },
+  {
+    "task_id": "T02",
+    "arm": "C1_generic_compact",
+    "repeat": 1
+  },
+  {
+    "task_id": "T02",
+    "arm": "C2_business_selected",
+    "repeat": 1
+  },
+  {
+    "task_id": "T02",
+    "arm": "C3_typed_cards",
+    "repeat": 1
+  },
+  {
+    "task_id": "T02",
+    "arm": "C0_raw",
+    "repeat": 1
+  },
+  {
+    "task_id": "T06",
+    "arm": "C2_business_selected",
+    "repeat": 2
+  },
+  {
+    "task_id": "T06",
+    "arm": "C3_typed_cards",
+    "repeat": 2
+  },
+  {
+    "task_id": "T06",
+    "arm": "C0_raw",
+    "repeat": 2
+  },
+  {
+    "task_id": "T06",
+    "arm": "C1_generic_compact",
+    "repeat": 2
+  },
+  {
+    "task_id": "T04",
+    "arm": "C3_typed_cards",
+    "repeat": 2
+  },
+  {
+    "task_id": "T04",
+    "arm": "C0_raw",
+    "repeat": 2
+  },
+  {
+    "task_id": "T04",
+    "arm": "C1_generic_compact",
+    "repeat": 2
+  },
+  {
+    "task_id": "T04",
+    "arm": "C2_business_selected",
+    "repeat": 2
+  },
+  {
+    "task_id": "T01",
+    "arm": "C0_raw",
+    "repeat": 2
+  },
+  {
+    "task_id": "T01",
+    "arm": "C1_generic_compact",
+    "repeat": 2
+  },
+  {
+    "task_id": "T01",
+    "arm": "C2_business_selected",
+    "repeat": 2
+  },
+  {
+    "task_id": "T01",
+    "arm": "C3_typed_cards",
+    "repeat": 2
+  },
+  {
+    "task_id": "T03",
+    "arm": "C1_generic_compact",
+    "repeat": 2
+  },
+  {
+    "task_id": "T03",
+    "arm": "C2_business_selected",
+    "repeat": 2
+  },
+  {
+    "task_id": "T03",
+    "arm": "C3_typed_cards",
+    "repeat": 2
+  },
+  {
+    "task_id": "T03",
+    "arm": "C0_raw",
+    "repeat": 2
+  },
+  {
+    "task_id": "T05",
+    "arm": "C2_business_selected",
+    "repeat": 2
+  },
+  {
+    "task_id": "T05",
+    "arm": "C3_typed_cards",
+    "repeat": 2
+  },
+  {
+    "task_id": "T05",
+    "arm": "C0_raw",
+    "repeat": 2
+  },
+  {
+    "task_id": "T05",
+    "arm": "C1_generic_compact",
+    "repeat": 2
+  },
+  {
+    "task_id": "T02",
+    "arm": "C3_typed_cards",
+    "repeat": 2
+  },
+  {
+    "task_id": "T02",
+    "arm": "C0_raw",
+    "repeat": 2
+  },
+  {
+    "task_id": "T02",
+    "arm": "C1_generic_compact",
+    "repeat": 2
+  },
+  {
+    "task_id": "T02",
+    "arm": "C2_business_selected",
+    "repeat": 2
+  }
+]
